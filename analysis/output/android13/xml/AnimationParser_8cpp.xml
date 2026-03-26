@@ -1,0 +1,247 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AnimationParser_8cpp" kind="file" language="C++">
+    <compoundname>AnimationParser.cpp</compoundname>
+    <includes refid="AnimationParser_8h" local="yes">AnimationParser.h</includes>
+    <includes local="no">android-base/stringprintf.h</includes>
+    <includes local="no">android-base/strings.h</includes>
+    <includes local="no">cutils/klog.h</includes>
+    <includes refid="animation_8h" local="yes">animation.h</includes>
+    <incdepgraph>
+      <node id="6">
+        <label>string</label>
+      </node>
+      <node id="8">
+        <label>android-base/strings.h</label>
+      </node>
+      <node id="1">
+        <label>analysis/source/android13/system_core/healthd/AnimationParser.cpp</label>
+        <link refid="AnimationParser_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>animation.h</label>
+        <link refid="animation_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>string_view</label>
+      </node>
+      <node id="9">
+        <label>cutils/klog.h</label>
+      </node>
+      <node id="2">
+        <label>AnimationParser.h</label>
+        <link refid="AnimationParser_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>android-base/stringprintf.h</label>
+      </node>
+      <node id="5">
+        <label>inttypes.h</label>
+      </node>
+    </incdepgraph>
+    <innernamespace refid="namespaceandroid">android</innernamespace>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="AnimationParser_8cpp_1a85443ae7c833e23f50a5d0f1ec42dcf4" prot="public" static="no">
+        <name>LOGE</name>
+        <param><defname>x...</defname></param>
+        <initializer>do { <ref refid="cutils_2klog_8h_1a03eb61198a87166c8a32396d60172390" kindref="member">KLOG_ERROR</ref>(&quot;charger&quot;, x); } while (0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/healthd/AnimationParser.cpp" line="26" column="9" bodyfile="analysis/source/android13/system_core/healthd/AnimationParser.cpp" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="AnimationParser_8cpp_1aa27aecf703383ee02b4b6706db0a58e1" prot="public" static="no">
+        <name>LOGW</name>
+        <param><defname>x...</defname></param>
+        <initializer>do { <ref refid="cutils_2klog_8h_1a2531d3c3cc24a9e65d65c4fa0461be1b" kindref="member">KLOG_WARNING</ref>(&quot;charger&quot;, x); } while (0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/healthd/AnimationParser.cpp" line="27" column="9" bodyfile="analysis/source/android13/system_core/healthd/AnimationParser.cpp" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="AnimationParser_8cpp_1acc6a6a02bf11cb8178516f75f819f9be" prot="public" static="no">
+        <name>LOGV</name>
+        <param><defname>x...</defname></param>
+        <initializer>do { <ref refid="cutils_2klog_8h_1a7f076910c94fe955efa1c3cc85273610" kindref="member">KLOG_DEBUG</ref>(&quot;charger&quot;, x); } while (0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/healthd/AnimationParser.cpp" line="28" column="9" bodyfile="analysis/source/android13/system_core/healthd/AnimationParser.cpp" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2016<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="AnimationParser_8h" kindref="compound">AnimationParser.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;android-base/stringprintf.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;android-base/strings.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cutils/klog.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="animation_8h" kindref="compound">animation.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="AnimationParser_8cpp_1a85443ae7c833e23f50a5d0f1ec42dcf4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LOGE(x...)<sp/>do<sp/>{<sp/>KLOG_ERROR(&quot;charger&quot;</highlight><highlight class="normal">,<sp/>x);<sp/>}<sp/>while<sp/>(0)</highlight></codeline>
+<codeline lineno="27" refid="AnimationParser_8cpp_1aa27aecf703383ee02b4b6706db0a58e1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LOGW(x...)<sp/>do<sp/>{<sp/>KLOG_WARNING(&quot;charger&quot;</highlight><highlight class="normal">,<sp/>x);<sp/>}<sp/>while<sp/>(0)</highlight></codeline>
+<codeline lineno="28" refid="AnimationParser_8cpp_1acc6a6a02bf11cb8178516f75f819f9be" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LOGV(x...)<sp/>do<sp/>{<sp/>KLOG_DEBUG(&quot;charger&quot;</highlight><highlight class="normal">,<sp/>x);<sp/>}<sp/>while<sp/>(0)</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">android<sp/>{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Lines<sp/>consisting<sp/>of<sp/>only<sp/>whitespace<sp/>or<sp/>whitespace<sp/>followed<sp/>by<sp/>&apos;#&apos;<sp/>can<sp/>be<sp/>ignored.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="AnimationParser_8cpp_1adc591fc7b4e94759cb56a90636875dac" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="AnimationParser_8cpp_1adc591fc7b4e94759cb56a90636875dac" kindref="member">can_ignore_line</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>str)<sp/>{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>str[i]<sp/>!=<sp/></highlight><highlight class="charliteral">&apos;\0&apos;</highlight><highlight class="normal"><sp/>&amp;&amp;<sp/>str[i]<sp/>!=<sp/></highlight><highlight class="charliteral">&apos;#&apos;</highlight><highlight class="normal">;<sp/>i++)<sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!isspace(str[i]))<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="AnimationParser_8cpp_1a96adcaa69d122a55048515e3d5afe959" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="AnimationParser_8cpp_1a96adcaa69d122a55048515e3d5afe959" kindref="member">remove_prefix</ref>(std::string_view<sp/><ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/><ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">**<sp/>rest)<sp/>{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>str<sp/>=<sp/><ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>.data();</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>c;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/><ref refid="android__view__SurfaceControl_8cpp_1aac8a9f02f119610c52c65e9dd1e0a19d" kindref="member">format</ref><sp/>=<sp/>base::StringPrintf(</highlight><highlight class="stringliteral">&quot;<sp/>%s%%n%%c&quot;</highlight><highlight class="normal">,<sp/><ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>);</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(sscanf(str,<sp/><ref refid="android__view__SurfaceControl_8cpp_1aac8a9f02f119610c52c65e9dd1e0a19d" kindref="member">format</ref>.c_str(),<sp/>&amp;<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>,<sp/>&amp;c)<sp/>!=<sp/>1)<sp/>{</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>*rest<sp/>=<sp/>&amp;str[<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>];</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="AnimationParser_8cpp_1af4b14172cc3f8548921aca867969ff88" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="AnimationParser_8cpp_1af4b14172cc3f8548921aca867969ff88" kindref="member">parse_text_field</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>in,<sp/>animation::text_field*<sp/><ref refid="structfield" kindref="compound">field</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">*<sp/><ref refid="android__view__MotionEvent_8cpp_1a616c07c7569e26da16c91b70e289f60c" kindref="member">x</ref><sp/>=<sp/>&amp;<ref refid="structfield" kindref="compound">field</ref>-&gt;pos_x;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">*<sp/><ref refid="android__view__MotionEvent_8cpp_1a083e100d03cc007b6b91759da00383a1" kindref="member">y</ref><sp/>=<sp/>&amp;<ref refid="structfield" kindref="compound">field</ref>-&gt;pos_y;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">*<sp/><ref refid="namespacegenerate-input_1ae2ddcfe2a5da01891895a7c3f00cf724" kindref="member">r</ref><sp/>=<sp/>&amp;<ref refid="structfield" kindref="compound">field</ref>-&gt;color_r;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">*<sp/>g<sp/>=<sp/>&amp;<ref refid="structfield" kindref="compound">field</ref>-&gt;color_g;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">*<sp/>b<sp/>=<sp/>&amp;<ref refid="structfield" kindref="compound">field</ref>-&gt;color_b;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">*<sp/>a<sp/>=<sp/>&amp;<ref refid="structfield" kindref="compound">field</ref>-&gt;color_a;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref><sp/>=<sp/>0,<sp/><ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(sscanf(in,<sp/></highlight><highlight class="stringliteral">&quot;c<sp/>c<sp/>%d<sp/>%d<sp/>%d<sp/>%d<sp/>%n%*s%n&quot;</highlight><highlight class="normal">,<sp/><ref refid="namespacegenerate-input_1ae2ddcfe2a5da01891895a7c3f00cf724" kindref="member">r</ref>,<sp/>g,<sp/>b,<sp/>a,<sp/>&amp;<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>,<sp/>&amp;<ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref>)<sp/>==<sp/>4)<sp/>{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="android__view__MotionEvent_8cpp_1a616c07c7569e26da16c91b70e289f60c" kindref="member">x</ref><sp/>=<sp/><ref refid="animation_8h_1aa655a8e091234c9e107258d3bdde90a3" kindref="member">CENTER_VAL</ref>;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="android__view__MotionEvent_8cpp_1a083e100d03cc007b6b91759da00383a1" kindref="member">y</ref><sp/>=<sp/><ref refid="animation_8h_1aa655a8e091234c9e107258d3bdde90a3" kindref="member">CENTER_VAL</ref>;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(sscanf(in,<sp/></highlight><highlight class="stringliteral">&quot;c<sp/>%d<sp/>%d<sp/>%d<sp/>%d<sp/>%d<sp/>%n%*s%n&quot;</highlight><highlight class="normal">,<sp/><ref refid="android__view__MotionEvent_8cpp_1a083e100d03cc007b6b91759da00383a1" kindref="member">y</ref>,<sp/><ref refid="namespacegenerate-input_1ae2ddcfe2a5da01891895a7c3f00cf724" kindref="member">r</ref>,<sp/>g,<sp/>b,<sp/>a,<sp/>&amp;<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>,<sp/>&amp;<ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref>)<sp/>==<sp/>5)<sp/>{</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="android__view__MotionEvent_8cpp_1a616c07c7569e26da16c91b70e289f60c" kindref="member">x</ref><sp/>=<sp/><ref refid="animation_8h_1aa655a8e091234c9e107258d3bdde90a3" kindref="member">CENTER_VAL</ref>;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(sscanf(in,<sp/></highlight><highlight class="stringliteral">&quot;%d<sp/>c<sp/>%d<sp/>%d<sp/>%d<sp/>%d<sp/>%n%*s%n&quot;</highlight><highlight class="normal">,<sp/><ref refid="android__view__MotionEvent_8cpp_1a616c07c7569e26da16c91b70e289f60c" kindref="member">x</ref>,<sp/><ref refid="namespacegenerate-input_1ae2ddcfe2a5da01891895a7c3f00cf724" kindref="member">r</ref>,<sp/>g,<sp/>b,<sp/>a,<sp/>&amp;<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>,<sp/>&amp;<ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref>)<sp/>==<sp/>5)<sp/>{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="android__view__MotionEvent_8cpp_1a083e100d03cc007b6b91759da00383a1" kindref="member">y</ref><sp/>=<sp/><ref refid="animation_8h_1aa655a8e091234c9e107258d3bdde90a3" kindref="member">CENTER_VAL</ref>;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(sscanf(in,<sp/></highlight><highlight class="stringliteral">&quot;%d<sp/>%d<sp/>%d<sp/>%d<sp/>%d<sp/>%d<sp/>%n%*s%n&quot;</highlight><highlight class="normal">,<sp/><ref refid="android__view__MotionEvent_8cpp_1a616c07c7569e26da16c91b70e289f60c" kindref="member">x</ref>,<sp/><ref refid="android__view__MotionEvent_8cpp_1a083e100d03cc007b6b91759da00383a1" kindref="member">y</ref>,<sp/><ref refid="namespacegenerate-input_1ae2ddcfe2a5da01891895a7c3f00cf724" kindref="member">r</ref>,<sp/>g,<sp/>b,<sp/>a,<sp/>&amp;<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>,<sp/>&amp;<ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref>)<sp/>!=<sp/>6)<sp/>{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref><sp/>==<sp/>0)<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structfield" kindref="compound">field</ref>-&gt;font_file.assign(&amp;in[<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>],<sp/><ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref><sp/>-<sp/><ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="80"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="AnimationParser_8cpp_1ae850d232885ec7d826e355842a9967df" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="AnimationParser_8cpp_1ae850d232885ec7d826e355842a9967df" kindref="member">parse_animation_desc</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/>content,<sp/><ref refid="structandroid_1_1animation" kindref="compound">animation</ref>*<sp/>anim)<sp/>{</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>constexpr<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>animation_prefix<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;animation:<sp/>&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>constexpr<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>fail_prefix<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;fail:<sp/>&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>constexpr<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>clock_prefix<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;clock_display:<sp/>&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>constexpr<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>percent_prefix<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;percent_display:<sp/>&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;animation::frame&gt;<sp/>frames;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/><ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref><sp/>:<sp/>base::Split(content,<sp/></highlight><highlight class="stringliteral">&quot;\n&quot;</highlight><highlight class="normal">))<sp/>{</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>animation::frame<sp/>frame;</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>rest;</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AnimationParser_8cpp_1adc591fc7b4e94759cb56a90636875dac" kindref="member">can_ignore_line</ref>(<ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>.c_str()))<sp/>{</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">continue</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AnimationParser_8cpp_1a96adcaa69d122a55048515e3d5afe959" kindref="member">remove_prefix</ref>(<ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>,<sp/>animation_prefix,<sp/>&amp;rest))<sp/>{</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref><sp/>=<sp/>0,<sp/><ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(sscanf(rest,<sp/></highlight><highlight class="stringliteral">&quot;%d<sp/>%d<sp/>%n%*s%n&quot;</highlight><highlight class="normal">,<sp/>&amp;anim-&gt;<ref refid="structandroid_1_1animation_1a82029bf28ba6185d49757760cd6be33a" kindref="member">num_cycles</ref>,<sp/>&amp;anim-&gt;<ref refid="structandroid_1_1animation_1a2ef47871de5d2188c782810ade733da5" kindref="member">first_frame_repeats</ref>,</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>,<sp/>&amp;<ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref>)<sp/>!=<sp/>2<sp/>||</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref><sp/>==<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AnimationParser_8cpp_1a85443ae7c833e23f50a5d0f1ec42dcf4" kindref="member">LOGE</ref>(</highlight><highlight class="stringliteral">&quot;Bad<sp/>animation<sp/>format:<sp/>%s\n&quot;</highlight><highlight class="normal">,<sp/><ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>.c_str());</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>anim-&gt;<ref refid="structandroid_1_1animation_1a4c611e8d18b199fbf7e15ac30f033bc7" kindref="member">animation_file</ref>.assign(&amp;rest[<ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>],<sp/><ref refid="diskconfig_8h_1a3da491697f53a7f5160e0b9d1d5b0848" kindref="member">end</ref><sp/>-<sp/><ref refid="diskconfig_8h_1a09080681d5ca857a40f5358f94b496ff" kindref="member">start</ref>);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AnimationParser_8cpp_1a96adcaa69d122a55048515e3d5afe959" kindref="member">remove_prefix</ref>(<ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>,<sp/>fail_prefix,<sp/>&amp;rest))<sp/>{</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>anim-&gt;<ref refid="structandroid_1_1animation_1a184996e595aea9c232c728a4699dd56b" kindref="member">fail_file</ref>.assign(rest);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AnimationParser_8cpp_1a96adcaa69d122a55048515e3d5afe959" kindref="member">remove_prefix</ref>(<ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>,<sp/>clock_prefix,<sp/>&amp;rest))<sp/>{</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!<ref refid="AnimationParser_8cpp_1af4b14172cc3f8548921aca867969ff88" kindref="member">parse_text_field</ref>(rest,<sp/>&amp;anim-&gt;<ref refid="structandroid_1_1animation_1ac0fafe4349310ff2da28facf42bde287" kindref="member">text_clock</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AnimationParser_8cpp_1a85443ae7c833e23f50a5d0f1ec42dcf4" kindref="member">LOGE</ref>(</highlight><highlight class="stringliteral">&quot;Bad<sp/>clock_display<sp/>format:<sp/>%s\n&quot;</highlight><highlight class="normal">,<sp/><ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>.c_str());</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AnimationParser_8cpp_1a96adcaa69d122a55048515e3d5afe959" kindref="member">remove_prefix</ref>(<ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>,<sp/>percent_prefix,<sp/>&amp;rest))<sp/>{</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!<ref refid="AnimationParser_8cpp_1af4b14172cc3f8548921aca867969ff88" kindref="member">parse_text_field</ref>(rest,<sp/>&amp;anim-&gt;<ref refid="structandroid_1_1animation_1a50b87abf224551640a7ff4b59ce86e67" kindref="member">text_percent</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AnimationParser_8cpp_1a85443ae7c833e23f50a5d0f1ec42dcf4" kindref="member">LOGE</ref>(</highlight><highlight class="stringliteral">&quot;Bad<sp/>percent_display<sp/>format:<sp/>%s\n&quot;</highlight><highlight class="normal">,<sp/><ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>.c_str());</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(sscanf(<ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>.c_str(),<sp/></highlight><highlight class="stringliteral">&quot;<sp/>frame:<sp/>%d<sp/>%d<sp/>%d&quot;</highlight><highlight class="normal">,</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;frame.disp_time,<sp/>&amp;frame.min_level,<sp/>&amp;frame.max_level)<sp/>==<sp/>3)<sp/>{</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>frames.push_back(std::move(frame));</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AnimationParser_8cpp_1a85443ae7c833e23f50a5d0f1ec42dcf4" kindref="member">LOGE</ref>(</highlight><highlight class="stringliteral">&quot;Malformed<sp/>animation<sp/>description<sp/>line:<sp/>%s\n&quot;</highlight><highlight class="normal">,<sp/><ref refid="namespacehost__builtin__map_1a4bc8b296cd21a691f07c8c509857a507" kindref="member">line</ref>.c_str());</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(anim-&gt;<ref refid="structandroid_1_1animation_1a4c611e8d18b199fbf7e15ac30f033bc7" kindref="member">animation_file</ref>.empty()<sp/>||<sp/>frames.empty())<sp/>{</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AnimationParser_8cpp_1a85443ae7c833e23f50a5d0f1ec42dcf4" kindref="member">LOGE</ref>(</highlight><highlight class="stringliteral">&quot;Bad<sp/>animation<sp/>description.<sp/>Provide<sp/>the<sp/>&apos;animation:<sp/>&apos;<sp/>line<sp/>and<sp/>at<sp/>least<sp/>one<sp/>&apos;frame:<sp/>&apos;<sp/>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;line.\n&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/>anim-&gt;<ref refid="structandroid_1_1animation_1a470891dae91d012ce267c0c017f8a007" kindref="member">num_frames</ref><sp/>=<sp/>frames.size();</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/>anim-&gt;<ref refid="structandroid_1_1animation_1ac856243a4679325848d89c48bf6bdcd2" kindref="member">frames</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>animation::frame[frames.size()];</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>std::copy(frames.begin(),<sp/>frames.end(),<sp/>anim-&gt;<ref refid="structandroid_1_1animation_1ac856243a4679325848d89c48bf6bdcd2" kindref="member">frames</ref>);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="138"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal">}<sp/><sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>android</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/system_core/healthd/AnimationParser.cpp"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AbsoluteSizeSpan_8java" kind="file" language="Java">
+    <compoundname>AbsoluteSizeSpan.java</compoundname>
+    <innerclass refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan" prot="public">android::text::style::AbsoluteSizeSpan</innerclass>
+    <innernamespace refid="namespaceandroid_1_1text_1_1style">android::text::style</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2008<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="namespaceandroid_1_1text_1_1style" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">android.text.style;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.NonNull;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.Parcel;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.text.ParcelableSpan;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.text.TextPaint;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.text.TextUtils;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan" kindref="compound">AbsoluteSizeSpan</ref><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1MetricAffectingSpan" kindref="compound">MetricAffectingSpan</ref><sp/>implements<sp/><ref refid="interfaceandroid_1_1text_1_1ParcelableSpan" kindref="compound">ParcelableSpan</ref><sp/>{</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>mSize;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>mDip;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a744a4807a16f29126a4bc3c40d6cbeac" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a744a4807a16f29126a4bc3c40d6cbeac" kindref="member">AbsoluteSizeSpan</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">this</highlight><highlight class="normal">(<ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>,<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a94c6632c3fc8342b44c40573fddd4704" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a94c6632c3fc8342b44c40573fddd4704" kindref="member">AbsoluteSizeSpan</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>,<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>dip)<sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="com__android__server__adb__AdbDebuggingManager_8cpp_1adb1c376359be12c9cdf19f6bd94fda6d" kindref="member">mSize</ref><sp/>=<sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mDip<sp/>=<sp/>dip;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1aaff28d1252cd89420b645447fedc4b4a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1aaff28d1252cd89420b645447fedc4b4a" kindref="member">AbsoluteSizeSpan</ref>(@NonNull<sp/><ref refid="classandroid_1_1os_1_1Parcel" kindref="compound">Parcel</ref><sp/>src)<sp/>{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="com__android__server__adb__AdbDebuggingManager_8cpp_1adb1c376359be12c9cdf19f6bd94fda6d" kindref="member">mSize</ref><sp/>=<sp/>src.readInt();</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mDip<sp/>=<sp/>src.readInt()<sp/>!=<sp/>0;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="65" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a9828bbc0206c248c81985b0e793b0007" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a9828bbc0206c248c81985b0e793b0007" kindref="member">getSpanTypeId</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a8fab69db6609144bdaf5eec3202c56e1" kindref="member">getSpanTypeIdInternal</ref>();</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="71" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a8fab69db6609144bdaf5eec3202c56e1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a8fab69db6609144bdaf5eec3202c56e1" kindref="member">getSpanTypeIdInternal</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1TextUtils" kindref="compound">TextUtils</ref>.<ref refid="classandroid_1_1text_1_1TextUtils_1a648d4de6a9b02f0b3c20e206a6f45af5" kindref="member">ABSOLUTE_SIZE_SPAN</ref>;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="76" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a019c6988e44fa55789feb6860df8e1e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a019c6988e44fa55789feb6860df8e1e2" kindref="member">describeContents</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="81" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1adb2e61428c24432fa3c0455b836c4dae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1adb2e61428c24432fa3c0455b836c4dae" kindref="member">writeToParcel</ref>(@NonNull<sp/><ref refid="classandroid_1_1os_1_1Parcel" kindref="compound">Parcel</ref><sp/>dest,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>flags)<sp/>{</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a6e2eefcda11427bad08463ae4f1b0d9c" kindref="member">writeToParcelInternal</ref>(dest,<sp/><ref refid="android__content__res__ObbScanner_8cpp_1af791cc4406d73e1e5af93cb2aa545fc1" kindref="member">flags</ref>);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="87" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a6e2eefcda11427bad08463ae4f1b0d9c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a6e2eefcda11427bad08463ae4f1b0d9c" kindref="member">writeToParcelInternal</ref>(@NonNull<sp/><ref refid="classandroid_1_1os_1_1Parcel" kindref="compound">Parcel</ref><sp/>dest,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>flags)<sp/>{</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>dest.writeInt(<ref refid="com__android__server__adb__AdbDebuggingManager_8cpp_1adb1c376359be12c9cdf19f6bd94fda6d" kindref="member">mSize</ref>);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>dest.writeInt(mDip<sp/>?<sp/>1<sp/>:<sp/>0);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a343e1520fb39585bfd3719c78d3c6eae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a343e1520fb39585bfd3719c78d3c6eae" kindref="member">getSize</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="com__android__server__adb__AdbDebuggingManager_8cpp_1adb1c376359be12c9cdf19f6bd94fda6d" kindref="member">mSize</ref>;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a357719938a2be42046bb9ca7655da1fc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a357719938a2be42046bb9ca7655da1fc" kindref="member">getDip</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>mDip;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="117" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a65c109bb6b5e0aa07e03d2627eb9e1c9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a65c109bb6b5e0aa07e03d2627eb9e1c9" kindref="member">updateDrawState</ref>(@NonNull<sp/><ref refid="classandroid_1_1text_1_1TextPaint" kindref="compound">TextPaint</ref><sp/>ds)<sp/>{</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(mDip)<sp/>{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ds.setTextSize(<ref refid="com__android__server__adb__AdbDebuggingManager_8cpp_1adb1c376359be12c9cdf19f6bd94fda6d" kindref="member">mSize</ref><sp/>*<sp/>ds.density);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ds.setTextSize(<ref refid="com__android__server__adb__AdbDebuggingManager_8cpp_1adb1c376359be12c9cdf19f6bd94fda6d" kindref="member">mSize</ref>);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="126" refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a39e61fc03cba759efbce1ae0bc786d0d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1text_1_1style_1_1AbsoluteSizeSpan_1a39e61fc03cba759efbce1ae0bc786d0d" kindref="member">updateMeasureState</ref>(@NonNull<sp/><ref refid="classandroid_1_1text_1_1TextPaint" kindref="compound">TextPaint</ref><sp/>ds)<sp/>{</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(mDip)<sp/>{</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ds.setTextSize(<ref refid="com__android__server__adb__AdbDebuggingManager_8cpp_1adb1c376359be12c9cdf19f6bd94fda6d" kindref="member">mSize</ref><sp/>*<sp/>ds.density);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ds.setTextSize(<ref refid="com__android__server__adb__AdbDebuggingManager_8cpp_1adb1c376359be12c9cdf19f6bd94fda6d" kindref="member">mSize</ref>);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="133"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/android/text/style/AbsoluteSizeSpan.java"/>
+  </compounddef>
+</doxygen>

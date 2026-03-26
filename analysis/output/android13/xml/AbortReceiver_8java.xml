@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AbortReceiver_8java" kind="file" language="Java">
+    <compoundname>AbortReceiver.java</compoundname>
+    <innerclass refid="classandroid_1_1app_1_1activity_1_1AbortReceiver" prot="public">android::app::activity::AbortReceiver</innerclass>
+    <innernamespace refid="namespaceandroid_1_1app_1_1activity">android::app::activity</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2007<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="namespaceandroid_1_1app_1_1activity" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">android.app.activity;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.Context;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.Intent;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.BroadcastReceiver;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.RemoteException;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.IBinder;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.Parcel;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.util.Log;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="classandroid_1_1app_1_1activity_1_1AbortReceiver" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1app_1_1activity_1_1AbortReceiver" kindref="compound">AbortReceiver</ref><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1content_1_1BroadcastReceiver" kindref="compound">BroadcastReceiver</ref></highlight></codeline>
+<codeline lineno="28"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="29" refid="classandroid_1_1app_1_1activity_1_1AbortReceiver_1a59ec8103fc7f5ee56dbd8fd9e33c266c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1app_1_1activity_1_1AbortReceiver_1a59ec8103fc7f5ee56dbd8fd9e33c266c" kindref="member">AbortReceiver</ref>()</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="classandroid_1_1app_1_1activity_1_1AbortReceiver_1afbe6f2afbbc9b03350af003424fa19e1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1app_1_1activity_1_1AbortReceiver_1afbe6f2afbbc9b03350af003424fa19e1" kindref="member">onReceive</ref>(<ref refid="classandroid_1_1content_1_1Context" kindref="compound">Context</ref><sp/>context,<sp/><ref refid="classandroid_1_1content_1_1Intent" kindref="compound">Intent</ref><sp/>intent)</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//Log.i(&quot;AbortReceiver&quot;,<sp/>&quot;onReceiveIntent!&quot;);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="interfaceandroid_1_1os_1_1IBinder" kindref="compound">IBinder</ref><sp/>caller<sp/>=<sp/>intent.<ref refid="classandroid_1_1content_1_1Intent_1a9cd659cc06ee784d7e177d48d4334063" kindref="member">getIBinderExtra</ref>(</highlight><highlight class="stringliteral">&quot;caller&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1os_1_1Parcel" kindref="compound">Parcel</ref><sp/><ref refid="android__database__CursorWindow_8cpp_1a5567108b04299ecfb03addd8d25b1fdf" kindref="member">data</ref><sp/>=<sp/><ref refid="classandroid_1_1os_1_1Parcel" kindref="compound">Parcel</ref>.<ref refid="classandroid_1_1os_1_1Parcel_1a6881dbfe8e9693a34c820a75848090de" kindref="member">obtain</ref>();</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="android__database__CursorWindow_8cpp_1a5567108b04299ecfb03addd8d25b1fdf" kindref="member">data</ref>.writeInterfaceToken(<ref refid="classandroid_1_1app_1_1activity_1_1LaunchpadActivity" kindref="compound">LaunchpadActivity</ref>.<ref refid="classandroid_1_1app_1_1activity_1_1LaunchpadActivity_1ac6da5017ac5ab8389612616cc6a58b95" kindref="member">LAUNCH</ref>);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="android__database__CursorWindow_8cpp_1a5567108b04299ecfb03addd8d25b1fdf" kindref="member">data</ref>.writeString(<ref refid="classandroid_1_1app_1_1activity_1_1LaunchpadActivity" kindref="compound">LaunchpadActivity</ref>.<ref refid="classandroid_1_1app_1_1activity_1_1LaunchpadActivity_1a5c060e0c535b716c51778d38d5461196" kindref="member">RECEIVER_ABORT</ref>);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>caller.<ref refid="interfaceandroid_1_1os_1_1IBinder_1a6efcd7a8a39b2ee0b9543e6e7828995b" kindref="member">transact</ref>(<ref refid="classandroid_1_1app_1_1activity_1_1LaunchpadActivity" kindref="compound">LaunchpadActivity</ref>.GOT_RECEIVE_TRANSACTION,<sp/><ref refid="android__database__CursorWindow_8cpp_1a5567108b04299ecfb03addd8d25b1fdf" kindref="member">data</ref>,<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">,<sp/>0);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="android__database__CursorWindow_8cpp_1a5567108b04299ecfb03addd8d25b1fdf" kindref="member">data</ref>.recycle();</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(<ref refid="classandroid_1_1os_1_1RemoteException" kindref="compound">RemoteException</ref><sp/>ex)<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>abort<sp/>the<sp/>broadcast!!!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1content_1_1BroadcastReceiver_1acf8b95319c5bd793aa7496e8a2a04b0c" kindref="member">abortBroadcast</ref>();</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="49"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/tests/coretests/src/android/app/activity/AbortReceiver.java"/>
+  </compounddef>
+</doxygen>

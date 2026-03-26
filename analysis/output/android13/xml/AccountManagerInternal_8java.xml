@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AccountManagerInternal_8java" kind="file" language="Java">
+    <compoundname>AccountManagerInternal.java</compoundname>
+    <innerclass refid="classandroid_1_1accounts_1_1AccountManagerInternal" prot="public">android::accounts::AccountManagerInternal</innerclass>
+    <innerclass refid="interfaceandroid_1_1accounts_1_1AccountManagerInternal_1_1OnAppPermissionChangeListener" prot="public">android::accounts::AccountManagerInternal::OnAppPermissionChangeListener</innerclass>
+    <innernamespace refid="namespaceandroid_1_1accounts">android::accounts</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2016<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">android.accounts;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.IntRange;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.NonNull;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.RemoteCallback;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="classandroid_1_1accounts_1_1AccountManagerInternal" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">abstract</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1accounts_1_1AccountManagerInternal" kindref="compound">AccountManagerInternal</ref><sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="interfaceandroid_1_1accounts_1_1AccountManagerInternal_1_1OnAppPermissionChangeListener" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceandroid_1_1accounts_1_1AccountManagerInternal_1_1OnAppPermissionChangeListener" kindref="compound">OnAppPermissionChangeListener</ref><sp/>{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="interfaceandroid_1_1accounts_1_1AccountManagerInternal_1_1OnAppPermissionChangeListener_1aeb3cf5ee697c978cd2c15f101c087049" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1accounts_1_1AccountManagerInternal_1_1OnAppPermissionChangeListener_1aeb3cf5ee697c978cd2c15f101c087049" kindref="member">onAppPermissionChanged</ref>(<ref refid="classandroid_1_1accounts_1_1Account" kindref="compound">Account</ref><sp/>account,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>uid);</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="classandroid_1_1accounts_1_1AccountManagerInternal_1a1027ab87d807d7a02d7eaf4d53400d69" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">abstract</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountManagerInternal_1a1027ab87d807d7a02d7eaf4d53400d69" kindref="member">requestAccountAccess</ref>(@NonNull<sp/><ref refid="classandroid_1_1accounts_1_1Account" kindref="compound">Account</ref><sp/>account,</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>packageName,<sp/>@IntRange(from<sp/>=<sp/>0)<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>userId,</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@NonNull<sp/><ref refid="classandroid_1_1os_1_1RemoteCallback" kindref="compound">RemoteCallback</ref><sp/>callback);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="classandroid_1_1accounts_1_1AccountManagerInternal_1ac178ae2c51eb42970940d6ed533456c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">abstract</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountManagerInternal_1ac178ae2c51eb42970940d6ed533456c1" kindref="member">hasAccountAccess</ref>(@NonNull<sp/><ref refid="classandroid_1_1accounts_1_1Account" kindref="compound">Account</ref><sp/>account,<sp/>@IntRange(from<sp/>=<sp/>0)<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>uid);</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="classandroid_1_1accounts_1_1AccountManagerInternal_1ae7552264606e77367104009f84f15dc8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">abstract</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountManagerInternal_1ae7552264606e77367104009f84f15dc8" kindref="member">addOnAppPermissionChangeListener</ref>(</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@NonNull<sp/><ref refid="interfaceandroid_1_1accounts_1_1AccountManagerInternal_1_1OnAppPermissionChangeListener" kindref="compound">OnAppPermissionChangeListener</ref><sp/>listener);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="classandroid_1_1accounts_1_1AccountManagerInternal_1a7cc103e939f400b8ddf55cc3c7a63daf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">abstract</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">byte</highlight><highlight class="normal">[]<sp/><ref refid="classandroid_1_1accounts_1_1AccountManagerInternal_1a7cc103e939f400b8ddf55cc3c7a63daf" kindref="member">backupAccountAccessPermissions</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>userId);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="classandroid_1_1accounts_1_1AccountManagerInternal_1a642e96ccb7f376ed24b9fdb30d031bc9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">abstract</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountManagerInternal_1a642e96ccb7f376ed24b9fdb30d031bc9" kindref="member">restoreAccountAccessPermissions</ref>(</highlight><highlight class="keywordtype">byte</highlight><highlight class="normal">[]<sp/>data,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>userId);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/android/accounts/AccountManagerInternal.java"/>
+  </compounddef>
+</doxygen>

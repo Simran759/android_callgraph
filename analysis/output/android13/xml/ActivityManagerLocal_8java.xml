@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="ActivityManagerLocal_8java" kind="file" language="Java">
+    <compoundname>ActivityManagerLocal.java</compoundname>
+    <innerclass refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal" prot="public">com::android::server::am::ActivityManagerLocal</innerclass>
+    <innernamespace refid="namespacecom_1_1android_1_1server_1_1am">com::android::server::am</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2021<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">com.android.server.am;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.NonNull;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.SuppressLint;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.SystemApi;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.Context;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.Intent;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.ServiceConnection;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.RemoteException;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal">@SystemApi(client<sp/>=<sp/>SystemApi.Client.SYSTEM_SERVER)</highlight></codeline>
+<codeline lineno="34" refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal" refkind="compound"><highlight class="normal">public<sp/>interface<sp/><ref refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal" kindref="compound">ActivityManagerLocal</ref><sp/>{</highlight></codeline>
+<codeline lineno="43" refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal_1a46068039f87c4b3d116bba6800d932b0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal_1a46068039f87c4b3d116bba6800d932b0" kindref="member">canStartForegroundService</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pid,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>uid,<sp/>@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>packageName);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal_1a6c83c6da2fcee5eeafc58b0a8b17dd1d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal_1a6c83c6da2fcee5eeafc58b0a8b17dd1d" kindref="member">canAllowWhileInUsePermissionInFgs</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pid,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>uid,<sp/>@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>packageName);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal_1afe8bab6f936989d1b5db307c39f332cd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal_1afe8bab6f936989d1b5db307c39f332cd" kindref="member">tempAllowWhileInUsePermissionInFgs</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>uid,<sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>durationMs);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>@<ref refid="interfaceandroid_1_1annotation_1_1SuppressLint" kindref="compound">SuppressLint</ref>(</highlight><highlight class="stringliteral">&quot;RethrowRemoteException&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="91" refid="interfacecom_1_1android_1_1server_1_1am_1_1ActivityManagerLocal_1abce57cbe8280b0ad14faa36c014ca38d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>boolean<sp/>bindSdkSandboxService(@NonNull<sp/><ref refid="classandroid_1_1content_1_1Intent" kindref="compound">Intent</ref><sp/>service,<sp/>@NonNull<sp/><ref refid="interfaceandroid_1_1content_1_1ServiceConnection" kindref="compound">ServiceConnection</ref><sp/>conn,</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>clientAppUid,<sp/>@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>clientAppPackage,<sp/>@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>processName,</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@<ref refid="classandroid_1_1content_1_1Context" kindref="compound">Context</ref>.BindServiceFlags<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>flags)</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>throws<sp/><ref refid="classandroid_1_1os_1_1RemoteException" kindref="compound">RemoteException</ref>;</highlight></codeline>
+<codeline lineno="95"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_services/core/java/com/android/server/am/ActivityManagerLocal.java"/>
+  </compounddef>
+</doxygen>

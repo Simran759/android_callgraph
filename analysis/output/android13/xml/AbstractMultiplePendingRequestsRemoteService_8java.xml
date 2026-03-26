@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AbstractMultiplePendingRequestsRemoteService_8java" kind="file" language="Java">
+    <compoundname>AbstractMultiplePendingRequestsRemoteService.java</compoundname>
+    <innerclass refid="classcom_1_1android_1_1internal_1_1infra_1_1AbstractMultiplePendingRequestsRemoteService_3_01S_045a670e49c38f60d98ca6ea98a0c3d70" prot="public">com::android::internal::infra::AbstractMultiplePendingRequestsRemoteService&lt; S extends AbstractMultiplePendingRequestsRemoteService</innerclass>
+    <innernamespace refid="namespacecom_1_1android_1_1internal_1_1infra">com::android::internal::infra</innernamespace>
+      <sectiondef kind="var">
+      <memberdef kind="variable" id="AbstractMultiplePendingRequestsRemoteService_8java_1a103cdad799036f5beb7d68c36b26c33e" prot="private" static="no" mutable="no">
+        <type>final int</type>
+        <definition>final int mInitialCapacity</definition>
+        <argsstring></argsstring>
+        <name>mInitialCapacity</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/java/com/android/internal/infra/AbstractMultiplePendingRequestsRemoteService.java" line="44" column="23" bodyfile="analysis/source/android13/frameworks_core/java/com/android/internal/infra/AbstractMultiplePendingRequestsRemoteService.java" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" prot="protected" static="no" mutable="no">
+        <type>List&lt; BasePendingRequest&lt; S, <ref refid="frameworks__core_2jni_2android_2opengl_2util_8cpp_1a9587e352abb49fe36ac5f3e79881dfb9" kindref="member">I</ref> &gt; &gt;</type>
+        <definition>List&lt;BasePendingRequest&lt;S, I&gt; &gt; mPendingRequests</definition>
+        <argsstring></argsstring>
+        <name>mPendingRequests</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/java/com/android/internal/infra/AbstractMultiplePendingRequestsRemoteService.java" line="46" column="21" bodyfile="analysis/source/android13/frameworks_core/java/com/android/internal/infra/AbstractMultiplePendingRequestsRemoteService.java" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2018<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="namespacecom_1_1android_1_1internal_1_1infra" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">com.android.internal.infra;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.NonNull;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.ComponentName;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.Context;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.Handler;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.IInterface;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.util.Slog;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.io.PrintWriter;</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.ArrayList;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal">@Deprecated</highlight></codeline>
+<codeline lineno="40" refid="classcom_1_1android_1_1internal_1_1infra_1_1AbstractMultiplePendingRequestsRemoteService_3_01S_045a670e49c38f60d98ca6ea98a0c3d70" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">abstract</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">AbstractMultiplePendingRequestsRemoteService&lt;S</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/>AbstractMultiplePendingRequestsRemoteService&lt;S,<sp/>I&gt;,<sp/><ref refid="frameworks__core_2jni_2android_2opengl_2util_8cpp_1a9587e352abb49fe36ac5f3e79881dfb9" kindref="member">I</ref><sp/>extends<sp/><ref refid="interfaceandroid_1_1os_1_1IInterface" kindref="compound">IInterface</ref>&gt;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>extends<sp/>AbstractRemoteService&lt;S,<sp/>I&gt;<sp/>{</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>mInitialCapacity;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">protected</highlight><highlight class="normal"><sp/>@NonNull<sp/>List&lt;BasePendingRequest&lt;S,<sp/>I&gt;&gt;<sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>AbstractMultiplePendingRequestsRemoteService(@NonNull<sp/>Context<sp/>context,</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>serviceInterface,<sp/>@NonNull<sp/>ComponentName<sp/>componentName,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>userId,</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@NonNull<sp/>VultureCallback&lt;S&gt;<sp/>callback,<sp/>@NonNull<sp/>Handler<sp/>handler,</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>bindingFlags,<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="AbstractMasterSystemService_8java_1ab421ea2a103f8a57c338dc30e3cf4f6b" kindref="member">verbose</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>initialCapacity)<sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>super(context,<sp/>serviceInterface,<sp/>componentName,<sp/>userId,<sp/>callback,<sp/>handler,<sp/>bindingFlags,</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMasterSystemService_8java_1ab421ea2a103f8a57c338dc30e3cf4f6b" kindref="member">verbose</ref>);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mInitialCapacity<sp/>=<sp/>initialCapacity;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ArrayList&lt;&gt;(mInitialCapacity);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>handlePendingRequests()<sp/>{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">synchronized</highlight><highlight class="normal"><sp/>(<ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref><sp/>=<sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.size();</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractRemoteService_8java_1a84ef1e1e56d68240fecd11373c1fd47a" kindref="member">mVerbose</ref>)<sp/>Slog.v(<ref refid="AbstractRemoteService_8java_1a04e25721f2e95b73462c00a0a55589d7" kindref="member">mTag</ref>,<sp/></highlight><highlight class="stringliteral">&quot;Sending<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>pending<sp/>requests&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>;<sp/>i++)<sp/>{</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.get(i).run();</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.clear();</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">protected</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>handleOnDestroy()<sp/>{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">synchronized</highlight><highlight class="normal"><sp/>(<ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref><sp/>=<sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.size();</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractRemoteService_8java_1a84ef1e1e56d68240fecd11373c1fd47a" kindref="member">mVerbose</ref>)<sp/>Slog.v(<ref refid="AbstractRemoteService_8java_1a04e25721f2e95b73462c00a0a55589d7" kindref="member">mTag</ref>,<sp/></highlight><highlight class="stringliteral">&quot;Canceling<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>pending<sp/>requests&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>;<sp/>i++)<sp/>{</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.get(i).cancel();</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.clear();</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>handleBindFailure()<sp/>{</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">synchronized</highlight><highlight class="normal"><sp/>(<ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref><sp/>=<sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.size();</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractRemoteService_8java_1a84ef1e1e56d68240fecd11373c1fd47a" kindref="member">mVerbose</ref>)<sp/>Slog.v(<ref refid="AbstractRemoteService_8java_1a04e25721f2e95b73462c00a0a55589d7" kindref="member">mTag</ref>,<sp/></highlight><highlight class="stringliteral">&quot;Sending<sp/>failure<sp/>to<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>pending<sp/>requests&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>;<sp/>i++)<sp/>{</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>BasePendingRequest&lt;S,<sp/>I&gt;<sp/>request<sp/>=<sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.get(i);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>request.onFailed();</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>request.finish();</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.clear();</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>dump(@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/><ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>,<sp/>@NonNull<sp/>PrintWriter<sp/>pw)<sp/>{</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>super.dump(<ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>,<sp/>pw);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>pw.append(<ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>).append(</highlight><highlight class="stringliteral">&quot;initialCapacity=&quot;</highlight><highlight class="normal">).append(<ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref>.valueOf(mInitialCapacity))</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.println();</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">synchronized</highlight><highlight class="normal"><sp/>(<ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref><sp/>=<sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.size();</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>pw.append(<ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>).append(</highlight><highlight class="stringliteral">&quot;pendingRequests=&quot;</highlight><highlight class="normal">).append(<ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref>.valueOf(<ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>)).println();</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>handlePendingRequestWhileUnBound(@NonNull<sp/>BasePendingRequest&lt;S,<sp/>I&gt;<sp/>pendingRequest)<sp/>{</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">synchronized</highlight><highlight class="normal"><sp/>(<ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.add(pendingRequest);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractRemoteService_8java_1a84ef1e1e56d68240fecd11373c1fd47a" kindref="member">mVerbose</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Slog.v(<ref refid="AbstractRemoteService_8java_1a04e25721f2e95b73462c00a0a55589d7" kindref="member">mTag</ref>,</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="stringliteral">&quot;queued<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="AbstractMultiplePendingRequestsRemoteService_8java_1adc6bf48f9813374853fe1c68ee07cf10" kindref="member">mPendingRequests</ref>.size()<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>requests;<sp/>last=&quot;</highlight><highlight class="normal"><sp/>+<sp/>pendingRequest);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="119"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/com/android/internal/infra/AbstractMultiplePendingRequestsRemoteService.java"/>
+  </compounddef>
+</doxygen>

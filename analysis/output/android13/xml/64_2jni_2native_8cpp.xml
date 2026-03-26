@@ -1,0 +1,318 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="64_2jni_2native_8cpp" kind="file" language="C++">
+    <compoundname>native.cpp</compoundname>
+    <includes local="no">android/log.h</includes>
+    <includes local="no">stdio.h</includes>
+    <includes local="yes">jni.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp</label>
+        <link refid="64_2jni_2native_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>android/log.h</label>
+      </node>
+      <node id="4">
+        <label>jni.h</label>
+      </node>
+      <node id="3">
+        <label>stdio.h</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="unionUnionJNIEnvToVoid" prot="public">UnionJNIEnvToVoid</innerclass>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="64_2jni_2native_8cpp_1a7ce0df38eb467e59f209470c8f5ac4e6" prot="public" static="no">
+        <name>LOG_TAG</name>
+        <initializer>&quot;pmtest64 native.cpp&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="17" column="9" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="64_2jni_2native_8cpp_1a15d5d9c34b4d5835e5467f3998c51991" prot="public" static="no">
+        <name>ALOGI</name>
+        <param><defname>...</defname></param>
+        <initializer><ref refid="log__fake_8cpp_1ac60e52c9711c53803ad9af639083afd5" kindref="member">__android_log_print</ref>(ANDROID_LOG_INFO, <ref refid="usbd_8cpp_1a7ce0df38eb467e59f209470c8f5ac4e6" kindref="member">LOG_TAG</ref>, __VA_ARGS__)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="24" column="9" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="64_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" prot="public" static="no">
+        <name>ALOGE</name>
+        <param><defname>...</defname></param>
+        <initializer><ref refid="log__fake_8cpp_1ac60e52c9711c53803ad9af639083afd5" kindref="member">__android_log_print</ref>(ANDROID_LOG_ERROR, <ref refid="usbd_8cpp_1a7ce0df38eb467e59f209470c8f5ac4e6" kindref="member">LOG_TAG</ref>, __VA_ARGS__)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="25" column="9" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="var">
+      <memberdef kind="variable" id="64_2jni_2native_8cpp_1ab817ec4a0811580e77cda3716f3fe63f" prot="public" static="yes" mutable="no">
+        <type>const char *</type>
+        <definition>const char* classPathName</definition>
+        <argsstring></argsstring>
+        <name>classPathName</name>
+        <initializer>= &quot;com/framework/shareduid/bit64/Native&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="34" column="19" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="64_2jni_2native_8cpp_1adcbcdf560c75be2638492e5b66bc9fdc" prot="public" static="yes" mutable="no">
+        <type>const JNINativeMethod</type>
+        <definition>const JNINativeMethod methods[]</definition>
+        <argsstring>[]</argsstring>
+        <name>methods</name>
+        <initializer>= {
+  {&quot;add&quot;, &quot;(II)<ref refid="frameworks__core_2jni_2android_2opengl_2util_8cpp_1a9587e352abb49fe36ac5f3e79881dfb9" kindref="member">I</ref>&quot;, (void*)<ref refid="android__media__MicrophoneInfo_8cpp_1a211a4bb86e8b7f96c39f1da04308c9c9" kindref="member">add</ref> },
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="36" column="30" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="64_2jni_2native_8cpp_1ae75b29b16d1be4a39251b3301c5d6a3d" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>jint</type>
+        <definition>static jint add</definition>
+        <argsstring>(JNIEnv *, jobject, jint a, jint b)</argsstring>
+        <name>add</name>
+        <param>
+          <type>JNIEnv *</type>
+        </param>
+        <param>
+          <type>jobject</type>
+        </param>
+        <param>
+          <type>jint</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>jint</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="28" column="1" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="28" bodyend="32"/>
+      </memberdef>
+      <memberdef kind="function" id="64_2jni_2native_8cpp_1ac9bb1a093a28aab58ac7888b43b08e20" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>static int registerNativeMethods</definition>
+        <argsstring>(JNIEnv *env, const char *className, const JNINativeMethod *gMethods, int numMethods)</argsstring>
+        <name>registerNativeMethods</name>
+        <param>
+          <type>JNIEnv *</type>
+          <declname>env</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>className</declname>
+        </param>
+        <param>
+          <type>const JNINativeMethod *</type>
+          <declname>gMethods</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>numMethods</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="43" column="12" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="43" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="64_2jni_2native_8cpp_1acf41795c9f63ab7c78c89d140dd12e2f" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>static int registerNatives</definition>
+        <argsstring>(JNIEnv *env)</argsstring>
+        <name>registerNatives</name>
+        <param>
+          <type>JNIEnv *</type>
+          <declname>env</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="66" column="12" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="66" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="64_2jni_2native_8cpp_1a4557379bdb013820038b81acc5afb097" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>jint</type>
+        <definition>jint JNI_OnLoad</definition>
+        <argsstring>(JavaVM *vm, void *)</argsstring>
+        <name>JNI_OnLoad</name>
+        <param>
+          <type>JavaVM *</type>
+          <declname>vm</declname>
+        </param>
+        <param>
+          <type>void *</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" line="88" column="6" bodyfile="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp" bodystart="88" bodyend="112"/>
+        <references refid="64_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" compoundref="64_2jni_2native_8cpp" startline="25">ALOGE</references>
+        <references refid="64_2jni_2native_8cpp_1a15d5d9c34b4d5835e5467f3998c51991" compoundref="64_2jni_2native_8cpp" startline="24">ALOGI</references>
+        <references refid="unionUnionJNIEnvToVoid_1ab654ca87f3a1dfca38f3ae0889d6c41b" compoundref="32_2jni_2native_8cpp" startline="84">UnionJNIEnvToVoid::env</references>
+        <references refid="unionUnionJNIEnvToVoid_1a83918bbfc9384234f495035db4506220" compoundref="32_2jni_2native_8cpp" startline="85">UnionJNIEnvToVoid::venv</references>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2008<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="64_2jni_2native_8cpp_1a7ce0df38eb467e59f209470c8f5ac4e6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LOG_TAG<sp/>&quot;pmtest64<sp/>native.cpp&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;android/log.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdio.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;jni.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="64_2jni_2native_8cpp_1a15d5d9c34b4d5835e5467f3998c51991" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>ALOGI(...)<sp/>__android_log_print(ANDROID_LOG_INFO,<sp/>LOG_TAG,<sp/>__VA_ARGS__)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="64_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>ALOGE(...)<sp/>__android_log_print(ANDROID_LOG_ERROR,<sp/>LOG_TAG,<sp/>__VA_ARGS__)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>jint</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><ref refid="android__media__AudioProductStrategies_8cpp_1a211a4bb86e8b7f96c39f1da04308c9c9" kindref="member">add</ref>(JNIEnv<sp/>*</highlight><highlight class="comment">/*<sp/>env<sp/>*/</highlight><highlight class="normal">,<sp/>jobject<sp/></highlight><highlight class="comment">/*<sp/>thiz<sp/>*/</highlight><highlight class="normal">,<sp/>jint<sp/>a,<sp/>jint<sp/>b)<sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>result<sp/>=<sp/>a<sp/>+<sp/>b;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="64_2jni_2native_8cpp_1a15d5d9c34b4d5835e5467f3998c51991" kindref="member">ALOGI</ref>(</highlight><highlight class="stringliteral">&quot;%d<sp/>+<sp/>%d<sp/>=<sp/>%d&quot;</highlight><highlight class="normal">,<sp/>a,<sp/>b,<sp/>result);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>result;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*classPathName<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;com/framework/shareduid/bit64/Native&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>JNINativeMethod<sp/>methods[]<sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/>{</highlight><highlight class="stringliteral">&quot;add&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;(II)I&quot;</highlight><highlight class="normal">,<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*)add<sp/>},</highlight></codeline>
+<codeline lineno="38"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="41"><highlight class="comment"><sp/>*<sp/>Register<sp/>several<sp/>native<sp/>methods<sp/>for<sp/>one<sp/>class.</highlight></codeline>
+<codeline lineno="42"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>registerNativeMethods(JNIEnv*<sp/>env,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>className,</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>JNINativeMethod*<sp/>gMethods,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>numMethods)</highlight></codeline>
+<codeline lineno="45"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>jclass<sp/><ref refid="android__content__res__ObbScanner_8cpp_1a3fc854e85d4624a52bf44e444fd8cc23" kindref="member">clazz</ref>;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="android__content__res__ObbScanner_8cpp_1a3fc854e85d4624a52bf44e444fd8cc23" kindref="member">clazz</ref><sp/>=<sp/>env-&gt;FindClass(className);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(clazz<sp/>==<sp/>NULL)<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="64_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" kindref="member">ALOGE</ref>(</highlight><highlight class="stringliteral">&quot;Native<sp/>registration<sp/>unable<sp/>to<sp/>find<sp/>class<sp/>&apos;%s&apos;&quot;</highlight><highlight class="normal">,<sp/>className);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>JNI_FALSE;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(env-&gt;RegisterNatives(clazz,<sp/>gMethods,<sp/>numMethods)<sp/>&lt;<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="64_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" kindref="member">ALOGE</ref>(</highlight><highlight class="stringliteral">&quot;RegisterNatives<sp/>failed<sp/>for<sp/>&apos;%s&apos;&quot;</highlight><highlight class="normal">,<sp/>className);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>JNI_FALSE;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>JNI_TRUE;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="62"><highlight class="comment"><sp/>*<sp/>Register<sp/>native<sp/>methods<sp/>for<sp/>all<sp/>classes<sp/>we<sp/>know<sp/>about.</highlight></codeline>
+<codeline lineno="63"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="64"><highlight class="comment"><sp/>*<sp/>returns<sp/>JNI_TRUE<sp/>on<sp/>success.</highlight></codeline>
+<codeline lineno="65"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>registerNatives(JNIEnv*<sp/>env)</highlight></codeline>
+<codeline lineno="67"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!registerNativeMethods(env,<sp/>classPathName,</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>methods,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(methods)<sp/>/<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(methods[0])))<sp/>{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>JNI_FALSE;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>JNI_TRUE;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>----------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="80"><highlight class="comment"><sp/>*<sp/>This<sp/>is<sp/>called<sp/>by<sp/>the<sp/>VM<sp/>when<sp/>the<sp/>shared<sp/>library<sp/>is<sp/>first<sp/>loaded.</highlight></codeline>
+<codeline lineno="81"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>JNIEnv*<sp/>env;</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>venv;</highlight></codeline>
+<codeline lineno="86"><highlight class="normal">}<sp/><ref refid="unionUnionJNIEnvToVoid" kindref="compound">UnionJNIEnvToVoid</ref>;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="64_2jni_2native_8cpp_1a4557379bdb013820038b81acc5afb097" refkind="member"><highlight class="normal">jint<sp/><ref refid="32_2jni_2native_8cpp_1a4557379bdb013820038b81acc5afb097" kindref="member">JNI_OnLoad</ref>(JavaVM*<sp/>vm,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/></highlight><highlight class="comment">/*<sp/>reserved<sp/>*/</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="89"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="unionUnionJNIEnvToVoid" kindref="compound">UnionJNIEnvToVoid</ref><sp/>uenv;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>uenv.<ref refid="unionUnionJNIEnvToVoid_1a83918bbfc9384234f495035db4506220" kindref="member">venv</ref><sp/>=<sp/>NULL;</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/>jint<sp/>result<sp/>=<sp/>-1;</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>JNIEnv*<sp/>env<sp/>=<sp/>NULL;</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="64_2jni_2native_8cpp_1a15d5d9c34b4d5835e5467f3998c51991" kindref="member">ALOGI</ref>(</highlight><highlight class="stringliteral">&quot;JNI_OnLoad&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(vm-&gt;GetEnv(&amp;uenv.<ref refid="unionUnionJNIEnvToVoid_1a83918bbfc9384234f495035db4506220" kindref="member">venv</ref>,<sp/>JNI_VERSION_1_4)<sp/>!=<sp/>JNI_OK)<sp/>{</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="64_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" kindref="member">ALOGE</ref>(</highlight><highlight class="stringliteral">&quot;ERROR:<sp/>GetEnv<sp/>failed&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">goto</highlight><highlight class="normal"><sp/>bail;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>env<sp/>=<sp/>uenv.<ref refid="unionUnionJNIEnvToVoid_1ab654ca87f3a1dfca38f3ae0889d6c41b" kindref="member">env</ref>;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(registerNatives(env)<sp/>!=<sp/>JNI_TRUE)<sp/>{</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="64_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" kindref="member">ALOGE</ref>(</highlight><highlight class="stringliteral">&quot;ERROR:<sp/>registerNatives<sp/>failed&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">goto</highlight><highlight class="normal"><sp/>bail;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>result<sp/>=<sp/>JNI_VERSION_1_4;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal">bail:</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>result;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/tests/hosttests/test-apps/SharedUid/64/jni/native.cpp"/>
+  </compounddef>
+</doxygen>

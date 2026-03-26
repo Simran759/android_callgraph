@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="Adapter_8java" kind="file" language="Java">
+    <compoundname>Adapter.java</compoundname>
+    <innerclass refid="interfaceandroid_1_1widget_1_1Adapter" prot="public">android::widget::Adapter</innerclass>
+    <innernamespace refid="namespaceandroid_1_1widget">android::widget</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2006<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">android.widget;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.Nullable;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.database.DataSetObserver;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.view.View;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.view.ViewGroup;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="interfaceandroid_1_1widget_1_1Adapter" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">interface<sp/></highlight><highlight class="normal"><ref refid="interfaceandroid_1_1widget_1_1Adapter" kindref="compound">Adapter</ref><sp/>{</highlight></codeline>
+<codeline lineno="40" refid="interfaceandroid_1_1widget_1_1Adapter_1a5ca1d4cb74e29faca62e46fddffae0b3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1a5ca1d4cb74e29faca62e46fddffae0b3" kindref="member">registerDataSetObserver</ref>(<ref refid="classandroid_1_1database_1_1DataSetObserver" kindref="compound">DataSetObserver</ref><sp/>observer);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="interfaceandroid_1_1widget_1_1Adapter_1a1f93ae538201a05a53cbea68f6fc2048" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1a1f93ae538201a05a53cbea68f6fc2048" kindref="member">unregisterDataSetObserver</ref>(<ref refid="classandroid_1_1database_1_1DataSetObserver" kindref="compound">DataSetObserver</ref><sp/>observer);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="interfaceandroid_1_1widget_1_1Adapter_1ac6776bc310dbb9837cc26297507cb89e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1ac6776bc310dbb9837cc26297507cb89e" kindref="member">getCount</ref>();<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="64" refid="interfaceandroid_1_1widget_1_1Adapter_1a250fcc33fc0dddbebe4cdf5361677b51" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>Object<sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1a250fcc33fc0dddbebe4cdf5361677b51" kindref="member">getItem</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>position);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="72" refid="interfaceandroid_1_1widget_1_1Adapter_1a7356bc0624ffca9ff18702be780f54ac" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1a7356bc0624ffca9ff18702be780f54ac" kindref="member">getItemId</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>position);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="80" refid="interfaceandroid_1_1widget_1_1Adapter_1aa1aea185eb752edbddd44b0c194d3c87" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1aa1aea185eb752edbddd44b0c194d3c87" kindref="member">hasStableIds</ref>();</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100" refid="interfaceandroid_1_1widget_1_1Adapter_1a3b78dfe0f0952a0c3efb5ece5ed9c17b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1view_1_1View" kindref="compound">View</ref><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1a3b78dfe0f0952a0c3efb5ece5ed9c17b" kindref="member">getView</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>position,<sp/><ref refid="classandroid_1_1view_1_1View" kindref="compound">View</ref><sp/>convertView,<sp/><ref refid="classandroid_1_1view_1_1ViewGroup" kindref="compound">ViewGroup</ref><sp/>parent);</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="interfaceandroid_1_1widget_1_1Adapter_1a662211e008d292af437b7bc8997261ef" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1a662211e008d292af437b7bc8997261ef" kindref="member">IGNORE_ITEM_VIEW_TYPE</ref><sp/>=<sp/><ref refid="classandroid_1_1widget_1_1AdapterView" kindref="compound">AdapterView</ref>.<ref refid="classandroid_1_1widget_1_1AdapterView_1aa8102c6d344b885e9012801bd54daaad" kindref="member">ITEM_VIEW_TYPE_IGNORE</ref>;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="124" refid="interfaceandroid_1_1widget_1_1Adapter_1aa50bd7e4168a86401e0d711172446044" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1aa50bd7e4168a86401e0d711172446044" kindref="member">getItemViewType</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>position);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="139" refid="interfaceandroid_1_1widget_1_1Adapter_1aa17cdbefa4a3b40d35d69e30480e8a42" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1aa17cdbefa4a3b40d35d69e30480e8a42" kindref="member">getViewTypeCount</ref>();</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="141" refid="interfaceandroid_1_1widget_1_1Adapter_1a4aece0c2fb53e1d3842af0f6ba688962" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1a4aece0c2fb53e1d3842af0f6ba688962" kindref="member">NO_SELECTION</ref><sp/>=<sp/>Integer.MIN_VALUE;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/></highlight></codeline>
+<codeline lineno="149" refid="interfaceandroid_1_1widget_1_1Adapter_1abdbf590dcf4b7d40a80bb7091b57c1b4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1abdbf590dcf4b7d40a80bb7091b57c1b4" kindref="member">isEmpty</ref>();</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="interfaceandroid_1_1widget_1_1Adapter_1adba9f91b85acd3f4a9917cd358ddd2f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal"><sp/>@Nullable<sp/>CharSequence[]<sp/><ref refid="interfaceandroid_1_1widget_1_1Adapter_1adba9f91b85acd3f4a9917cd358ddd2f0" kindref="member">getAutofillOptions</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="168"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/android/widget/Adapter.java"/>
+  </compounddef>
+</doxygen>

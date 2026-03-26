@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AccountAndUser_8java" kind="file" language="Java">
+    <compoundname>AccountAndUser.java</compoundname>
+    <innerclass refid="classandroid_1_1accounts_1_1AccountAndUser" prot="public">android::accounts::AccountAndUser</innerclass>
+    <innernamespace refid="namespaceandroid_1_1accounts">android::accounts</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2012<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">android.accounts;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.Nullable;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.compat.annotation.UnsupportedAppUsage;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="classandroid_1_1accounts_1_1AccountAndUser" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1accounts_1_1AccountAndUser" kindref="compound">AccountAndUser</ref><sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/>@UnsupportedAppUsage</highlight></codeline>
+<codeline lineno="29" refid="classandroid_1_1accounts_1_1AccountAndUser_1a0dace19d41339b20307e7c09a5396271" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1Account" kindref="compound">Account</ref><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a0dace19d41339b20307e7c09a5396271" kindref="member">account</ref>;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/>@UnsupportedAppUsage</highlight></codeline>
+<codeline lineno="31" refid="classandroid_1_1accounts_1_1AccountAndUser_1a55386c46a1abc3087166739af9d20f2f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a55386c46a1abc3087166739af9d20f2f" kindref="member">userId</ref>;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/>@UnsupportedAppUsage</highlight></codeline>
+<codeline lineno="34" refid="classandroid_1_1accounts_1_1AccountAndUser_1a84a726c1d4e93e695e423e7a0bf33e41" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a84a726c1d4e93e695e423e7a0bf33e41" kindref="member">AccountAndUser</ref>(<ref refid="classandroid_1_1accounts_1_1Account" kindref="compound">Account</ref><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a0dace19d41339b20307e7c09a5396271" kindref="member">account</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a55386c46a1abc3087166739af9d20f2f" kindref="member">userId</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.account<sp/>=<sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a0dace19d41339b20307e7c09a5396271" kindref="member">account</ref>;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>this.userId<sp/>=<sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a55386c46a1abc3087166739af9d20f2f" kindref="member">userId</ref>;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="classandroid_1_1accounts_1_1AccountAndUser_1acf6b47c38f8a294282ca4d9bbe3d4cc0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1acf6b47c38f8a294282ca4d9bbe3d4cc0" kindref="member">equals</ref>(@Nullable<sp/>Object<sp/>o)<sp/>{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">this</highlight><highlight class="normal"><sp/>==<sp/>o)<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!(o<sp/>instanceof<sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser" kindref="compound">AccountAndUser</ref>))<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser" kindref="compound">AccountAndUser</ref><sp/>other<sp/>=<sp/>(<ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a84a726c1d4e93e695e423e7a0bf33e41" kindref="member">AccountAndUser</ref>)<sp/>o;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>this.account.<ref refid="classandroid_1_1accounts_1_1Account_1a52afb8b68fef6124d0571e46385decb6" kindref="member">equals</ref>(other.<ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a0dace19d41339b20307e7c09a5396271" kindref="member">account</ref>)</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;&amp;<sp/>this.userId<sp/>==<sp/>other.<ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a55386c46a1abc3087166739af9d20f2f" kindref="member">userId</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="48" refid="classandroid_1_1accounts_1_1AccountAndUser_1a6d24e015a10471de06e1d8c279ee2104" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a6d24e015a10471de06e1d8c279ee2104" kindref="member">hashCode</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a0dace19d41339b20307e7c09a5396271" kindref="member">account</ref>.<ref refid="classandroid_1_1accounts_1_1Account_1a21979b258f1add544437f98fee085b66" kindref="member">hashCode</ref>()<sp/>+<sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a55386c46a1abc3087166739af9d20f2f" kindref="member">userId</ref>;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="classandroid_1_1accounts_1_1AccountAndUser_1a4de0a991aa4309c1f3ab42fc252fb956" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a4de0a991aa4309c1f3ab42fc252fb956" kindref="member">toString</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a0dace19d41339b20307e7c09a5396271" kindref="member">account</ref>.<ref refid="classandroid_1_1accounts_1_1Account_1a7e3d35c22008cd88087235720b2cb426" kindref="member">toString</ref>()<sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>u&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="classandroid_1_1accounts_1_1AccountAndUser_1a55386c46a1abc3087166739af9d20f2f" kindref="member">userId</ref>;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="55"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/android/accounts/AccountAndUser.java"/>
+  </compounddef>
+</doxygen>

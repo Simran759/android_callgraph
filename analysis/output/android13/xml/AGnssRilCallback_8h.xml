@@ -1,0 +1,593 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AGnssRilCallback_8h" kind="file" language="C++">
+    <compoundname>AGnssRilCallback.h</compoundname>
+    <includes local="no">android/hardware/gnss/1.0/IAGnssRil.h</includes>
+    <includes local="no">android/hardware/gnss/BnAGnssRilCallback.h</includes>
+    <includes local="no">log/log.h</includes>
+    <includes refid="Utils_8h" local="yes">Utils.h</includes>
+    <includes local="yes">jni.h</includes>
+    <includedby refid="AGnssRil_8h" local="yes">analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRil.h</includedby>
+    <includedby refid="AGnssRilCallback_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRilCallback.cpp</includedby>
+    <incdepgraph>
+      <node id="60">
+        <label>android_runtime/Log.h</label>
+        <link refid="frameworks__core_2jni_2include_2android__runtime_2Log_8h"/>
+      </node>
+      <node id="37">
+        <label>base/enums.h</label>
+      </node>
+      <node id="55">
+        <label>stdarg.h</label>
+      </node>
+      <node id="1">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRilCallback.h</label>
+        <link refid="AGnssRilCallback_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>runtime_globals.h</label>
+        <link refid="runtime__globals_8h"/>
+        <childnode refid="43" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>android/hardware/gnss/BnGnss.h</label>
+      </node>
+      <node id="58">
+        <label>assert.h</label>
+      </node>
+      <node id="52">
+        <label>iterator</label>
+      </node>
+      <node id="29">
+        <label>class_flags.h</label>
+        <link refid="class__flags_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>base/casts.h</label>
+      </node>
+      <node id="14">
+        <label>stdint.h</label>
+      </node>
+      <node id="36">
+        <label>base/atomic.h</label>
+      </node>
+      <node id="46">
+        <label>heap_poisoning.h</label>
+        <link refid="heap__poisoning_8h"/>
+      </node>
+      <node id="12">
+        <label>utils/Errors.h</label>
+        <link refid="Errors_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>errno.h</label>
+      </node>
+      <node id="34">
+        <label>dex/primitive.h</label>
+      </node>
+      <node id="16">
+        <label>string</label>
+      </node>
+      <node id="35">
+        <label>object.h</label>
+        <link refid="object_8h"/>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>dex/dex_file_types.h</label>
+      </node>
+      <node id="9">
+        <label>android_runtime/AndroidRuntime.h</label>
+        <link refid="AndroidRuntime_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>android/hardware/gnss/1.0/IGnss.h</label>
+      </node>
+      <node id="24">
+        <label>string.h</label>
+        <link refid="string_8h"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>read_barrier_config.h</label>
+        <link refid="read__barrier__config_8h"/>
+      </node>
+      <node id="44">
+        <label>object_reference.h</label>
+        <link refid="object__reference_8h"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>base/bit_utils.h</label>
+      </node>
+      <node id="57">
+        <label>utils/VectorImpl.h</label>
+        <link refid="VectorImpl_8h"/>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>android/hardware/gnss/BnAGnssRilCallback.h</label>
+      </node>
+      <node id="2">
+        <label>android/hardware/gnss/1.0/IAGnssRil.h</label>
+      </node>
+      <node id="50">
+        <label>verify_object.h</label>
+        <link refid="verify__object_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>base/locks.h</label>
+        <link refid="locks_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>string_view</label>
+      </node>
+      <node id="11">
+        <label>pthread.h</label>
+      </node>
+      <node id="5">
+        <label>Utils.h</label>
+        <link refid="Utils_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>class.h</label>
+        <link refid="class_8h"/>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>sys/types.h</label>
+      </node>
+      <node id="30">
+        <label>class_status.h</label>
+        <link refid="class__status_8h"/>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>nativehelper/JNIHelp.h</label>
+      </node>
+      <node id="40">
+        <label>vector</label>
+      </node>
+      <node id="22">
+        <label>new</label>
+      </node>
+      <node id="45">
+        <label>array</label>
+      </node>
+      <node id="53">
+        <label>array.h</label>
+        <link refid="array_8h"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>utils/TypeHelpers.h</label>
+        <link refid="TypeHelpers_8h"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>utils/Unicode.h</label>
+        <link refid="Unicode_8h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>read_barrier_option.h</label>
+        <link refid="read__barrier__option_8h"/>
+      </node>
+      <node id="56">
+        <label>utils/Vector.h</label>
+        <link refid="Vector_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>object_array.h</label>
+        <link refid="object__array_8h"/>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>iosfwd</label>
+      </node>
+      <node id="41">
+        <label>base/macros.h</label>
+      </node>
+      <node id="18">
+        <label>iostream</label>
+      </node>
+      <node id="4">
+        <label>log/log.h</label>
+      </node>
+      <node id="38">
+        <label>obj_ptr.h</label>
+        <link refid="obj__ptr_8h"/>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>dex/modifiers.h</label>
+      </node>
+      <node id="17">
+        <label>utils/String16.h</label>
+        <link refid="String16_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>jni.h</label>
+      </node>
+      <node id="19">
+        <label>utils/String8.h</label>
+        <link refid="String8_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>type_traits</label>
+      </node>
+      <node id="59">
+        <label>utils/threads.h</label>
+      </node>
+      <node id="54">
+        <label>base/iteration_range.h</label>
+      </node>
+      <node id="43">
+        <label>base/globals.h</label>
+      </node>
+      <node id="47">
+        <label>offsets.h</label>
+        <link refid="offsets_8h"/>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="7">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRilCallback.cpp</label>
+        <link refid="AGnssRilCallback_8cpp"/>
+      </node>
+      <node id="3">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_location_GnssLocationProvider.cpp</label>
+        <link refid="com__android__server__location__GnssLocationProvider_8cpp"/>
+      </node>
+      <node id="1">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRilCallback.h</label>
+        <link refid="AGnssRilCallback_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRil.h</label>
+        <link refid="AGnssRil_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/Gnss.h</label>
+        <link refid="Gnss_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/Gnss.cpp</label>
+        <link refid="Gnss_8cpp"/>
+      </node>
+      <node id="4">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRil.cpp</label>
+        <link refid="AGnssRil_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="classandroid_1_1gnss_1_1AGnssRilCallbackAidl" prot="public">android::gnss::AGnssRilCallbackAidl</innerclass>
+    <innerclass refid="classandroid_1_1gnss_1_1AGnssRilCallback__V1__0" prot="public">android::gnss::AGnssRilCallback_V1_0</innerclass>
+    <innerclass refid="classandroid_1_1gnss_1_1AGnssRilCallback" prot="public">android::gnss::AGnssRilCallback</innerclass>
+    <innerclass refid="structandroid_1_1gnss_1_1AGnssRilCallbackUtil" prot="public">android::gnss::AGnssRilCallbackUtil</innerclass>
+    <innernamespace refid="namespaceandroid">android</innernamespace>
+    <innernamespace refid="namespaceandroid_1_1gnss">android::gnss</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2021<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_ANDROID_SERVER_GNSS_AGNSSRILCALLBACK_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_ANDROID_SERVER_GNSS_AGNSSRILCALLBACK_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>LOG_TAG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>LOG_TAG<sp/>must<sp/>be<sp/>defined<sp/>before<sp/>including<sp/>this<sp/>file.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;android/hardware/gnss/1.0/IAGnssRil.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;android/hardware/gnss/BnAGnssRilCallback.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;log/log.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Utils_8h" kindref="compound">Utils.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;jni.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespaceandroid_1_1gnss" kindref="compound">android::gnss</ref><sp/>{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="namespaceandroid_1_1gnss_1a51951657fa740f1cdad9d62d012791d6" kindref="member">AGnssRil_class_init_once</ref>(JNIEnv*<sp/>env,<sp/>jclass<sp/>clazz);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="38"><highlight class="comment"><sp/>*<sp/>AGnssRilCallbackAidl<sp/>class<sp/>implements<sp/>the<sp/>callback<sp/>methods<sp/>required<sp/>by<sp/>the</highlight></codeline>
+<codeline lineno="39"><highlight class="comment"><sp/>*<sp/>android::hardware::gnss::IAGnssRil<sp/>interface.</highlight></codeline>
+<codeline lineno="40"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="classandroid_1_1gnss_1_1AGnssRilCallbackAidl" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1gnss_1_1AGnssRilCallbackAidl" kindref="compound">AGnssRilCallbackAidl</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>android::hardware::gnss::BnAGnssRilCallback<sp/>{</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1aaebb21f5f1267a639833357f02b410be" kindref="member">binder::Status</ref><sp/><ref refid="classandroid_1_1gnss_1_1AGnssRilCallbackAidl_1a2c68c0f38e1c130eb8bc858a1ddda702" kindref="member">requestSetIdCb</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>setIdflag)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1aaebb21f5f1267a639833357f02b410be" kindref="member">binder::Status</ref><sp/><ref refid="classandroid_1_1gnss_1_1AGnssRilCallbackAidl_1a1db3180b273c7a326c17a8ac4becdca1" kindref="member">requestRefLocCb</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="48"><highlight class="comment"><sp/>*<sp/>AGnssRilCallback_V1_0<sp/>implements<sp/>callback<sp/>methods<sp/>required<sp/>by<sp/>the<sp/>IAGnssRilCallback<sp/>1.0</highlight></codeline>
+<codeline lineno="49"><highlight class="comment"><sp/>*<sp/>interface.</highlight></codeline>
+<codeline lineno="50"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="classandroid_1_1gnss_1_1AGnssRilCallback__V1__0" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1gnss_1_1AGnssRilCallback__V1__0" kindref="compound">AGnssRilCallback_V1_0</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>android::hardware::gnss::V1_0::IAGnssRilCallback<sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Methods<sp/>from<sp/>::android::hardware::gps::V1_0::IAGnssRilCallback<sp/>follow.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>hardware::Return&lt;void&gt;<sp/><ref refid="classandroid_1_1gnss_1_1AGnssRilCallback__V1__0_1ae7b5b6a3761c16ed6f13e6daaff76036" kindref="member">requestSetIdCb</ref>(uint32_t<sp/>setIdflag)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>hardware::Return&lt;void&gt;<sp/><ref refid="classandroid_1_1gnss_1_1AGnssRilCallback__V1__0_1a7269b804dc05fdd8313658c520ae9190" kindref="member">requestRefLocCb</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="classandroid_1_1gnss_1_1AGnssRilCallback" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1gnss_1_1AGnssRilCallback" kindref="compound">AGnssRilCallback</ref><sp/>{</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="60" refid="classandroid_1_1gnss_1_1AGnssRilCallback_1ae3280d857c8b03dfae72905c3b6ee5d8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1gnss_1_1AGnssRilCallback_1ae3280d857c8b03dfae72905c3b6ee5d8" kindref="member">AGnssRilCallback</ref>()<sp/>{}</highlight></codeline>
+<codeline lineno="61" refid="classandroid_1_1gnss_1_1AGnssRilCallback_1adba2c9c52106aceb23ec8b7adf9e97bd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1sp" kindref="compound">sp&lt;AGnssRilCallbackAidl&gt;</ref><sp/><ref refid="classandroid_1_1gnss_1_1AGnssRilCallback_1adba2c9c52106aceb23ec8b7adf9e97bd" kindref="member">getAidl</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(callbackAidl<sp/>==<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackAidl<sp/>=<sp/><ref refid="classandroid_1_1sp_1a8013f4bc8c2191ebb6de92742b424ab0" kindref="member">sp&lt;AGnssRilCallbackAidl&gt;::make</ref>();</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>callbackAidl;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="classandroid_1_1gnss_1_1AGnssRilCallback_1aa221c0665ff123591a59607c4f437ff9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1sp" kindref="compound">sp&lt;AGnssRilCallback_V1_0&gt;</ref><sp/><ref refid="classandroid_1_1gnss_1_1AGnssRilCallback_1aa221c0665ff123591a59607c4f437ff9" kindref="member">getV1_0</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(callbackV1_0<sp/>==<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>callbackV1_0<sp/>=<sp/><ref refid="classandroid_1_1sp_1a8013f4bc8c2191ebb6de92742b424ab0" kindref="member">sp&lt;AGnssRilCallback_V1_0&gt;::make</ref>();</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>callbackV1_0;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1sp" kindref="compound">sp&lt;AGnssRilCallbackAidl&gt;</ref><sp/>callbackAidl;</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1sp" kindref="compound">sp&lt;AGnssRilCallback_V1_0&gt;</ref><sp/>callbackV1_0;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="structandroid_1_1gnss_1_1AGnssRilCallbackUtil" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structandroid_1_1gnss_1_1AGnssRilCallbackUtil" kindref="compound">AGnssRilCallbackUtil</ref><sp/>{</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="structandroid_1_1gnss_1_1AGnssRilCallbackUtil_1a634ad46d579345f910f925cc6df7d08f" kindref="member">requestSetIdCb</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>setIdflag);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="structandroid_1_1gnss_1_1AGnssRilCallbackUtil_1ab033bd6f19ca6bcd240820a973c8a0ff" kindref="member">requestRefLocCb</ref>();</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structandroid_1_1gnss_1_1AGnssRilCallbackUtil" kindref="compound">AGnssRilCallbackUtil</ref>()<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="86"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>android::gnss</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_ANDROID_SERVER_GNSS_AGNSSRILCALLBACK_H</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRilCallback.h"/>
+  </compounddef>
+</doxygen>

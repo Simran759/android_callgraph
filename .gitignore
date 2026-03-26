@@ -1,0 +1,68 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.log
+*.sqlite
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+venv/
+.env/
+.envrc/
+
+# -----------------------------
+# VS Code
+# -----------------------------
+.vscode/
+.history/
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# AOSP Source Code (VERY LARGE)
+# -----------------------------
+analysis/source/
+aosp_sources/
+
+# -----------------------------
+# Generated Call Graph Data
+# -----------------------------
+parser/callgraph_matrix.bin
+parser/callgraph_db.bin
+parser/*.bin
+
+# -----------------------------
+# Generated Graphs
+# -----------------------------
+graphs/
+analysis/output/
+analysis/xml/
+analysis/latex
+
+# -----------------------------
+# Flatbuffers Generated Code
+# -----------------------------
+flatbuffers_schema/*.py
+
+# -----------------------------
+# Temporary Files
+# -----------------------------
+*.tmp
+*.cache
+
+# -----------------------------
+# Node / Frontend build
+# -----------------------------
+node_modules/
+dist/
+build/

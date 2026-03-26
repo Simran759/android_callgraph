@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AdbManager_8java" kind="file" language="Java">
+    <compoundname>AdbManager.java</compoundname>
+    <innerclass refid="classandroid_1_1debug_1_1AdbManager" prot="public">android::debug::AdbManager</innerclass>
+    <innernamespace refid="namespaceandroid_1_1debug">android::debug</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2018<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="namespaceandroid_1_1debug" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">android.debug;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.RequiresPermission;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.SystemApi;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.SystemService;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.Context;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.RemoteException;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal">@SystemApi</highlight></codeline>
+<codeline lineno="30"><highlight class="normal">@SystemService(<ref refid="classandroid_1_1content_1_1Context" kindref="compound">Context</ref>.<ref refid="classandroid_1_1content_1_1Context_1a2bd942c9b2f0c25cbfa97178bc213fef" kindref="member">ADB_SERVICE</ref>)</highlight></codeline>
+<codeline lineno="31" refid="classandroid_1_1debug_1_1AdbManager" refkind="compound"><highlight class="normal">public<sp/>class<sp/><ref refid="classandroid_1_1debug_1_1AdbManager" kindref="compound">AdbManager</ref><sp/>{</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/><ref refid="com__android__server__hint__HintManagerService_8cpp_1afc3d101f633a076cc1ca84b85b6224b2" kindref="member">TAG</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;AdbManager&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequiresPermission(android.Manifest.permission.MANAGE_DEBUGGING)</highlight></codeline>
+<codeline lineno="42" refid="classandroid_1_1debug_1_1AdbManager_1a6db0ec9333acfeff7e8d73ca9dd67813" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>WIRELESS_DEBUG_STATE_CHANGED_ACTION<sp/>=</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;com.android.server.adb.WIRELESS_DEBUG_STATUS&quot;;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequiresPermission(android.Manifest.permission.MANAGE_DEBUGGING)</highlight></codeline>
+<codeline lineno="51" refid="classandroid_1_1debug_1_1AdbManager_1a86e81723450c8398042be4bfd208d028" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>WIRELESS_DEBUG_PAIRED_DEVICES_ACTION<sp/>=</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;com.android.server.adb.WIRELESS_DEBUG_PAIRED_DEVICES&quot;;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequiresPermission(android.Manifest.permission.MANAGE_DEBUGGING)</highlight></codeline>
+<codeline lineno="65" refid="classandroid_1_1debug_1_1AdbManager_1a622655cb8359114712c6c911b41abbac" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>WIRELESS_DEBUG_PAIRING_RESULT_ACTION<sp/>=</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;com.android.server.adb.WIRELESS_DEBUG_PAIRING_RESULT&quot;;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="classandroid_1_1debug_1_1AdbManager_1af1de0d028ca64b81e1d9f2bdff913e51" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>WIRELESS_DEVICES_EXTRA<sp/>=<sp/>&quot;devices_map&quot;;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="classandroid_1_1debug_1_1AdbManager_1a687bbf3b7a55377c19f929ac69f78a09" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>WIRELESS_STATUS_EXTRA<sp/>=<sp/>&quot;<ref refid="diskconfig_8h_1ade818037fd6c985038ff29656089758d" kindref="member">status</ref>&quot;;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="classandroid_1_1debug_1_1AdbManager_1a71809f3ea6a563a4c91bf7d03902a332" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>WIRELESS_PAIR_DEVICE_EXTRA<sp/>=<sp/>&quot;pair_device&quot;;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="classandroid_1_1debug_1_1AdbManager_1abb55f9b3f49b4db40cdf0e254136a89b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>WIRELESS_PAIRING_CODE_EXTRA<sp/>=<sp/>&quot;pairing_code&quot;;</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="classandroid_1_1debug_1_1AdbManager_1a4bf249e92736cb208a6052e406a4f795" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>WIRELESS_DEBUG_PORT_EXTRA<sp/>=<sp/>&quot;adb_port&quot;;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="classandroid_1_1debug_1_1AdbManager_1ad3fe751d7f65a67fb8e4be88a59dfd26" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>WIRELESS_STATUS_FAIL<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="classandroid_1_1debug_1_1AdbManager_1a09ea5a2b0440c3437611fb1bc0fa5598" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>WIRELESS_STATUS_SUCCESS<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="classandroid_1_1debug_1_1AdbManager_1a12a433bad430edfc851699209a8aa500" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>WIRELESS_STATUS_CANCELLED<sp/>=<sp/>2;</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129" refid="classandroid_1_1debug_1_1AdbManager_1a4a6d5a7e3f7dc3ff56ffbd16767add4c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>WIRELESS_STATUS_PAIRING_CODE<sp/>=<sp/>3;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="classandroid_1_1debug_1_1AdbManager_1afd698641083f2aea899f154e5500af2e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>WIRELESS_STATUS_CONNECTED<sp/>=<sp/>4;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143" refid="classandroid_1_1debug_1_1AdbManager_1a744cea506b68cbcac5f8410e0ad9b800" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/>static<sp/>final<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>WIRELESS_STATUS_DISCONNECTED<sp/>=<sp/>5;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>private<sp/>final<sp/><ref refid="classandroid_1_1content_1_1Context" kindref="compound">Context</ref><sp/>mContext;</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>private<sp/>final<sp/>IAdbManager<sp/><ref refid="AbstractRemoteService_8java_1a19d42b0d4a752c742f6e10ae67e52144" kindref="member">mService</ref>;</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="classandroid_1_1debug_1_1AdbManager_1a41486d9993ea1a5b05842125035e9b8e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/><ref refid="classandroid_1_1debug_1_1AdbManager" kindref="compound">AdbManager</ref>(<ref refid="classandroid_1_1content_1_1Context" kindref="compound">Context</ref><sp/>context,<sp/>IAdbManager<sp/>service)<sp/>{</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mContext<sp/>=<sp/>context;</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractRemoteService_8java_1a19d42b0d4a752c742f6e10ae67e52144" kindref="member">mService</ref><sp/>=<sp/>service;</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>@SystemApi</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequiresPermission(android.Manifest.permission.MANAGE_DEBUGGING)</highlight></codeline>
+<codeline lineno="162" refid="classandroid_1_1debug_1_1AdbManager_1aeae88a79ee058dca6faeb9a23b6c3d8a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>isAdbWifiSupported()<sp/>{</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="AbstractRemoteService_8java_1a19d42b0d4a752c742f6e10ae67e52144" kindref="member">mService</ref>.isAdbWifiSupported();</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(<ref refid="classandroid_1_1os_1_1RemoteException" kindref="compound">RemoteException</ref><sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/>e.<ref refid="classandroid_1_1os_1_1RemoteException_1a5a258f004ec48f08f15a922d6b31196e" kindref="member">rethrowFromSystemServer</ref>();</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>@SystemApi</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>@RequiresPermission(android.Manifest.permission.MANAGE_DEBUGGING)</highlight></codeline>
+<codeline lineno="177" refid="classandroid_1_1debug_1_1AdbManager_1a11f9364c6be695c08350952cbd29f3b6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>public<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>isAdbWifiQrSupported()<sp/>{</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="AbstractRemoteService_8java_1a19d42b0d4a752c742f6e10ae67e52144" kindref="member">mService</ref>.isAdbWifiQrSupported();</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">catch</highlight><highlight class="normal"><sp/>(<ref refid="classandroid_1_1os_1_1RemoteException" kindref="compound">RemoteException</ref><sp/>e)<sp/>{</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">throw</highlight><highlight class="normal"><sp/>e.<ref refid="classandroid_1_1os_1_1RemoteException_1a5a258f004ec48f08f15a922d6b31196e" kindref="member">rethrowFromSystemServer</ref>();</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="184"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/android/debug/AdbManager.java"/>
+  </compounddef>
+</doxygen>

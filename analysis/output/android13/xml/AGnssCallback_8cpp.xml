@@ -1,0 +1,613 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AGnssCallback_8cpp" kind="file" language="C++">
+    <compoundname>AGnssCallback.cpp</compoundname>
+    <includes refid="AGnssCallback_8h" local="yes">AGnssCallback.h</includes>
+    <incdepgraph>
+      <node id="63">
+        <label>android_runtime/Log.h</label>
+        <link refid="frameworks__core_2jni_2include_2android__runtime_2Log_8h"/>
+      </node>
+      <node id="41">
+        <label>base/enums.h</label>
+      </node>
+      <node id="58">
+        <label>stdarg.h</label>
+      </node>
+      <node id="6">
+        <label>arpa/inet.h</label>
+      </node>
+      <node id="45">
+        <label>runtime_globals.h</label>
+        <link refid="runtime__globals_8h"/>
+        <childnode refid="46" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>android/hardware/gnss/BnGnss.h</label>
+      </node>
+      <node id="61">
+        <label>assert.h</label>
+      </node>
+      <node id="55">
+        <label>iterator</label>
+      </node>
+      <node id="33">
+        <label>class_flags.h</label>
+        <link refid="class__flags_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>base/casts.h</label>
+      </node>
+      <node id="18">
+        <label>stdint.h</label>
+      </node>
+      <node id="40">
+        <label>base/atomic.h</label>
+      </node>
+      <node id="49">
+        <label>heap_poisoning.h</label>
+        <link refid="heap__poisoning_8h"/>
+      </node>
+      <node id="16">
+        <label>utils/Errors.h</label>
+        <link refid="Errors_8h"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>errno.h</label>
+      </node>
+      <node id="38">
+        <label>dex/primitive.h</label>
+      </node>
+      <node id="20">
+        <label>string</label>
+      </node>
+      <node id="39">
+        <label>object.h</label>
+        <link refid="object_8h"/>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>dex/dex_file_types.h</label>
+      </node>
+      <node id="13">
+        <label>android_runtime/AndroidRuntime.h</label>
+        <link refid="AndroidRuntime_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>android/hardware/gnss/1.0/IGnss.h</label>
+      </node>
+      <node id="28">
+        <label>string.h</label>
+        <link refid="string_8h"/>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>read_barrier_config.h</label>
+        <link refid="read__barrier__config_8h"/>
+      </node>
+      <node id="47">
+        <label>object_reference.h</label>
+        <link refid="object__reference_8h"/>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>base/bit_utils.h</label>
+      </node>
+      <node id="60">
+        <label>utils/VectorImpl.h</label>
+        <link refid="VectorImpl_8h"/>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>verify_object.h</label>
+        <link refid="verify__object_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>base/locks.h</label>
+        <link refid="locks_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>string_view</label>
+      </node>
+      <node id="2">
+        <label>AGnssCallback.h</label>
+        <link refid="AGnssCallback_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>pthread.h</label>
+      </node>
+      <node id="9">
+        <label>Utils.h</label>
+        <link refid="Utils_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>class.h</label>
+        <link refid="class_8h"/>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>sys/types.h</label>
+      </node>
+      <node id="5">
+        <label>android/hardware/gnss/BnAGnssCallback.h</label>
+      </node>
+      <node id="34">
+        <label>class_status.h</label>
+        <link refid="class__status_8h"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>nativehelper/JNIHelp.h</label>
+      </node>
+      <node id="8">
+        <label>vector</label>
+      </node>
+      <node id="3">
+        <label>android/hardware/gnss/1.0/IAGnss.h</label>
+      </node>
+      <node id="26">
+        <label>new</label>
+      </node>
+      <node id="48">
+        <label>array</label>
+      </node>
+      <node id="56">
+        <label>array.h</label>
+        <link refid="array_8h"/>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>utils/TypeHelpers.h</label>
+        <link refid="TypeHelpers_8h"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>utils/Unicode.h</label>
+        <link refid="Unicode_8h"/>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>read_barrier_option.h</label>
+        <link refid="read__barrier__option_8h"/>
+      </node>
+      <node id="59">
+        <label>utils/Vector.h</label>
+        <link refid="Vector_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>object_array.h</label>
+        <link refid="object__array_8h"/>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>iosfwd</label>
+      </node>
+      <node id="44">
+        <label>base/macros.h</label>
+      </node>
+      <node id="1">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssCallback.cpp</label>
+        <link refid="AGnssCallback_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>iostream</label>
+      </node>
+      <node id="7">
+        <label>log/log.h</label>
+      </node>
+      <node id="42">
+        <label>obj_ptr.h</label>
+        <link refid="obj__ptr_8h"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>dex/modifiers.h</label>
+      </node>
+      <node id="21">
+        <label>utils/String16.h</label>
+        <link refid="String16_8h"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>jni.h</label>
+      </node>
+      <node id="23">
+        <label>utils/String8.h</label>
+        <link refid="String8_8h"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>type_traits</label>
+      </node>
+      <node id="62">
+        <label>utils/threads.h</label>
+      </node>
+      <node id="4">
+        <label>android/hardware/gnss/2.0/IAGnss.h</label>
+      </node>
+      <node id="57">
+        <label>base/iteration_range.h</label>
+      </node>
+      <node id="46">
+        <label>base/globals.h</label>
+      </node>
+      <node id="50">
+        <label>offsets.h</label>
+        <link refid="offsets_8h"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <innernamespace refid="namespaceandroid">android</innernamespace>
+    <innernamespace refid="namespaceandroid_1_1gnss">android::gnss</innernamespace>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="AGnssCallback_8cpp_1a7ce0df38eb467e59f209470c8f5ac4e6" prot="public" static="no">
+        <name>LOG_TAG</name>
+        <initializer>&quot;AGnssCbJni&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_services/core/jni/gnss/AGnssCallback.cpp" line="17" column="9" bodyfile="analysis/source/android13/frameworks_services/core/jni/gnss/AGnssCallback.cpp" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2021<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="AGnssCallback_8cpp_1a7ce0df38eb467e59f209470c8f5ac4e6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LOG_TAG<sp/>&quot;AGnssCbJni&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="AGnssCallback_8h" kindref="compound">AGnssCallback.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespaceandroid_1_1gnss" kindref="compound">android::gnss</ref><sp/>{</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">using</highlight><highlight class="normal"><sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1aaebb21f5f1267a639833357f02b410be" kindref="member">binder::Status</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">using</highlight><highlight class="normal"><sp/><ref refid="android__os__HwBinder_8cpp_1abe7ddaeae424169fe9673306f5d70828" kindref="member">hardware::Return</ref>;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keyword">using</highlight><highlight class="normal"><sp/>hardware::Void;</highlight></codeline>
+<codeline lineno="26" refid="namespaceandroid_1_1gnss_1a222ff4df11c65b175da39726c9a10de4" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">using</highlight><highlight class="normal"><sp/><ref refid="namespaceandroid_1_1gnss_1a222ff4df11c65b175da39726c9a10de4" kindref="member">IAGnssCallback_V1_0</ref><sp/>=<sp/>android::hardware::gnss::V1_0::IAGnssCallback;</highlight></codeline>
+<codeline lineno="27" refid="namespaceandroid_1_1gnss_1ad9d82f03c5eb46a51b09cd949ff27f36" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">using</highlight><highlight class="normal"><sp/><ref refid="namespaceandroid_1_1gnss_1ad9d82f03c5eb46a51b09cd949ff27f36" kindref="member">IAGnssCallback_V2_0</ref><sp/>=<sp/>android::hardware::gnss::V2_0::IAGnssCallback;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal">jmethodID<sp/>method_reportAGpsStatus;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="namespaceandroid_1_1gnss_1ab5ea342aa587af1e3e7cb35d3367fc84" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="namespaceandroid_1_1gnss_1ab5ea342aa587af1e3e7cb35d3367fc84" kindref="member">AGnss_class_init_once</ref>(JNIEnv*<sp/>env,<sp/>jclass<sp/>clazz)<sp/>{</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/>method_reportAGpsStatus<sp/>=<sp/>env-&gt;GetMethodID(<ref refid="android__content__res__ObbScanner_8cpp_1a3fc854e85d4624a52bf44e444fd8cc23" kindref="member">clazz</ref>,<sp/></highlight><highlight class="stringliteral">&quot;reportAGpsStatus&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;(II[B)V&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="classandroid_1_1gnss_1_1AGnssCallbackAidl_1a87ebb4585c14b8ad01053cc87b81f7eb" refkind="member"><highlight class="normal"><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1aaebb21f5f1267a639833357f02b410be" kindref="member">Status</ref><sp/><ref refid="classandroid_1_1gnss_1_1AGnssCallbackAidl_1a87ebb4585c14b8ad01053cc87b81f7eb" kindref="member">AGnssCallbackAidl::agnssStatusCb</ref>(<ref refid="AGnss_8cpp_1ac49ccde9edd4ce9861a0490b466e7002" kindref="member">AGnssType</ref><sp/>type,<sp/>AGnssStatusValue<sp/><ref refid="diskconfig_8h_1ade818037fd6c985038ff29656089758d" kindref="member">status</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structandroid_1_1gnss_1_1AGnssCallbackUtil_1a8aa928da315b233691c34927b302bb5b" kindref="member">AGnssCallbackUtil::agnssStatusCbImpl</ref>(<ref refid="android__hardware__display__DisplayViewport_8cpp_1a5b285760c63f92c3899334d38d2a79d2" kindref="member">type</ref>,<sp/><ref refid="diskconfig_8h_1ade818037fd6c985038ff29656089758d" kindref="member">status</ref>);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>Status::ok();</highlight></codeline>
+<codeline lineno="42"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="classandroid_1_1gnss_1_1AGnssCallback__V1__0_1acb18c0e6b83fa96ae9df2bca621c60f6" refkind="member"><highlight class="normal">Return&lt;void&gt;<sp/><ref refid="classandroid_1_1gnss_1_1AGnssCallback__V1__0_1acb18c0e6b83fa96ae9df2bca621c60f6" kindref="member">AGnssCallback_V1_0::agnssStatusIpV6Cb</ref>(</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>IAGnssCallback_V1_0::AGnssStatusIpV6&amp;<sp/>agps_status)<sp/>{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>JNIEnv*<sp/>env<sp/>=<sp/><ref refid="Utils_8cpp_1a0c9e86e5f19ddf23c12c4aab34ff042f" kindref="member">getJniEnv</ref>();</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>jbyteArray<sp/>byteArray<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>byteArray<sp/>=<sp/>env-&gt;NewByteArray(16);</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(byteArray<sp/>!=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>env-&gt;SetByteArrayRegion(byteArray,<sp/>0,<sp/>16,<sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>jbyte*)(agps_status.ipV6Addr.data()));</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="32_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" kindref="member">ALOGE</ref>(</highlight><highlight class="stringliteral">&quot;Unable<sp/>to<sp/>allocate<sp/>byte<sp/>array<sp/>for<sp/>IPv6<sp/>address.&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>IF_ALOGD()<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>log<sp/>the<sp/>IP<sp/>for<sp/>reference<sp/>in<sp/>case<sp/>there<sp/>is<sp/>a<sp/>bogus<sp/>value<sp/>pushed<sp/>by<sp/>HAL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>str[INET6_ADDRSTRLEN];</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>inet_ntop(AF_INET6,<sp/>agps_status.ipV6Addr.data(),<sp/>str,<sp/>INET6_ADDRSTRLEN);</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ifc__utils_8c_1a3ea251726157989ab536aeaeb06f3d35" kindref="member">ALOGD</ref>(</highlight><highlight class="stringliteral">&quot;AGPS<sp/>IP<sp/>is<sp/>v6:<sp/>%s&quot;</highlight><highlight class="normal">,<sp/>str);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>jsize<sp/>byteArrayLength<sp/>=<sp/>byteArray<sp/>!=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal"><sp/>?<sp/>env-&gt;GetArrayLength(byteArray)<sp/>:<sp/>0;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>ALOGV(</highlight><highlight class="stringliteral">&quot;Passing<sp/>AGPS<sp/>IP<sp/>addr:<sp/>size<sp/>%d&quot;</highlight><highlight class="normal">,<sp/>byteArrayLength);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>env-&gt;CallVoidMethod(<ref refid="Utils_8cpp_1ac34f332736f65931082f24f0b9f6311f" kindref="member">mCallbacksObj</ref>,<sp/>method_reportAGpsStatus,<sp/>agps_status.type,</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>agps_status.status,<sp/>byteArray);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>checkAndClearExceptionFromCallback(env,<sp/>__FUNCTION__);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(byteArray)<sp/>{</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>env-&gt;DeleteLocalRef(byteArray);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>Void();</highlight></codeline>
+<codeline lineno="75"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="classandroid_1_1gnss_1_1AGnssCallback__V1__0_1a73e893a678017ddff27d501fc8e8f814" refkind="member"><highlight class="normal">Return&lt;void&gt;<sp/><ref refid="classandroid_1_1gnss_1_1AGnssCallback__V1__0_1a73e893a678017ddff27d501fc8e8f814" kindref="member">AGnssCallback_V1_0::agnssStatusIpV4Cb</ref>(</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>IAGnssCallback_V1_0::AGnssStatusIpV4&amp;<sp/>agps_status)<sp/>{</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/>JNIEnv*<sp/>env<sp/>=<sp/><ref refid="Utils_8cpp_1a0c9e86e5f19ddf23c12c4aab34ff042f" kindref="member">getJniEnv</ref>();</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>jbyteArray<sp/>byteArray<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>ipAddr<sp/>=<sp/>agps_status.ipV4Addr;</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>byteArray<sp/>=<sp/>convertToIpV4(ipAddr);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>IF_ALOGD()<sp/>{</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="87"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<sp/>log<sp/>the<sp/>IP<sp/>for<sp/>reference<sp/>in<sp/>case<sp/>there<sp/>is<sp/>a<sp/>bogus<sp/>value<sp/>pushed<sp/>by</highlight></codeline>
+<codeline lineno="88"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<sp/>HAL.</highlight></codeline>
+<codeline lineno="89"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>str[INET_ADDRSTRLEN];</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>inet_ntop(AF_INET,<sp/>&amp;ipAddr,<sp/>str,<sp/>INET_ADDRSTRLEN);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ifc__utils_8c_1a3ea251726157989ab536aeaeb06f3d35" kindref="member">ALOGD</ref>(</highlight><highlight class="stringliteral">&quot;AGPS<sp/>IP<sp/>is<sp/>v4:<sp/>%s&quot;</highlight><highlight class="normal">,<sp/>str);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>jsize<sp/>byteArrayLength<sp/>=<sp/>byteArray<sp/>!=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal"><sp/>?<sp/>env-&gt;GetArrayLength(byteArray)<sp/>:<sp/>0;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>ALOGV(</highlight><highlight class="stringliteral">&quot;Passing<sp/>AGPS<sp/>IP<sp/>addr:<sp/>size<sp/>%d&quot;</highlight><highlight class="normal">,<sp/>byteArrayLength);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>env-&gt;CallVoidMethod(<ref refid="Utils_8cpp_1ac34f332736f65931082f24f0b9f6311f" kindref="member">mCallbacksObj</ref>,<sp/>method_reportAGpsStatus,<sp/>agps_status.type,</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>agps_status.status,<sp/>byteArray);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>checkAndClearExceptionFromCallback(env,<sp/>__FUNCTION__);</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(byteArray)<sp/>{</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>env-&gt;DeleteLocalRef(byteArray);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>Void();</highlight></codeline>
+<codeline lineno="106"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal">jbyteArray<sp/>AGnssCallback_V1_0::convertToIpV4(uint32_t<sp/>ip)<sp/>{</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(INADDR_NONE<sp/>==<sp/>ip)<sp/>{</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>JNIEnv*<sp/>env<sp/>=<sp/><ref refid="Utils_8cpp_1a0c9e86e5f19ddf23c12c4aab34ff042f" kindref="member">getJniEnv</ref>();</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>jbyteArray<sp/>byteArray<sp/>=<sp/>env-&gt;NewByteArray(4);</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(byteArray<sp/>==<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="32_2jni_2native_8cpp_1afaa15f22f36f95df4eecd9256880d1f6" kindref="member">ALOGE</ref>(</highlight><highlight class="stringliteral">&quot;Unable<sp/>to<sp/>allocate<sp/>byte<sp/>array<sp/>for<sp/>IPv4<sp/>address&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>jbyte<sp/>ipv4[4];</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/>ALOGV(</highlight><highlight class="stringliteral">&quot;Converting<sp/>IPv4<sp/>address<sp/>byte<sp/>array<sp/>(net_order)<sp/>%x&quot;</highlight><highlight class="normal">,<sp/>ip);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>memcpy(ipv4,<sp/>&amp;ip,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(ipv4));</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>env-&gt;SetByteArrayRegion(byteArray,<sp/>0,<sp/>4,<sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>jbyte*)ipv4);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>byteArray;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="classandroid_1_1gnss_1_1AGnssCallback__V2__0_1a498d1d419d55a6ed3afd8a14b48867e7" refkind="member"><highlight class="normal">Return&lt;void&gt;<sp/><ref refid="classandroid_1_1gnss_1_1AGnssCallback__V2__0_1a498d1d419d55a6ed3afd8a14b48867e7" kindref="member">AGnssCallback_V2_0::agnssStatusCb</ref>(<ref refid="AGnss_8cpp_1ac49ccde9edd4ce9861a0490b466e7002" kindref="member">IAGnssCallback_V2_0::AGnssType</ref><sp/>type,</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IAGnssCallback_V2_0::AGnssStatusValue<sp/><ref refid="diskconfig_8h_1ade818037fd6c985038ff29656089758d" kindref="member">status</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structandroid_1_1gnss_1_1AGnssCallbackUtil_1a8aa928da315b233691c34927b302bb5b" kindref="member">AGnssCallbackUtil::agnssStatusCbImpl</ref>(<ref refid="android__hardware__display__DisplayViewport_8cpp_1a5b285760c63f92c3899334d38d2a79d2" kindref="member">type</ref>,<sp/><ref refid="diskconfig_8h_1ade818037fd6c985038ff29656089758d" kindref="member">status</ref>);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>Void();</highlight></codeline>
+<codeline lineno="131"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>android::gnss</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_services/core/jni/gnss/AGnssCallback.cpp"/>
+  </compounddef>
+</doxygen>

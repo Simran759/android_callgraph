@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AppOps_8md" kind="file" language="Markdown">
+    <compoundname>AppOps.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">&lt;!--</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>Copyright<sp/>(C)<sp/>2020<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal"><sp/><sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>limitations<sp/>under<sp/>the<sp/>License</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>--&gt;</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">#<sp/>App-ops</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">App-ops<sp/>are<sp/>used<sp/>for<sp/>two<sp/>purposes:<sp/>Access<sp/>control<sp/>and<sp/>tracking.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">App-ops<sp/>cover<sp/>a<sp/>wide<sp/>variety<sp/>of<sp/>functionality<sp/>from<sp/>helping<sp/>with<sp/>runtime<sp/>permissions<sp/>to<sp/>battery</highlight></codeline>
+<codeline><highlight class="normal">consumption<sp/>tracking.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">App-ops<sp/>are<sp/>defined<sp/>in<sp/>`AppOpsManager`<sp/>as<sp/>`OP_...`<sp/>and<sp/>need<sp/>to<sp/>be<sp/>continuously<sp/>numbered.<sp/>The</highlight></codeline>
+<codeline><highlight class="normal">integer<sp/>values<sp/>of<sp/>the<sp/>app-ops<sp/>are<sp/>not<sp/>exposed.<sp/>For<sp/>app-ops<sp/>visible<sp/>to<sp/>3rd<sp/>party<sp/>apps,</highlight></codeline>
+<codeline><highlight class="normal">the<sp/>name<sp/>of<sp/>the<sp/>app-op<sp/>might<sp/>be<sp/>exposed<sp/>as<sp/>`OPSTR_`.<sp/>As<sp/>the<sp/>integers<sp/>are<sp/>not<sp/>part<sp/>of<sp/>the<sp/>API,<sp/>they</highlight></codeline>
+<codeline><highlight class="normal">might<sp/>(and<sp/>have)<sp/>changed<sp/>between<sp/>platform<sp/>versions<sp/>and<sp/>OEM<sp/>implementations.</highlight></codeline>
+<codeline><highlight class="normal">`AppOpsManager.opToPublicName`<sp/>and<sp/>`AppOpsManager.strOpToOp`<sp/>allow<sp/>for<sp/>conversion<sp/>between<sp/>integer</highlight></codeline>
+<codeline><highlight class="normal">and<sp/>string<sp/>identifier<sp/>for<sp/>the<sp/>op.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>App-ops<sp/>as<sp/>access<sp/>restrictions</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">App-ops<sp/>can<sp/>either<sp/>be<sp/>controlled<sp/>for<sp/>each<sp/>[uid](../os/Users.md#int-uid)<sp/>or<sp/>for<sp/>each<sp/>package.<sp/>Which</highlight></codeline>
+<codeline><highlight class="normal">one<sp/>is<sp/>used<sp/>depends<sp/>on<sp/>the<sp/>API<sp/>provider<sp/>maintaining<sp/>this<sp/>app-op.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">For<sp/>any<sp/>security<sp/>or<sp/>privacy<sp/>related<sp/>app-ops<sp/>the<sp/>provider<sp/>needs<sp/>to<sp/>control<sp/>the<sp/>app-op<sp/>per<sp/>uid</highlight></codeline>
+<codeline><highlight class="normal">as<sp/>all<sp/>security<sp/>and<sp/>privacy<sp/>is<sp/>based<sp/>on<sp/>uid<sp/>in<sp/>Android.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">App-op<sp/>used<sp/>for<sp/>non-security<sp/>related<sp/>tasks<sp/>are<sp/>usually<sp/>controlled<sp/>per<sp/>package<sp/>to<sp/>provide<sp/>finer</highlight></codeline>
+<codeline><highlight class="normal">granularity.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Setting<sp/>the<sp/>app-op<sp/>mode</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">To<sp/>control<sp/>access<sp/>the<sp/>app-op<sp/>can<sp/>be<sp/>set<sp/>to:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`MODE_DEFAULT`</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>Default<sp/>behavior,<sp/>might<sp/>differ<sp/>from<sp/>app-op<sp/>to<sp/>app-op</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`MODE_ALLOWED`</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>Allow<sp/>the<sp/>access</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`MODE_FOREGROUND`</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>Allow<sp/>the<sp/>access<sp/>but<sp/>only<sp/>if<sp/>the<sp/>app<sp/>is<sp/>currently<sp/>in<sp/>the<sp/>[foreground](#foreground)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`MODE_IGNORED`</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>Don&apos;t<sp/>allow<sp/>the<sp/>access,<sp/>i.e.<sp/>don&apos;t<sp/>perform<sp/>the<sp/>requested<sp/>action<sp/>or<sp/>return<sp/>placeholder<sp/>data</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`MODE_ERRORED`</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>Throw<sp/>a<sp/>`SecurityException`<sp/>on<sp/>access.<sp/>This<sp/>can<sp/>be<sp/>suppressed<sp/>by<sp/>using<sp/>a<sp/>`...noThrow`<sp/>method<sp/>to</highlight></codeline>
+<codeline><highlight class="normal">check<sp/>the<sp/>mode</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>initial<sp/>state<sp/>of<sp/>an<sp/>app-op<sp/>is<sp/>defined<sp/>in<sp/>`AppOpsManager.sOpDefaultMode`.<sp/>Confusingly<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">initial<sp/>state<sp/>is<sp/>often<sp/>not<sp/>`MODE_DEFAULT`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Per-package<sp/>modes<sp/>can<sp/>be<sp/>set<sp/>using<sp/>`AppOpsManager.setMode`<sp/>and<sp/>per-uid<sp/>modes<sp/>can<sp/>be<sp/>set<sp/>using</highlight></codeline>
+<codeline><highlight class="normal">`AppOpsManager.setUidMode`.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Warning**:<sp/>Do<sp/>not<sp/>use<sp/>`setMode`<sp/>and<sp/>`setUidMode`<sp/>for<sp/>the<sp/>same<sp/>app-op.<sp/>Due<sp/>to<sp/>the<sp/>way<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">internal<sp/>storage<sp/>for<sp/>the<sp/>mode<sp/>works<sp/>this<sp/>can<sp/>lead<sp/>to<sp/>very<sp/>confusing<sp/>behavior.<sp/>If<sp/>this<sp/>ever<sp/>happened</highlight></codeline>
+<codeline><highlight class="normal">by<sp/>accident<sp/>this<sp/>needs<sp/>to<sp/>be<sp/>cleaned<sp/>up<sp/>for<sp/>any<sp/>affected<sp/>user<sp/>as<sp/>the<sp/>app-op<sp/>mode<sp/>is<sp/>retained<sp/>over</highlight></codeline>
+<codeline><highlight class="normal">reboot.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">App-ops<sp/>can<sp/>also<sp/>be<sp/>set<sp/>via<sp/>the<sp/>shell<sp/>using<sp/>the<sp/>`appops<sp/>set`<sp/>command.<sp/>The<sp/>target<sp/>package/uid<sp/>can<sp/>be</highlight></codeline>
+<codeline><highlight class="normal">defined<sp/>via<sp/>parameters<sp/>to<sp/>this<sp/>command.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>current<sp/>state<sp/>of<sp/>the<sp/>app-op<sp/>can<sp/>be<sp/>read<sp/>via<sp/>the<sp/>`appops<sp/>get`<sp/>command<sp/>or<sp/>via<sp/>`dumpsys<sp/>appops`.</highlight></codeline>
+<codeline><highlight class="normal">If<sp/>the<sp/>app-op<sp/>is<sp/>not<sp/>mentioned<sp/>in<sp/>the<sp/>output<sp/>the<sp/>app-op<sp/>is<sp/>in<sp/>it&apos;s<sp/>initial<sp/>state.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">For<sp/>example<sp/>`dumpsys<sp/>appops`:</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline><highlight class="normal">[...]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>Uid<sp/>2000:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>[...]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>COARSE_LOCATION:<sp/>mode=foreground</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>START_FOREGROUND:<sp/>mode=foreground</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>LEGACY_STORAGE:<sp/>mode=ignore</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>[...]</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Guarding<sp/>access<sp/>based<sp/>on<sp/>app-ops</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">API<sp/>providers<sp/>need<sp/>to<sp/>check<sp/>the<sp/>mode<sp/>returned<sp/>by<sp/>`AppOpsManager.noteOp`<sp/>if<sp/>they<sp/>are<sp/>are<sp/>allowing</highlight></codeline>
+<codeline><highlight class="normal">access<sp/>to<sp/>operations<sp/>gated<sp/>by<sp/>the<sp/>app-op.<sp/>`AppOpsManager.unsafeCheckOp`<sp/>should<sp/>be<sp/>used<sp/>to<sp/>check<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">mode<sp/>if<sp/>no<sp/>access<sp/>is<sp/>granted.<sp/>E.g.<sp/>this<sp/>can<sp/>be<sp/>for<sp/>displaying<sp/>app-op<sp/>state<sp/>in<sp/>the<sp/>UI<sp/>or<sp/>when</highlight></codeline>
+<codeline><highlight class="normal">checking<sp/>the<sp/>state<sp/>before<sp/>later<sp/>calling<sp/>`noteOp`<sp/>anyway.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">If<sp/>an<sp/>operation<sp/>refers<sp/>to<sp/>a<sp/>time<sp/>span<sp/>(e.g.<sp/>a<sp/>audio-recording<sp/>session)<sp/>the<sp/>API<sp/>provider<sp/>should</highlight></codeline>
+<codeline><highlight class="normal">use<sp/>`AppOpsManager.startOp`<sp/>and<sp/>`AppOpsManager.finishOp`<sp/>instead<sp/>of<sp/>`noteOp`.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`noteOp`<sp/>and<sp/>`startOp`<sp/>take<sp/>a<sp/>`packageName`<sp/>and<sp/>`attributionTag`<sp/>parameter.<sp/>These<sp/>need<sp/>to<sp/>be<sp/>read</highlight></codeline>
+<codeline><highlight class="normal">from<sp/>the<sp/>calling<sp/>app&apos;s<sp/>context<sp/>as<sp/>`Context.getOpPackageName`<sp/>and<sp/>`Context.getAttributionTag`,<sp/>then</highlight></codeline>
+<codeline><highlight class="normal">send<sp/>to<sp/>the<sp/>data<sp/>provider<sp/>and<sp/>then<sp/>passed<sp/>on<sp/>the<sp/>`noteOp`/`startOp`<sp/>method.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">####<sp/>App-ops<sp/>and<sp/>permissions</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Access<sp/>guarding<sp/>is<sp/>often<sp/>done<sp/>in<sp/>combination<sp/>with<sp/>permissions<sp/>using<sp/>[runtime<sp/>permissions</highlight></codeline>
+<codeline><highlight class="normal">](../permission/Permissions.md#runtime-permissions-and-app-ops)<sp/>or<sp/>[app-op<sp/>permissions</highlight></codeline>
+<codeline><highlight class="normal">](../permission/Permissions.md#app-op-permissions).<sp/>This<sp/>is<sp/>preferred<sp/>over<sp/>just<sp/>using<sp/>an<sp/>app-op</highlight></codeline>
+<codeline><highlight class="normal"><sp/>as<sp/>permissions<sp/>a<sp/>concept<sp/>more<sp/>familiar<sp/>to<sp/>app<sp/>developers.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Foreground</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>`AppOpsService`<sp/>tracks<sp/>the<sp/>apps&apos;<sp/>proc<sp/>state<sp/>(==<sp/>foreground-ness)<sp/>by<sp/>following<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">`ActivityManagerService`&apos;s<sp/>proc<sp/>state.<sp/>It<sp/>reduces<sp/>the<sp/>possible<sp/>proc<sp/>states<sp/>to<sp/>only<sp/>those<sp/>needed</highlight></codeline>
+<codeline><highlight class="normal">for<sp/>app-ops.<sp/>It<sp/>also<sp/>delays<sp/>the<sp/>changes<sp/>by<sp/>a<sp/>_settle<sp/>time_.<sp/>This<sp/>delay<sp/>is<sp/>needed<sp/>as<sp/>the<sp/>proc<sp/>state</highlight></codeline>
+<codeline><highlight class="normal">can<sp/>fluctuate<sp/>when<sp/>switching<sp/>apps.<sp/>By<sp/>delaying<sp/>the<sp/>change<sp/>the<sp/>appops<sp/>service<sp/>is<sp/>not<sp/>affected<sp/>by</highlight></codeline>
+<codeline><highlight class="normal">those.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">In<sp/>addition<sp/>to<sp/>proc<sp/>state,<sp/>the<sp/>`AppOpsService`<sp/>also<sp/>receives<sp/>process<sp/>capability<sp/>update<sp/>from<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">`ActivityManagerService`.<sp/>Proc<sp/>capability<sp/>specifies<sp/>what<sp/>while-in-use(`MODE_FOREGROUND`)<sp/>operations</highlight></codeline>
+<codeline><highlight class="normal"><sp/>the<sp/>proc<sp/>is<sp/>allowed<sp/>to<sp/>perform<sp/>in<sp/>its<sp/>current<sp/>proc<sp/>state.<sp/>There<sp/>are<sp/>three<sp/>proc<sp/>capabilities</highlight></codeline>
+<codeline><highlight class="normal"><sp/>defined<sp/>so<sp/>far:<sp/></highlight></codeline>
+<codeline><highlight class="normal">`PROCESS_CAPABILITY_FOREGROUND_LOCATION`,<sp/>`PROCESS_CAPABILITY_FOREGROUND_CAMERA`<sp/>and</highlight></codeline>
+<codeline><highlight class="normal">`PROCESS_CAPABILITY_FOREGROUND_MICROPHONE`,<sp/>they<sp/>correspond<sp/>to<sp/>the<sp/>while-in-use<sp/>operation<sp/>of</highlight></codeline>
+<codeline><highlight class="normal">location,<sp/>camera<sp/>and<sp/>microphone<sp/>(microphone<sp/>is<sp/>`RECORD_AUDIO`).</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">In<sp/>`ActivityManagerService`,<sp/>`PROCESS_STATE_TOP`<sp/>and<sp/>`PROCESS_STATE_PERSISTENT`<sp/>have<sp/>all</highlight></codeline>
+<codeline><highlight class="normal">three<sp/>capabilities,<sp/>`PROCESS_STATE_FOREGROUND_SERVICE`<sp/>has<sp/>capabilities<sp/>defined<sp/>by</highlight></codeline>
+<codeline><highlight class="normal"><sp/>`foregroundServiceType`<sp/>that<sp/>is<sp/>specified<sp/>in<sp/>foreground<sp/>service&apos;s<sp/>manifest<sp/>file.<sp/>A<sp/>client<sp/>process<sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/>can<sp/>pass<sp/>its<sp/>capabilities<sp/>to<sp/>service<sp/>using<sp/>`BIND_INCLUDE_CAPABILITIES`<sp/>flag.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>proc<sp/>state<sp/>and<sp/>capability<sp/>are<sp/>used<sp/>for<sp/>two<sp/>use<sp/>cases:<sp/>Firstly,<sp/>Tracking<sp/>remembers<sp/>the<sp/>proc<sp/>state</highlight></codeline>
+<codeline><highlight class="normal"><sp/>for<sp/>each<sp/>tracked<sp/>event.<sp/>Secondly,<sp/>`noteOp`/`checkOp`<sp/>calls<sp/>for<sp/>app-op<sp/>that<sp/>are<sp/>set<sp/>to</highlight></codeline>
+<codeline><highlight class="normal"><sp/>`MODE_FOREGROUND`<sp/>are<sp/>translated<sp/>using<sp/>the<sp/>`AppOpsService.UidState.evalMode`<sp/>method<sp/>into</highlight></codeline>
+<codeline><highlight class="normal"><sp/>`MODE_ALLOWED`<sp/>when<sp/>the<sp/>app<sp/>has<sp/>the<sp/>capability<sp/>and<sp/>`MODE_IGNORED`<sp/>when<sp/>the<sp/>app<sp/>does<sp/>not<sp/>have<sp/>the<sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/>capability.<sp/>`checkOpRaw`<sp/>calls<sp/>are<sp/>not<sp/>affected.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>current<sp/>proc<sp/>state<sp/>and<sp/>capability<sp/>for<sp/>an<sp/>app<sp/>can<sp/>be<sp/>read<sp/>from<sp/>`dumpsys<sp/>appops`.</highlight></codeline>
+<codeline><highlight class="normal">The<sp/>tracking<sp/>information<sp/>can<sp/>be<sp/>read<sp/>from<sp/>`dumpsys<sp/>appops`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline><highlight class="normal">Uid<sp/>u0a118:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>state=fg</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>capability=6</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Instantaneous<sp/>and<sp/>long<sp/>running<sp/>ops</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Some<sp/>events<sp/>such<sp/>as<sp/>reading<sp/>the<sp/>last<sp/>known<sp/>location<sp/>as<sp/>instantaneous<sp/>ops,<sp/>i.e.<sp/>they<sp/>happen</highlight></codeline>
+<codeline><highlight class="normal">without<sp/>taking<sp/>any<sp/>relevant<sp/>time.<sp/>The<sp/>data<sp/>provider<sp/>should<sp/>use<sp/>`noteOp`<sp/>to<sp/>signal<sp/>to<sp/>the<sp/>system</highlight></codeline>
+<codeline><highlight class="normal">that<sp/>such<sp/>an<sp/>event<sp/>happened.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">For<sp/>events<sp/>that<sp/>take<sp/>some<sp/>time<sp/>(such<sp/>as<sp/>recording<sp/>a<sp/>video)<sp/>the<sp/>data<sp/>provider<sp/>should<sp/>call<sp/>`startOp`</highlight></codeline>
+<codeline><highlight class="normal">at<sp/>the<sp/>beginning<sp/>of<sp/>the<sp/>event<sp/>and<sp/>`finishOp`<sp/>at<sp/>the<sp/>end<sp/>of<sp/>th<sp/>event.<sp/>It<sp/>is<sp/>uncommon<sp/>but<sp/>possible</highlight></codeline>
+<codeline><highlight class="normal">that<sp/>at<sp/>a<sp/>given<sp/>time<sp/>multiple<sp/>such<sp/>events<sp/>are<sp/>in<sp/>progress<sp/>and<sp/>hence<sp/>this<sp/>is<sp/>properly<sp/>handled.</highlight></codeline>
+<codeline><highlight class="normal">While<sp/>such<sp/>an<sp/>event<sp/>is<sp/>in<sp/>progress<sp/>the<sp/>app-op<sp/>is<sp/>considered<sp/>`active`.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">For<sp/>some<sp/>ops<sp/>both<sp/>instantaneous<sp/>and<sp/>long<sp/>running<sp/>ops<sp/>are<sp/>recorded,<sp/>e.g.<sp/>recoding<sp/>a<sp/>video<sp/>and<sp/>taking</highlight></codeline>
+<codeline><highlight class="normal">a<sp/>picture.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Forwarding<sp/>(==proxying)<sp/>operations<sp/>to<sp/>another<sp/>process</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Some<sp/>apps<sp/>are<sp/>forwarding<sp/>access<sp/>to<sp/>other<sp/>apps.<sp/>E.g.<sp/>an<sp/>app<sp/>might<sp/>get<sp/>the<sp/>location<sp/>from<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">system&apos;s<sp/>location<sp/>provider<sp/>and<sp/>then<sp/>send<sp/>the<sp/>location<sp/>further<sp/>to<sp/>a<sp/>3rd<sp/>app.<sp/>In<sp/>this<sp/>case<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">app<sp/>passing<sp/>on<sp/>the<sp/>data<sp/>needs<sp/>to<sp/>call<sp/>`AppOpsManager.noteProxyOp`<sp/>to<sp/>signal<sp/>the<sp/>access<sp/>proxying.</highlight></codeline>
+<codeline><highlight class="normal">This<sp/>might<sp/>also<sp/>make<sp/>sense<sp/>inside<sp/>of<sp/>a<sp/>single<sp/>app<sp/>if<sp/>the<sp/>access<sp/>is<sp/>forwarded<sp/>between<sp/>two</highlight></codeline>
+<codeline><highlight class="normal">attribution<sp/>tags<sp/>of<sp/>the<sp/>app.<sp/>In<sp/>this<sp/>case<sp/>an<sp/>app-op<sp/>is<sp/>noted<sp/>for<sp/>the<sp/>forwarding<sp/>app<sp/>(proxy)<sp/>and</highlight></codeline>
+<codeline><highlight class="normal">the<sp/>app<sp/>that<sp/>received<sp/>the<sp/>data<sp/>(proxied).<sp/>As<sp/>any<sp/>app<sp/>can<sp/>do<sp/>it<sp/>is<sp/>important<sp/>to<sp/>track<sp/>how<sp/>much<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">system<sp/>trusts<sp/>this<sp/>proxy-access-tracking.<sp/>For<sp/>more<sp/>details<sp/>see<sp/>`AppOpService.noteProxyOperation`.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>App-ops<sp/>for<sp/>tracking</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">App-ops<sp/>track<sp/>many<sp/>important<sp/>events,<sp/>including<sp/>all<sp/>accesses<sp/>to<sp/>runtime<sp/>permission<sp/>protected</highlight></codeline>
+<codeline><highlight class="normal">APIs.<sp/>This<sp/>is<sp/>done<sp/>by<sp/>tracking<sp/>when<sp/>an<sp/>app-op<sp/>was<sp/>noted<sp/>or<sp/>started.<sp/>The<sp/>tracked<sp/>data<sp/>can<sp/>only<sp/>be</highlight></codeline>
+<codeline><highlight class="normal">read<sp/>by<sp/>system<sp/>components.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">**Note:**<sp/>Only<sp/>`noteOp`/`startOp`<sp/>calls<sp/>are<sp/>tracked;<sp/>`unsafeCheckOp`<sp/>is<sp/>not<sp/>tracked.<sp/>Hence<sp/>it<sp/>is</highlight></codeline>
+<codeline><highlight class="normal">important<sp/>to<sp/>eventually<sp/>call<sp/>`noteOp`<sp/>or<sp/>`startOp`<sp/>when<sp/>providing<sp/>access<sp/>to<sp/>protected<sp/>operations</highlight></codeline>
+<codeline><highlight class="normal">or<sp/>data.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>tracking<sp/>information<sp/>can<sp/>be<sp/>read<sp/>from<sp/>`dumpsys<sp/>appops`<sp/>split<sp/>by<sp/>attribution<sp/>tag,<sp/>proc<sp/>state<sp/>and</highlight></codeline>
+<codeline><highlight class="normal">proxying<sp/>information<sp/>with<sp/>the<sp/>syntax</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline><highlight class="normal">Package<sp/>THE_PACKAGE_NAME:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>AN_APP_OP<sp/>(CURRENT_MODE):</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>ATTRIBUTION_TAG<sp/>(or<sp/>null<sp/>for<sp/>default<sp/>attribution)=[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>ACCESS_OR_REJECT:<sp/>[PROC_STATE-PROXYING_TAG]<sp/>TIME<sp/>proxy[INFO_ABOUT_PROXY<sp/>IF_PROXY_ACCESS]</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Example:</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline><highlight class="normal">Package<sp/>com.google.android.gms:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>READ_CONTACTS<sp/>(allow):</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>null=[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>Access:<sp/>[fgsvc-s]<sp/>2020-02-14<sp/>14:24:10.559<sp/>(-3d23h15m43s642ms)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>Access:<sp/>[fgsvc-tp]<sp/>2020-02-14<sp/>14:23:58.189<sp/>(-3d23h15m56s12ms)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>apkappcontext=[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>Access:<sp/>[fg-tp]<sp/>2020-02-17<sp/>14:24:54.721<sp/>(-23h14m59s480ms)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>com.google.android.gms.icing=[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>Access:<sp/>[fgsvc-tpd]<sp/>2020-02-14<sp/>14:26:27.018<sp/>(-3d23h13m27s183ms)<sp/>proxy[uid=10070,<sp/>pkg=com.android.providers.contacts,<sp/>attributionTag=null]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>Access:<sp/>[fg-tpd]<sp/>2020-02-18<sp/>02:26:08.711<sp/>(-11h13m45s490ms)<sp/>proxy[uid=10070,<sp/>pkg=com.android.providers.contacts,<sp/>attributionTag=null]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>Access:<sp/>[bg-tpd]<sp/>2020-02-14<sp/>14:34:55.310<sp/>(-3d23h4m58s891ms)<sp/>proxy[uid=10070,<sp/>pkg=com.android.providers.contacts,<sp/>attributionTag=null]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>]</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>MANAGE_EXTERNAL_STORAGE<sp/>(default):</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>null=[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>Reject:<sp/>[fg-s]2020-02-18<sp/>08:00:04.444<sp/>(-5h39m49s757ms)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>Reject:<sp/>[bg-s]2020-02-18<sp/>08:00:04.427<sp/>(-5h39m49s774ms)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>]</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">For<sp/>in<sp/>progress<sp/>ops<sp/>above<sp/>command<sp/>shows<sp/>the<sp/>amount<sp/>of<sp/>time<sp/>the<sp/>op<sp/>is<sp/>already<sp/>in<sp/>progress<sp/>for<sp/>and</highlight></codeline>
+<codeline><highlight class="normal">how<sp/>many<sp/>ops<sp/>have<sp/>been<sp/>started<sp/>and<sp/>not<sp/>yet<sp/>finished<sp/>for<sp/>this<sp/>package.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline><highlight class="normal">MONITOR_LOCATION<sp/>(allow<sp/>/<sp/>switch<sp/>COARSE_LOCATION=allow):</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>null=[</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Access:<sp/>[top-s]<sp/>2020-06-18<sp/>19:22:38.445<sp/>(-27s668ms)<sp/>duration=+27s670ms</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>Running<sp/>start<sp/>at:<sp/>+27s669ms</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>startNesting=2</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>]</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Tracking<sp/>an<sp/>app&apos;s<sp/>own<sp/>private<sp/>data<sp/>accesses</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">An<sp/>app<sp/>can<sp/>register<sp/>an<sp/>`AppOpsManager.OnOpNotedCallback`<sp/>to<sp/>[get<sp/>informed<sp/>about<sp/>what<sp/>accesses<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">system<sp/>is<sp/>tracking<sp/>for<sp/>it](https://developer.android.com/preview/privacy/data-access-auditing).</highlight></codeline>
+<codeline><highlight class="normal">As<sp/>each<sp/>runtime<sp/>permission<sp/>has<sp/>an<sp/>associated<sp/>app-op<sp/>this<sp/>API<sp/>is<sp/>particularly<sp/>useful<sp/>for<sp/>an<sp/>app</highlight></codeline>
+<codeline><highlight class="normal">that<sp/>want<sp/>to<sp/>find<sp/>unexpected<sp/>private<sp/>data<sp/>accesses.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">####<sp/>Implementation</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">The<sp/>goal<sp/>is<sp/>to<sp/>trigger<sp/>a<sp/>callback<sp/>to<sp/>`AppOpsManager.OnOpNotedCallback`<sp/>any<sp/>time<sp/>a<sp/>data<sp/>provider</highlight></codeline>
+<codeline><highlight class="normal">declares<sp/>that<sp/>data<sp/>was<sp/>sent<sp/>to<sp/>the<sp/>app<sp/>(i.e.<sp/>calls<sp/>`AppOpsManager.noteOp`).<sp/>There<sp/>are<sp/>four<sp/>cases</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">#####<sp/>Synchronous<sp/>data<sp/>accesses</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">This<sp/>is<sp/>the<sp/>case<sp/>where<sp/>the<sp/>client<sp/>calls<sp/>an<sp/>API<sp/>and<sp/>the<sp/>data<sp/>is<sp/>sent<sp/>back<sp/>as<sp/>the<sp/>return<sp/>value<sp/>of<sp/>this</highlight></codeline>
+<codeline><highlight class="normal">API<sp/>call.<sp/>E.g.<sp/>`LocationManager.getLastKnownLocation`<sp/>returns<sp/>the<sp/>last<sp/>known<sp/>location<sp/>as<sp/>the<sp/>return</highlight></codeline>
+<codeline><highlight class="normal">value<sp/>of<sp/>the<sp/>method<sp/>call.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">In<sp/>this<sp/>case</highlight></codeline>
+<codeline><highlight class="normal">1.<sp/>The<sp/>client<sp/>calls<sp/>into<sp/>a<sp/>Android<sp/>API<sp/>in<sp/>the<sp/>Android<sp/>framework,<sp/>e.g.<sp/>`LocationManager`</highlight></codeline>
+<codeline><highlight class="normal">2.<sp/>The<sp/>framework<sp/>code<sp/>calls<sp/>via<sp/>a<sp/>`Binder`<sp/>call<sp/>into<sp/>the<sp/>data<sp/>provider,<sp/>e.g.<sp/>the</highlight></codeline>
+<codeline><highlight class="normal">`LocationManagerService`<sp/>residing<sp/>in<sp/>the<sp/>system<sp/>server.</highlight></codeline>
+<codeline><highlight class="normal">3.<sp/>Somewhere<sp/>in<sp/>the<sp/>data<sp/>provider<sp/>the<sp/>data<sp/>provider<sp/>calls<sp/>`AppOpsManager.noteOp`<sp/>and<sp/>thereby</highlight></codeline>
+<codeline><highlight class="normal">declares<sp/>that<sp/>data<sp/>was<sp/>accessed.<sp/>This<sp/>data<sp/>access<sp/>is<sp/>recorded<sp/>in</highlight></codeline>
+<codeline><highlight class="normal">`AppOpsManager.sAppOpsNotedInThisBinderTransaction`</highlight></codeline>
+<codeline><highlight class="normal">4.<sp/>When<sp/>the<sp/>binder<sp/>call<sp/>returns<sp/>the<sp/>RPC<sp/>code<sp/>(`Binder`/`Parcel`)<sp/>calls</highlight></codeline>
+<codeline><highlight class="normal">`AppOpsManager.readAndLogNotedAppops`<sp/>which<sp/>checks<sp/>is<sp/>the<sp/>binder<sp/>return<sp/>value<sp/>contained<sp/>any</highlight></codeline>
+<codeline><highlight class="normal">prefix<sp/>indicating<sp/>that<sp/>data<sp/>was<sp/>accessed.<sp/>If<sp/>so<sp/>the<sp/>RPC<sp/>code<sp/>calls<sp/>`onNoted`<sp/>on<sp/>the<sp/>the<sp/>currently</highlight></codeline>
+<codeline><highlight class="normal">registered<sp/>`OnOpNotedCallback`.</highlight></codeline>
+<codeline><highlight class="normal">5.<sp/>The<sp/>rest<sp/>of<sp/>the<sp/>implementation<sp/>is<sp/>up<sp/>to<sp/>the<sp/>client,<sp/>but<sp/>one<sp/>to<sp/>use<sp/>the<sp/>callbacks<sp/>is<sp/>for<sp/><sp/>the</highlight></codeline>
+<codeline><highlight class="normal">client<sp/>to<sp/>take<sp/>a<sp/>stack<sp/>trace<sp/>in<sp/>the<sp/>`onNoted`<sp/>implementation.<sp/>This<sp/>stack<sp/>trace<sp/>allows<sp/>to<sp/>pin<sp/>point</highlight></codeline>
+<codeline><highlight class="normal">where<sp/>in<sp/>the<sp/>app&apos;s<sp/>code<sp/>the<sp/>data<sp/>access<sp/>came<sp/>from.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">![Syncronous<sp/>data<sp/>access<sp/>by<sp/>a<sp/>client<sp/>via<sp/>a<sp/>binder<sp/>call](sync-data-access.png)</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">In<sp/>above<sp/>graphics<sp/>you<sp/>can<sp/>see<sp/>that</highlight></codeline>
+<codeline><highlight class="normal">1.<sp/>an<sp/>app<sp/>(`com.app.A`,<sp/>red)<sp/>is<sp/>calling<sp/>into<sp/>the<sp/>android<sp/>framework</highlight></codeline>
+<codeline><highlight class="normal">(blue).</highlight></codeline>
+<codeline><highlight class="normal">1.<sp/>The<sp/>call<sp/>triggers<sp/>a<sp/>RPC<sp/>call<sp/>into<sp/>the<sp/>data<sp/>provider<sp/>(green).</highlight></codeline>
+<codeline><highlight class="normal">1.<sp/>The<sp/>data<sp/>provider<sp/>calls<sp/>`AppOpsManager.noteOp`<sp/>(first<sp/>star)</highlight></codeline>
+<codeline><highlight class="normal">1.<sp/>On<sp/>the<sp/>return<sp/>from<sp/>the<sp/>RPC<sp/>call<sp/>the<sp/>framework<sp/>code<sp/>(second<sp/>star)<sp/>realizes<sp/>that<sp/>there<sp/>was<sp/>a<sp/>data</highlight></codeline>
+<codeline><highlight class="normal">access<sp/>and<sp/>calls<sp/>`OnOpNotedCallback.onNoted`.</highlight></codeline>
+<codeline><highlight class="normal">1.<sp/>If<sp/>at<sp/>this<sp/>time<sp/>the<sp/>code<sp/>in<sp/>onNoted<sp/>would<sp/>take<sp/>a<sp/>stack<sp/>trace<sp/>it<sp/>would<sp/>get<sp/>what<sp/>is<sp/>in<sp/>the<sp/>gray</highlight></codeline>
+<codeline><highlight class="normal">box,<sp/>i.e.</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline><highlight class="normal">com.app.A.a</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>com.app.A.b</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>com.app.A.c</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>-<sp/>com.app.A.d</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-<sp/>android...Manager</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-<sp/>several<sp/>android<sp/>internal<sp/>RPC<sp/>methods</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-<sp/>com.app.B.onNoted<sp/>(extends<sp/>OnOpNotedCallback.onNoted)</highlight></codeline>
+<codeline><highlight class="normal">```</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">As<sp/>`onNoted`<sp/>also<sp/>reports<sp/>the<sp/>attributionTag<sp/>and<sp/>the<sp/>noted<sp/>op<sp/>the<sp/>app<sp/>can<sp/>now<sp/>build<sp/>a<sp/>mapping</highlight></codeline>
+<codeline><highlight class="normal">indicating<sp/>what<sp/>code<sp/>accesses<sp/>what<sp/>private<sp/>data.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">#####<sp/>Self<sp/>data<sp/>accesses</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">This<sp/>is<sp/>similar<sp/>to<sp/>the<sp/>[synchronous<sp/>data<sp/>access](#synchronous-data-accesses)<sp/>case<sp/>only<sp/>that<sp/>the<sp/>data</highlight></codeline>
+<codeline><highlight class="normal">provider<sp/>and<sp/>client<sp/>are<sp/>in<sp/>the<sp/>same<sp/>process.<sp/>In<sp/>this<sp/>case<sp/>Android&apos;s<sp/>RPC<sp/>code<sp/>is<sp/>no<sp/>involved<sp/>and</highlight></codeline>
+<codeline><highlight class="normal">`AppOpsManager.noteOp`<sp/>directly<sp/>triggers<sp/>`OnOpNotedCallback.onSelfNoted`.<sp/>This<sp/>should<sp/>be<sp/>a<sp/>uncommon</highlight></codeline>
+<codeline><highlight class="normal">case<sp/>as<sp/>it<sp/>is<sp/>uncommon<sp/>for<sp/>an<sp/>app<sp/>to<sp/>provide<sp/>data,<sp/>esp.<sp/>to<sp/>itself.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">If<sp/>an<sp/>app<sp/>takes<sp/>above<sp/>suggestion<sp/>and<sp/>collects<sp/>stack<sp/>traces<sp/>for<sp/>synchronous<sp/>accesses<sp/>self-accesses</highlight></codeline>
+<codeline><highlight class="normal">can<sp/>be<sp/>treated<sp/>in<sp/>the<sp/>same<sp/>way.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">#####<sp/>Async<sp/>data<sp/>accesses</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">There<sp/>are<sp/>cases<sp/>where<sp/>the<sp/>data<sp/>access<sp/>is<sp/>not<sp/>directly<sp/>triggered<sp/>via<sp/>an<sp/>API.<sp/>E.g.</highlight></codeline>
+<codeline><highlight class="normal">`LocationManager.requestLocationUpdates(listener)`<sp/>registers<sp/>a<sp/>callback.<sp/>Once<sp/>the<sp/>location<sp/>subsystem</highlight></codeline>
+<codeline><highlight class="normal">determines<sp/>a<sp/>location<sp/>it<sp/>calls<sp/>the<sp/>registered<sp/>listener<sp/>with<sp/>the<sp/>data.<sp/>There<sp/>can<sp/>be<sp/>quite<sp/>significant</highlight></codeline>
+<codeline><highlight class="normal">time<sp/>between<sp/>registering<sp/>the<sp/>listener<sp/>and<sp/>getting<sp/>the<sp/>data.<sp/>In<sp/>some<sp/>cases<sp/>(e.g.<sp/>Geo-fencing)<sp/>it</highlight></codeline>
+<codeline><highlight class="normal">might<sp/>take<sp/>days<sp/>and<sp/>the<sp/>app<sp/>registering<sp/>for<sp/>the<sp/>data<sp/>and<sp/>the<sp/>app<sp/>receiving<sp/>the<sp/>data<sp/>might<sp/>not<sp/>even</highlight></codeline>
+<codeline><highlight class="normal">be<sp/>the<sp/>same<sp/>process<sp/>or<sp/>even<sp/>version.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Hence<sp/>above<sp/>suggestion<sp/>with<sp/>taking<sp/>the<sp/>stack<sp/>trace<sp/>to<sp/>determine<sp/>what<sp/>triggered<sp/>the<sp/>data<sp/>access<sp/>does</highlight></codeline>
+<codeline><highlight class="normal">not<sp/>work.<sp/>In<sp/>this<sp/>case<sp/>it<sp/>is<sp/>recommended<sp/>for<sp/>data<sp/>providers<sp/>to<sp/>come<sp/>up<sp/>with<sp/>a<sp/>way<sp/>to<sp/>help<sp/>the<sp/>app</highlight></codeline>
+<codeline><highlight class="normal">developer<sp/>understand<sp/>why<sp/>a<sp/>data<sp/>access<sp/>is<sp/>triggered.<sp/>E.g.<sp/>in<sp/>the<sp/>case<sp/>of</highlight></codeline>
+<codeline><highlight class="normal">`LocationManager.requestLocationUpdates(listener)`<sp/>the<sp/>data<sp/>provider<sp/>is<sp/>setting<sp/>the<sp/>`message`<sp/>field</highlight></codeline>
+<codeline><highlight class="normal">in`AppOpsManager.noteOp`<sp/>to<sp/>the<sp/>system-identity<sp/>hash<sp/>code<sp/>of<sp/>the<sp/>registered<sp/>listener.<sp/>There<sp/>are</highlight></codeline>
+<codeline><highlight class="normal">convenience<sp/>methods<sp/>for<sp/>that,<sp/>e.g.<sp/>`AppOpsManager.toReceiverId`.<sp/>This<sp/>`message`<sp/>field<sp/>is<sp/>then</highlight></codeline>
+<codeline><highlight class="normal">delivered<sp/>to<sp/>the<sp/>app<sp/>inside<sp/>the<sp/>`AsyncNotedAppOp`<sp/>parameter<sp/>to<sp/>`OnOpNotedCallback.onAsyncNoted`.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">While<sp/>this<sp/>case<sp/>is<sp/>not<sp/>as<sp/>elegant<sp/>as<sp/>the<sp/>synchronous<sp/>case,<sp/>a<sp/>properly<sp/>set<sp/>`message`<sp/>can<sp/>often<sp/>be</highlight></codeline>
+<codeline><highlight class="normal">enough<sp/>for<sp/>the<sp/>app<sp/>to<sp/>figure<sp/>out<sp/>where<sp/>the<sp/>data<sp/>access<sp/>comes<sp/>from.<sp/>Async<sp/>data<sp/>accesses<sp/>are<sp/>less</highlight></codeline>
+<codeline><highlight class="normal">common<sp/>than<sp/>synchronous<sp/>data<sp/>accesses<sp/>but<sp/>they<sp/>come<sp/>in<sp/>more<sp/>variations.<sp/>E.g.<sp/>registered<sp/>listeners,</highlight></codeline>
+<codeline><highlight class="normal">pending-intents,<sp/>manifest<sp/>broadcast<sp/>receivers,<sp/>activity<sp/>starts,<sp/>etc...<sp/>Hence<sp/>there<sp/>is<sp/>no<sp/>one<sp/>perfect</highlight></codeline>
+<codeline><highlight class="normal">message<sp/>format.<sp/>This<sp/>is<sp/>why<sp/>the<sp/>message<sp/>field<sp/>is<sp/>a<sp/>free<sp/>text<sp/>string.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">It<sp/>is<sp/>very<sp/>highly<sp/>recommended<sp/>for<sp/>data<sp/>providers<sp/>to<sp/>set<sp/>appropriate<sp/>`message`<sp/>parameters<sp/>for<sp/>their</highlight></codeline>
+<codeline><highlight class="normal">`AppOpsManager.noteOp`<sp/>calls<sp/>for<sp/>all<sp/>times<sp/>where<sp/>there<sp/>is<sp/>async<sp/>data<sp/>access.<sp/>If<sp/>no<sp/>`message`</highlight></codeline>
+<codeline><highlight class="normal">parameter<sp/>is<sp/>set,<sp/>the<sp/>system<sp/>defaults<sp/>to<sp/>a<sp/>stack<sp/>trace<sp/>of<sp/>the<sp/>data<sp/>provider<sp/>code<sp/>which<sp/>is<sp/>often<sp/>slow</highlight></codeline>
+<codeline><highlight class="normal">and<sp/>not<sp/>useful.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Async<sp/>data<sp/>accesses<sp/>also<sp/>carry<sp/>the<sp/>attribution<sp/>tag,<sp/>but<sp/>this<sp/>can<sp/>sometimes<sp/>not<sp/>be<sp/>enough.<sp/>Again,<sp/>a</highlight></codeline>
+<codeline><highlight class="normal">properly<sp/>set<sp/>`message`<sp/>parameter<sp/>is<sp/>the<sp/>best<sp/>choice.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">#####<sp/>Data<sp/>providers<sp/>implemented<sp/>in<sp/>native<sp/>code</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Some<sp/>data<sp/>providers<sp/>(e.g.<sp/>camera<sp/>a<sp/>microphone)<sp/>are<sp/>implemented<sp/>using<sp/>native<sp/>code.<sp/>As<sp/>of<sp/>now<sp/>this<sp/>is</highlight></codeline>
+<codeline><highlight class="normal">not<sp/>properly<sp/>hooked<sp/>up<sp/>to<sp/>the<sp/>Java<sp/>logic.<sp/>To<sp/>make<sp/>sure<sp/>to<sp/>always<sp/>collect<sp/>all<sp/>data<sp/>accesses<sp/>all</highlight></codeline>
+<codeline><highlight class="normal">`AppOpsManager::noteOp`<sp/>calls<sp/>from<sp/>native<sp/>code<sp/>trigger<sp/>an<sp/>[async<sp/>data<sp/>access](#async-data-accesses),</highlight></codeline>
+<codeline><highlight class="normal">no<sp/>matter<sp/>if<sp/>the<sp/>code<sp/>is<sp/>in<sp/>a<sp/>synchronous<sp/>RPC<sp/>or<sp/>not.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">This<sp/>is<sp/>not<sp/>ideal<sp/>and<sp/>should<sp/>be<sp/>improved.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">###<sp/>Getting<sp/>last<sp/>data<sp/>accesses<sp/>via<sp/>an<sp/>API</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">To<sp/>get<sp/>the<sp/>last<sp/>accesses<sp/>for<sp/>an<sp/>op<sp/>or<sp/>package<sp/>an<sp/>app<sp/>can<sp/>use<sp/>`AppOpsManager.getPackagesForOps`.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Listening<sp/>to<sp/>app-op<sp/>events</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">System<sp/>apps<sp/>(with<sp/>the<sp/>appropriate<sp/>permissions)<sp/>can<sp/>listen<sp/>to<sp/>most<sp/>app-op<sp/>events,<sp/>such<sp/>as</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`noteOp`</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>`startWatchingNoted`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">`startOp`/`finishOp`</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>`startWatchingActive`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">mode<sp/>changes</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>`startWatchingMode`</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">[foreground](#foreground)-ness<sp/>changes</highlight></codeline>
+<codeline><highlight class="normal">:<sp/>`startWatchingMode`<sp/>using<sp/>the<sp/>`WATCH_FOREGROUND_CHANGES`<sp/>flag</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">Watching<sp/>such<sp/>events<sp/>is<sp/>only<sp/>ever<sp/>as<sp/>good<sp/>as<sp/>the<sp/>tracked<sp/>events.<sp/>E.g.<sp/>if<sp/>the<sp/>audio<sp/>provider<sp/>does</highlight></codeline>
+<codeline><highlight class="normal">not<sp/>call<sp/>`startOp`<sp/>for<sp/>a<sp/>audio-session,<sp/>the<sp/>app&apos;s<sp/>activeness<sp/>for<sp/>the<sp/>record-audio<sp/>app-op<sp/>is<sp/>not</highlight></codeline>
+<codeline><highlight class="normal">changed.<sp/>Further<sp/>there<sp/>were<sp/>cases<sp/>where<sp/>app-ops<sp/>were<sp/>noted<sp/>even<sp/>though<sp/>no<sp/>data<sp/>was<sp/>accessed<sp/>or</highlight></codeline>
+<codeline><highlight class="normal">operation<sp/>was<sp/>performed.<sp/>Hence<sp/>before<sp/>relying<sp/>on<sp/>the<sp/>data<sp/>from<sp/>app-ops,<sp/>double<sp/>check<sp/>if<sp/>the<sp/>data</highlight></codeline>
+<codeline><highlight class="normal">is<sp/>actually<sp/>reliable.</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/android/app/AppOps.md"/>
+  </compounddef>
+</doxygen>

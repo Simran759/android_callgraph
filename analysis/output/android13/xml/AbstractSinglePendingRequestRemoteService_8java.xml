@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AbstractSinglePendingRequestRemoteService_8java" kind="file" language="Java">
+    <compoundname>AbstractSinglePendingRequestRemoteService.java</compoundname>
+    <innerclass refid="classcom_1_1android_1_1internal_1_1infra_1_1AbstractSinglePendingRequestRemoteService_3_01S_01ex78e17a5c473f44fbbcb67bf658877948" prot="public">com::android::internal::infra::AbstractSinglePendingRequestRemoteService&lt; S extends AbstractSinglePendingRequestRemoteService</innerclass>
+    <innernamespace refid="namespacecom_1_1android_1_1internal_1_1infra">com::android::internal::infra</innernamespace>
+      <sectiondef kind="var">
+      <memberdef kind="variable" id="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" prot="protected" static="no" mutable="no">
+        <type>BasePendingRequest&lt; S, <ref refid="frameworks__core_2jni_2android_2opengl_2util_8cpp_1a9587e352abb49fe36ac5f3e79881dfb9" kindref="member">I</ref> &gt;</type>
+        <definition>BasePendingRequest&lt;S, I&gt; mPendingRequest</definition>
+        <argsstring></argsstring>
+        <name>mPendingRequest</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/frameworks_core/java/com/android/internal/infra/AbstractSinglePendingRequestRemoteService.java" line="45" column="34" bodyfile="analysis/source/android13/frameworks_core/java/com/android/internal/infra/AbstractSinglePendingRequestRemoteService.java" bodystart="45" bodyend="-1"/>
+        <referencedby refid="classandroid_1_1accounts_1_1ChooseTypeAndAccountActivity_1ade6afa0a6d4989ff27d24c9e90c41e28" compoundref="ChooseTypeAndAccountActivity_8java" startline="305" endline="378">android.accounts.ChooseTypeAndAccountActivity.onActivityResult</referencedby>
+        <referencedby refid="classandroid_1_1accounts_1_1ChooseTypeAndAccountActivity_1ac1cda695994f350816f99e2bd6736e8c" compoundref="ChooseTypeAndAccountActivity_8java" startline="140" endline="250">android.accounts.ChooseTypeAndAccountActivity.onCreate</referencedby>
+        <referencedby refid="classandroid_1_1accounts_1_1ChooseTypeAndAccountActivity_1a00b469d1a39a66b9398338993682a0ee" compoundref="ChooseTypeAndAccountActivity_8java" startline="261" endline="286">android.accounts.ChooseTypeAndAccountActivity.onSaveInstanceState</referencedby>
+        <referencedby refid="classandroid_1_1accounts_1_1ChooseTypeAndAccountActivity_1a12400b2922e62858e18152886f8f87ff" compoundref="ChooseTypeAndAccountActivity_8java" startline="395" endline="419">android.accounts.ChooseTypeAndAccountActivity.run</referencedby>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2018<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">com.android.internal.infra;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.annotation.NonNull;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.ComponentName;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.content.Context;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.Handler;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.IInterface;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.util.Slog;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.io.PrintWriter;</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal">@Deprecated</highlight></codeline>
+<codeline lineno="41" refid="classcom_1_1android_1_1internal_1_1infra_1_1AbstractSinglePendingRequestRemoteService_3_01S_01ex78e17a5c473f44fbbcb67bf658877948" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">abstract</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">AbstractSinglePendingRequestRemoteService&lt;S</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/>AbstractSinglePendingRequestRemoteService&lt;S,<sp/>I&gt;,<sp/><ref refid="frameworks__core_2jni_2android_2opengl_2util_8cpp_1a9587e352abb49fe36ac5f3e79881dfb9" kindref="member">I</ref><sp/>extends<sp/><ref refid="interfaceandroid_1_1os_1_1IInterface" kindref="compound">IInterface</ref>&gt;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>extends<sp/>AbstractRemoteService&lt;S,<sp/>I&gt;<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">protected</highlight><highlight class="normal"><sp/>BasePendingRequest&lt;S,<sp/>I&gt;<sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref>;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>AbstractSinglePendingRequestRemoteService(@NonNull<sp/>Context<sp/>context,</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/>serviceInterface,<sp/>@NonNull<sp/>ComponentName<sp/>componentName,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>userId,</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@NonNull<sp/>VultureCallback&lt;S&gt;<sp/>callback,<sp/>@NonNull<sp/>Handler<sp/>handler,</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>bindingFlags,<sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/><ref refid="AbstractMasterSystemService_8java_1ab421ea2a103f8a57c338dc30e3cf4f6b" kindref="member">verbose</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>super(context,<sp/>serviceInterface,<sp/>componentName,<sp/>userId,<sp/>callback,<sp/>handler,<sp/>bindingFlags,</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractMasterSystemService_8java_1ab421ea2a103f8a57c338dc30e3cf4f6b" kindref="member">verbose</ref>);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>handlePendingRequests()<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>BasePendingRequest&lt;S,<sp/>I&gt;<sp/>pendingRequest<sp/>=<sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref>;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>handlePendingRequest(pendingRequest);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">protected</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>handleOnDestroy()<sp/>{</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref>.cancel();</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>handleBindFailure()<sp/>{</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractRemoteService_8java_1a84ef1e1e56d68240fecd11373c1fd47a" kindref="member">mVerbose</ref>)<sp/>Slog.v(<ref refid="AbstractRemoteService_8java_1a04e25721f2e95b73462c00a0a55589d7" kindref="member">mTag</ref>,<sp/></highlight><highlight class="stringliteral">&quot;Sending<sp/>failure<sp/>to<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref>);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref>.onFailed();</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>dump(@NonNull<sp/><ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref><sp/><ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>,<sp/>@NonNull<sp/>PrintWriter<sp/>pw)<sp/>{</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>super.dump(<ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>,<sp/>pw);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>pw.append(<ref refid="fs__config_8h_1af0e2244ba239f3d2712643d15c3792d5" kindref="member">prefix</ref>).append(</highlight><highlight class="stringliteral">&quot;hasPendingRequest=&quot;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.append(<ref refid="namespaceandroid_1_1server_1_1BroadcastRadio_1_1convert_1a9a3ceaf1a73ae24ca982ff5a3abd2c51" kindref="member">String</ref>.valueOf(<ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)).println();</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override<sp/></highlight><highlight class="comment">//<sp/>from<sp/>AbstractRemoteService</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>handlePendingRequestWhileUnBound(@NonNull<sp/>BasePendingRequest&lt;S,<sp/>I&gt;<sp/>pendingRequest)<sp/>{</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>!=<sp/></highlight><highlight class="keyword">null</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="AbstractRemoteService_8java_1a84ef1e1e56d68240fecd11373c1fd47a" kindref="member">mVerbose</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Slog.v(<ref refid="AbstractRemoteService_8java_1a04e25721f2e95b73462c00a0a55589d7" kindref="member">mTag</ref>,<sp/></highlight><highlight class="stringliteral">&quot;handlePendingRequestWhileUnBound():<sp/>cancelling<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+<sp/></highlight><highlight class="stringliteral">&quot;<sp/>to<sp/>handle<sp/>&quot;</highlight><highlight class="normal"><sp/>+<sp/>pendingRequest);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref>.cancel();</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="AbstractSinglePendingRequestRemoteService_8java_1a1d609e24e3c3ea2e8dde4f18cefa5ca0" kindref="member">mPendingRequest</ref><sp/>=<sp/>pendingRequest;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="99"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/com/android/internal/infra/AbstractSinglePendingRequestRemoteService.java"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,43 @@
+body{
+    font-family: Arial;
+}
+
+#container{
+    display:flex;
+}
+
+#sidebar{
+    width:300px;
+    border-right:1px solid gray;
+    padding:10px;
+}
+
+#graph{
+    flex:1;
+    padding:10px;
+}
+
+ul{
+    list-style:none;
+    padding-left:10px;
+}
+
+li{
+    cursor:pointer;
+    padding:3px;
+}
+
+li:hover{
+    background:#eee;
+}
+#container{
+ display:grid;
+ grid-template-columns:300px 300px 1fr;
+ height:100vh;
+}
+
+#directories,#files,#functions{
+ overflow-y:auto;
+ border-right:1px solid #ccc;
+ padding:10px;
+}

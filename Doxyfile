@@ -1,0 +1,13 @@
+INPUT = analysis/source/android13
+RECURSIVE = YES
+
+EXTRACT_ALL = YES
+
+HAVE_DOT = YES
+CALL_GRAPH = YES
+CALLER_GRAPH = YES
+
+GENERATE_XML = YES
+GENERATE_HTML = NO
+
+OUTPUT_DIRECTORY = analysis/output/android13

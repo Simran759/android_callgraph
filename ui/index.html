@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Android Call Graph Explorer</title>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+}
+
+#topbar{
+padding:10px;
+background:#222;
+color:white;
+}
+
+#container{
+display:grid;
+grid-template-columns:300px 1fr 1fr;
+height:90vh;
+}
+
+.panel{
+border-right:1px solid #ddd;
+overflow:auto;
+padding:10px;
+}
+
+#codeViewer{
+background:#111;
+color:#eee;
+padding:10px;
+font-size:13px;
+height:50%;
+overflow:auto;
+}
+
+svg{
+background:#fafafa;
+}
+
+li{
+cursor:pointer;
+padding:3px;
+}
+
+li:hover{
+background:#eee;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="topbar">
+
+Android Version:
+<select id="version">
+<option value="13">Android 13</option>
+<option value="14">Android 14</option>
+</select>
+
+<input id="search" placeholder="Search function">
+
+</div>
+
+<div id="container">
+
+<div class="panel">
+
+<h3>Directories</h3>
+<ul id="directories"></ul>
+
+<h3>Files</h3>
+<ul id="files"></ul>
+
+<h3>Functions</h3>
+<ul id="functions"></ul>
+
+</div>
+
+<div class="panel">
+
+<h3>Source Code</h3>
+<pre id="codeViewer"></pre>
+
+</div>
+
+<div class="panel">
+
+<h3>Call Graph</h3>
+
+<select id="depth">
+<option value="1">1-hop</option>
+<option value="2">2-hop</option>
+<option value="3">3-hop</option>
+<option value="4">4-hop</option>
+<option value="5">5-hop</option>
+<option value="6">6-hop</option>
+<option value="7">7-hop</option>
+<option value="8">8-hop</option>
+<option value="9">9-hop</option>
+<option value="10">10-hop</option>
+<option value="11">11-hop</option>
+<option value="12">12-hop</option>
+<option value="13">13-hop</option>
+<option value="14">14-hop</option>
+<option value="15">15-hop</option>
+<option value="16">16-hop</option>
+<option value="17">17-hop</option>
+<option value="18">18-hop</option>
+<option value="19">19-hop</option>
+</select>
+
+<svg width="600" height="500"></svg>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AddColumnTest_8java" kind="file" language="Java">
+    <compoundname>AddColumnTest.java</compoundname>
+    <innerclass refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest" prot="public">android::widget::layout::table::AddColumnTest</innerclass>
+    <innernamespace refid="namespaceandroid_1_1widget_1_1layout_1_1table">android::widget::layout::table</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2007<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">package<sp/></highlight><highlight class="normal">android.widget.layout.table;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.test.ActivityInstrumentationTestCase;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.view.KeyEvent;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.widget.Button;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.widget.TableLayout;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.widget.TableRow;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>androidx.test.filters.MediumTest;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>com.android.frameworks.coretests.R;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest" kindref="compound">AddColumnTest</ref><sp/></highlight><highlight class="keyword">extends</highlight><highlight class="normal"><sp/>ActivityInstrumentationTestCase&lt;AddColumn&gt;<sp/>{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1widget_1_1Button" kindref="compound">Button</ref><sp/>mAddRow;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1widget_1_1TableLayout" kindref="compound">TableLayout</ref><sp/>mTable;</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest_1a79c459582fd8bb1cd6cb20b35d58b57b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest_1a79c459582fd8bb1cd6cb20b35d58b57b" kindref="member">AddColumnTest</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>super(</highlight><highlight class="stringliteral">&quot;com.android.frameworks.coretests&quot;</highlight><highlight class="normal">,<sp/><ref refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumn" kindref="compound">AddColumn</ref>.class);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="42" refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest_1a3ad1e3fc09eb471dcec864e1f702df6a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">protected</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest_1a3ad1e3fc09eb471dcec864e1f702df6a" kindref="member">setUp</ref>()<sp/>throws<sp/><ref refid="namespaceandroid_1_1incremental_1afa0891658a96a7018b34f7fc7f2261b1" kindref="member">Exception</ref><sp/>{</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>super.setUp();</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumn" kindref="compound">AddColumn</ref><sp/>activity<sp/>=<sp/>getActivity();</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mAddRow<sp/>=<sp/>(<ref refid="classandroid_1_1widget_1_1Button" kindref="compound">Button</ref>)<sp/>activity.findViewById(R.id.add_row_button);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mTable<sp/>=<sp/>(<ref refid="classandroid_1_1widget_1_1TableLayout" kindref="compound">TableLayout</ref>)<sp/>activity.findViewById(R.id.table);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>@MediumTest</highlight></codeline>
+<codeline lineno="51" refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest_1ac7009bd9794b254dfc55ec4c6252e934" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest_1ac7009bd9794b254dfc55ec4c6252e934" kindref="member">testSetUpConditions</ref>()<sp/>throws<sp/><ref refid="namespaceandroid_1_1incremental_1afa0891658a96a7018b34f7fc7f2261b1" kindref="member">Exception</ref><sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertNotNull(mAddRow);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertNotNull(mTable);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(mAddRow.hasFocus());</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>@MediumTest</highlight></codeline>
+<codeline lineno="58" refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest_1ad1f491860b52ef76691a6c42add5f64e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1widget_1_1layout_1_1table_1_1AddColumnTest_1ad1f491860b52ef76691a6c42add5f64e" kindref="member">testWidths</ref>()<sp/>throws<sp/><ref refid="namespaceandroid_1_1incremental_1afa0891658a96a7018b34f7fc7f2261b1" kindref="member">Exception</ref><sp/>{</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>sendKeys(<ref refid="classandroid_1_1view_1_1KeyEvent" kindref="compound">KeyEvent</ref>.<ref refid="classandroid_1_1view_1_1KeyEvent_1a756811d9ef288c8957c39246b4795c42" kindref="member">KEYCODE_DPAD_CENTER</ref>);</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>getInstrumentation().waitForIdleSync();</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1widget_1_1TableRow" kindref="compound">TableRow</ref><sp/>row1<sp/>=<sp/>(<ref refid="classandroid_1_1widget_1_1TableRow" kindref="compound">TableRow</ref>)<sp/>mTable.<ref refid="classandroid_1_1view_1_1ViewGroup_1a5cc55b831bf518b0d7286f9756fc9567" kindref="member">getChildAt</ref>(0);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1widget_1_1TableRow" kindref="compound">TableRow</ref><sp/>row2<sp/>=<sp/>(<ref refid="classandroid_1_1widget_1_1TableRow" kindref="compound">TableRow</ref>)<sp/>mTable.<ref refid="classandroid_1_1view_1_1ViewGroup_1a5cc55b831bf518b0d7286f9756fc9567" kindref="member">getChildAt</ref>(1);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertTrue(row1.<ref refid="classandroid_1_1view_1_1ViewGroup_1ad3da188ef3d94d084edf28d92a1effde" kindref="member">getChildCount</ref>()<sp/>&lt;<sp/>row2.<ref refid="classandroid_1_1view_1_1ViewGroup_1ad3da188ef3d94d084edf28d92a1effde" kindref="member">getChildCount</ref>());</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>row1.<ref refid="classandroid_1_1view_1_1ViewGroup_1ad3da188ef3d94d084edf28d92a1effde" kindref="member">getChildCount</ref>();<sp/>i++)<sp/>{</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>assertEquals(row2.<ref refid="classandroid_1_1view_1_1ViewGroup_1a5cc55b831bf518b0d7286f9756fc9567" kindref="member">getChildAt</ref>(i).<ref refid="classandroid_1_1view_1_1View_1a488d1c5196f313895e52c82b54bca1c3" kindref="member">getWidth</ref>(),<sp/>row1.<ref refid="classandroid_1_1view_1_1ViewGroup_1a5cc55b831bf518b0d7286f9756fc9567" kindref="member">getChildAt</ref>(i).<ref refid="classandroid_1_1view_1_1View_1a488d1c5196f313895e52c82b54bca1c3" kindref="member">getWidth</ref>());</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/tests/coretests/src/android/widget/layout/table/AddColumnTest.java"/>
+  </compounddef>
+</doxygen>

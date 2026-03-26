@@ -1,0 +1,16 @@
+namespace CallGraph;
+
+table Node {
+  name:string;
+}
+
+table EdgeRow {
+  targets:[int];
+}
+
+table Graph {
+  nodes:[Node];
+  edges:[EdgeRow];
+}
+
+root_type Graph;

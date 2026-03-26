@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="ApduList_8java" kind="file" language="Java">
+    <compoundname>ApduList.java</compoundname>
+    <innerclass refid="classandroid_1_1nfc_1_1ApduList" prot="public">android::nfc::ApduList</innerclass>
+    <innernamespace refid="namespaceandroid_1_1nfc">android::nfc</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="namespaceandroid_1_1nfc" refkind="compound"><highlight class="keyword">package<sp/></highlight><highlight class="normal">android.nfc;</highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.Parcel;</highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>android.os.Parcelable;</highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.ArrayList;</highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">import</highlight><highlight class="normal"><sp/>java.util.List;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="classandroid_1_1nfc_1_1ApduList" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1nfc_1_1ApduList" kindref="compound">ApduList</ref><sp/></highlight><highlight class="keyword">implements</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1os_1_1Parcelable" kindref="compound">Parcelable</ref><sp/>{</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/>ArrayList&lt;byte[]&gt;<sp/>commands<sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/>ArrayList&lt;byte[]&gt;();</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="classandroid_1_1nfc_1_1ApduList_1a555b5c0e8ee2f7be0a61344cd370a602" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList_1a555b5c0e8ee2f7be0a61344cd370a602" kindref="member">ApduList</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="classandroid_1_1nfc_1_1ApduList_1a15600845eea1f1fdec220f4d1122bc1b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList_1a15600845eea1f1fdec220f4d1122bc1b" kindref="member">add</ref>(</highlight><highlight class="keywordtype">byte</highlight><highlight class="normal">[]<sp/>command)<sp/>{</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>commands.add(command);</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="classandroid_1_1nfc_1_1ApduList_1a24c38f5f1b82bd7f9cb46d3a7f5fc4b2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>List&lt;byte[]&gt;<sp/></highlight><highlight class="keyword">get</highlight><highlight class="normal">()<sp/>{</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>commands;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="classandroid_1_1nfc_1_1ApduList_1a714d17f00eb83aa281afaeb8baef476b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">final</highlight><highlight class="normal"><sp/>@android.annotation.NonNull<sp/><ref refid="interfaceandroid_1_1os_1_1Parcelable" kindref="compound">Parcelable</ref>.<ref refid="interfaceandroid_1_1os_1_1Parcelable_1_1Creator" kindref="compound">Creator</ref>&lt;<ref refid="classandroid_1_1nfc_1_1ApduList" kindref="compound">ApduList</ref>&gt;<sp/><ref refid="classandroid_1_1nfc_1_1ApduList_1a714d17f00eb83aa281afaeb8baef476b" kindref="member">CREATOR</ref><sp/>=</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="interfaceandroid_1_1os_1_1Parcelable" kindref="compound">Parcelable</ref>.<ref refid="interfaceandroid_1_1os_1_1Parcelable_1_1Creator" kindref="compound">Creator</ref>&lt;<ref refid="classandroid_1_1nfc_1_1ApduList" kindref="compound">ApduList</ref>&gt;()<sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList" kindref="compound">ApduList</ref><sp/>createFromParcel(<ref refid="classandroid_1_1os_1_1Parcel" kindref="compound">Parcel</ref><sp/>in)<sp/>{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList_1a555b5c0e8ee2f7be0a61344cd370a602" kindref="member">ApduList</ref>(in);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList" kindref="compound">ApduList</ref>[]<sp/>newArray(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList" kindref="compound">ApduList</ref>[<ref refid="android__media__AudioSystem_8cpp_1abb84f74c42b3226b6c9fca76e6936dd4" kindref="member">size</ref>];</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList_1a555b5c0e8ee2f7be0a61344cd370a602" kindref="member">ApduList</ref>(<ref refid="classandroid_1_1os_1_1Parcel" kindref="compound">Parcel</ref><sp/>in)<sp/>{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="com__android__server__pm__PackageManagerShellCommandDataLoader_8cpp_1a86988a65e0d3ece7990c032c159786d6" kindref="member">count</ref><sp/>=<sp/>in.<ref refid="classandroid_1_1os_1_1Parcel_1aa8add5931053c561fb6d02b84993e113" kindref="member">readInt</ref>();</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0<sp/>;<sp/>i<sp/>&lt;<sp/><ref refid="com__android__server__pm__PackageManagerShellCommandDataLoader_8cpp_1a86988a65e0d3ece7990c032c159786d6" kindref="member">count</ref><sp/>;<sp/>i++)<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>length<sp/>=<sp/>in.<ref refid="classandroid_1_1os_1_1Parcel_1aa8add5931053c561fb6d02b84993e113" kindref="member">readInt</ref>();</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">byte</highlight><highlight class="normal">[]<sp/><ref refid="metrics_2include_2trusty_2metrics_2tipc_8h_1a5e9712b08d7cbf6091f9e5334ff97b5d" kindref="member">cmd</ref><sp/>=<sp/></highlight><highlight class="keyword">new</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">byte</highlight><highlight class="normal">[length];</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>in.<ref refid="classandroid_1_1os_1_1Parcel_1a797c10e59bca3542ff909cc894f4d48b" kindref="member">readByteArray</ref>(<ref refid="metrics_2include_2trusty_2metrics_2tipc_8h_1a5e9712b08d7cbf6091f9e5334ff97b5d" kindref="member">cmd</ref>);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>commands.add(<ref refid="metrics_2include_2trusty_2metrics_2tipc_8h_1a5e9712b08d7cbf6091f9e5334ff97b5d" kindref="member">cmd</ref>);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="53" refid="classandroid_1_1nfc_1_1ApduList_1a163a5c3bf3c72cf1ba7915cd0047e739" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList_1a163a5c3bf3c72cf1ba7915cd0047e739" kindref="member">describeContents</ref>()<sp/>{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>@Override</highlight></codeline>
+<codeline lineno="58" refid="classandroid_1_1nfc_1_1ApduList_1ab5a0e481d7dbd5456c654e2415982f5c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1nfc_1_1ApduList_1ab5a0e481d7dbd5456c654e2415982f5c" kindref="member">writeToParcel</ref>(<ref refid="classandroid_1_1os_1_1Parcel" kindref="compound">Parcel</ref><sp/>dest,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>flags)<sp/>{</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>dest.<ref refid="classandroid_1_1os_1_1Parcel_1af4e9ef3723bf4e8a10656cb2cf655759" kindref="member">writeInt</ref>(commands.size());</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">byte</highlight><highlight class="normal">[]<sp/><ref refid="metrics_2include_2trusty_2metrics_2tipc_8h_1a5e9712b08d7cbf6091f9e5334ff97b5d" kindref="member">cmd</ref><sp/>:<sp/>commands)<sp/>{</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>dest.<ref refid="classandroid_1_1os_1_1Parcel_1af4e9ef3723bf4e8a10656cb2cf655759" kindref="member">writeInt</ref>(<ref refid="metrics_2include_2trusty_2metrics_2tipc_8h_1a5e9712b08d7cbf6091f9e5334ff97b5d" kindref="member">cmd</ref>.length);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>dest.<ref refid="classandroid_1_1os_1_1Parcel_1aa1be6f266a275df25d137bbbb6e8104e" kindref="member">writeByteArray</ref>(<ref refid="metrics_2include_2trusty_2metrics_2tipc_8h_1a5e9712b08d7cbf6091f9e5334ff97b5d" kindref="member">cmd</ref>);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/java/android/nfc/ApduList.java"/>
+  </compounddef>
+</doxygen>

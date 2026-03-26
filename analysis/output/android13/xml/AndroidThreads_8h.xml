@@ -1,0 +1,412 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AndroidThreads_8h" kind="file" language="C++">
+    <compoundname>AndroidThreads.h</compoundname>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">sys/types.h</includes>
+    <includes local="no">pthread.h</includes>
+    <includes refid="ThreadDefs_8h" local="no">utils/ThreadDefs.h</includes>
+    <includedby refid="com__android__server__SystemServer_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_SystemServer.cpp</includedby>
+    <includedby refid="libutils_2include_2utils_2threads_8h" local="no">analysis/source/android13/system_core/libutils/include/utils/threads.h</includedby>
+    <includedby refid="Threads_8cpp" local="no">analysis/source/android13/system_core/libutils/Threads.cpp</includedby>
+    <incdepgraph>
+      <node id="10">
+        <label>graphics-base-v1.1.h</label>
+        <link refid="graphics-base-v1_81_8h"/>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+      <node id="7">
+        <label>stddef.h</label>
+      </node>
+      <node id="9">
+        <label>graphics-base-v1.0.h</label>
+        <link refid="graphics-base-v1_80_8h"/>
+      </node>
+      <node id="6">
+        <label>system/graphics.h</label>
+        <link refid="graphics_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>pthread.h</label>
+      </node>
+      <node id="3">
+        <label>sys/types.h</label>
+      </node>
+      <node id="13">
+        <label>system/thread_defs.h</label>
+        <link refid="thread__defs_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>graphics-sw.h</label>
+        <link refid="graphics-sw_8h"/>
+      </node>
+      <node id="1">
+        <label>analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h</label>
+        <link refid="AndroidThreads_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>graphics-base.h</label>
+        <link refid="graphics-base_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>graphics-base-v1.2.h</label>
+        <link refid="graphics-base-v1_82_8h"/>
+      </node>
+      <node id="5">
+        <label>utils/ThreadDefs.h</label>
+        <link refid="ThreadDefs_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>analysis/source/android13/system_core/libutils/include/utils/threads.h</label>
+        <link refid="libutils_2include_2utils_2threads_8h"/>
+      </node>
+      <node id="2">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_SystemServer.cpp</label>
+        <link refid="com__android__server__SystemServer_8cpp"/>
+      </node>
+      <node id="4">
+        <label>analysis/source/android13/system_core/libutils/Threads.cpp</label>
+        <link refid="Threads_8cpp"/>
+      </node>
+      <node id="1">
+        <label>analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h</label>
+        <link refid="AndroidThreads_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+      <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="AndroidThreads_8h_1aece134e2aa7bf54776e5a8603786f4b1" prot="public" static="no">
+        <type>int(*</type>
+        <definition>typedef int(* android_create_thread_fn) (android_thread_func_t entryFunction, void *userData, const char *threadName, int32_t threadPriority, size_t threadStackSize, android_thread_id_t *threadId)</definition>
+        <argsstring>)(android_thread_func_t entryFunction, void *userData, const char *threadName, int32_t threadPriority, size_t threadStackSize, android_thread_id_t *threadId)</argsstring>
+        <name>android_create_thread_fn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" line="64" column="9" bodyfile="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="AndroidThreads_8h_1a3a7fe5f93faba09d53d5fefcc2034601" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int androidCreateThread</definition>
+        <argsstring>(android_thread_func_t, void *)</argsstring>
+        <name>androidCreateThread</name>
+        <param>
+          <type><ref refid="ThreadDefs_8h_1a5660a8b870878807cb4ae2dd2c0e2b47" kindref="member">android_thread_func_t</ref></type>
+          <declname>fn</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" line="37" column="12" bodyfile="analysis/source/android13/system_core/libutils/Threads.cpp" bodystart="269" bodyend="272" declfile="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" declline="37" declcolumn="12"/>
+      </memberdef>
+      <memberdef kind="function" id="AndroidThreads_8h_1a7191e54cd16e3dccd576702b847d2ca6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int androidCreateThreadEtc</definition>
+        <argsstring>(android_thread_func_t entryFunction, void *userData, const char *threadName, int32_t threadPriority, size_t threadStackSize, android_thread_id_t *threadId)</argsstring>
+        <name>androidCreateThreadEtc</name>
+        <param>
+          <type><ref refid="ThreadDefs_8h_1a5660a8b870878807cb4ae2dd2c0e2b47" kindref="member">android_thread_func_t</ref></type>
+          <declname>entryFunction</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>userData</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>threadName</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>threadPriority</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>threadStackSize</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref> *</type>
+          <declname>threadId</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" line="40" column="12" bodyfile="analysis/source/android13/system_core/libutils/Threads.cpp" bodystart="282" bodyend="291" declfile="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" declline="40" declcolumn="12"/>
+      </memberdef>
+      <memberdef kind="function" id="AndroidThreads_8h_1a2f7a646dec5fc6eb6461bb5077e68f68" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref></type>
+        <definition>android_thread_id_t androidGetThreadId</definition>
+        <argsstring>()</argsstring>
+        <name>androidGetThreadId</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" line="48" column="28" bodyfile="analysis/source/android13/system_core/libutils/Threads.cpp" bodystart="179" bodyend="182" declfile="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" declline="48" declcolumn="28"/>
+      </memberdef>
+      <memberdef kind="function" id="AndroidThreads_8h_1aacc407ac5ac5edc3fe4bb18d04b6bd31" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int androidCreateRawThreadEtc</definition>
+        <argsstring>(android_thread_func_t entryFunction, void *userData, const char *threadName, int32_t threadPriority, size_t threadStackSize, android_thread_id_t *threadId)</argsstring>
+        <name>androidCreateRawThreadEtc</name>
+        <param>
+          <type><ref refid="ThreadDefs_8h_1a5660a8b870878807cb4ae2dd2c0e2b47" kindref="member">android_thread_func_t</ref></type>
+          <declname>entryFunction</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>userData</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>threadName</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>threadPriority</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>threadStackSize</declname>
+        </param>
+        <param>
+          <type><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref> *</type>
+          <declname>threadId</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" line="52" column="12" declfile="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" declline="52" declcolumn="12"/>
+      </memberdef>
+      <memberdef kind="function" id="AndroidThreads_8h_1a7370e5989797178e9208179b5126f83f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void androidSetThreadName</definition>
+        <argsstring>(const char *name)</argsstring>
+        <name>androidSetThreadName</name>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" line="60" column="13" bodyfile="analysis/source/android13/system_core/libutils/Threads.cpp" bodystart="96" bodyend="115" declfile="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" declline="60" declcolumn="13"/>
+        <references refid="snapuserd__kernel_8h_1ab19b4cb97e3b3585f851d9771c7fdb57" compoundref="snapuserd__kernel_8h" startline="4">len</references>
+        <references refid="android__hardware__input__InputApplicationHandle_8cpp_1ac80af794a354f79ff73cd93731df7ff3" compoundref="android__hardware__input__InputApplicationHandle_8cpp" startline="34">android::name</references>
+      </memberdef>
+      <memberdef kind="function" id="AndroidThreads_8h_1a77ecbb0560dac5665157833f706c05e8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void androidSetCreateThreadFunc</definition>
+        <argsstring>(android_create_thread_fn func)</argsstring>
+        <name>androidSetCreateThreadFunc</name>
+        <param>
+          <type><ref refid="AndroidThreads_8h_1aece134e2aa7bf54776e5a8603786f4b1" kindref="member">android_create_thread_fn</ref></type>
+          <declname>func</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" line="71" column="13" bodyfile="analysis/source/android13/system_core/libutils/Threads.cpp" bodystart="293" bodyend="296" declfile="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h" declline="71" declcolumn="13"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2007<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_LIBS_UTILS_ANDROID_THREADS_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_LIBS_UTILS_ANDROID_THREADS_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;sys/types.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!defined(_WIN32)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>include<sp/>&lt;pthread.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;<ref refid="ThreadDefs_8h" kindref="compound">utils/ThreadDefs.h</ref>&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="comment">//<sp/>---------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="comment">//<sp/>C<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Create<sp/>and<sp/>run<sp/>a<sp/>new<sp/>thread.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="AndroidThreads_8h_1a3a7fe5f93faba09d53d5fefcc2034601" kindref="member">androidCreateThread</ref>(<ref refid="ThreadDefs_8h_1a5660a8b870878807cb4ae2dd2c0e2b47" kindref="member">android_thread_func_t</ref>,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Create<sp/>thread<sp/>with<sp/>lots<sp/>of<sp/>parameters</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="AndroidThreads_8h_1a7191e54cd16e3dccd576702b847d2ca6" kindref="member">androidCreateThreadEtc</ref>(<ref refid="ThreadDefs_8h_1a5660a8b870878807cb4ae2dd2c0e2b47" kindref="member">android_thread_func_t</ref><sp/>entryFunction,</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*userData,</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>threadName,</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>int32_t<sp/>threadPriority,</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>threadStackSize,</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref><sp/>*threadId);</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Get<sp/>some<sp/>sort<sp/>of<sp/>unique<sp/>identifier<sp/>for<sp/>the<sp/>current<sp/>thread.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref><sp/><ref refid="AndroidThreads_8h_1a2f7a646dec5fc6eb6461bb5077e68f68" kindref="member">androidGetThreadId</ref>();</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Low-level<sp/>thread<sp/>creation<sp/>--<sp/>never<sp/>creates<sp/>threads<sp/>that<sp/>can</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="comment">//<sp/>interact<sp/>with<sp/>the<sp/>Java<sp/>VM.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="AndroidThreads_8h_1aacc407ac5ac5edc3fe4bb18d04b6bd31" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="AndroidThreads_8h_1aacc407ac5ac5edc3fe4bb18d04b6bd31" kindref="member">androidCreateRawThreadEtc</ref>(<ref refid="ThreadDefs_8h_1a5660a8b870878807cb4ae2dd2c0e2b47" kindref="member">android_thread_func_t</ref><sp/>entryFunction,</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*userData,</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>threadName,</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>int32_t<sp/>threadPriority,</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>threadStackSize,</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref><sp/>*threadId);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="comment">//<sp/>set<sp/>the<sp/>same<sp/>of<sp/>the<sp/>running<sp/>thread</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="AndroidThreads_8h_1a7370e5989797178e9208179b5126f83f" kindref="member">androidSetThreadName</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>name);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Used<sp/>by<sp/>the<sp/>Java<sp/>Runtime<sp/>to<sp/>control<sp/>how<sp/>threads<sp/>are<sp/>created,<sp/>so<sp/>that</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//<sp/>they<sp/>can<sp/>be<sp/>proper<sp/>and<sp/>lovely<sp/>Java<sp/>threads.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="AndroidThreads_8h_1aece134e2aa7bf54776e5a8603786f4b1" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/><ref refid="namespacefastboot__gen__rand_1a7eb176f6992d8626d0fe18d9bcda3f9a" kindref="member">int</ref><sp/>(*<ref refid="AndroidThreads_8h_1aece134e2aa7bf54776e5a8603786f4b1" kindref="member">android_create_thread_fn</ref>)(<ref refid="ThreadDefs_8h_1a5660a8b870878807cb4ae2dd2c0e2b47" kindref="member">android_thread_func_t</ref><sp/>entryFunction,</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*userData,</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>threadName,</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>int32_t<sp/>threadPriority,</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>threadStackSize,</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref><sp/>*threadId);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="AndroidThreads_8h_1a77ecbb0560dac5665157833f706c05e8" kindref="member">androidSetCreateThreadFunc</ref>(<ref refid="AndroidThreads_8h_1aece134e2aa7bf54776e5a8603786f4b1" kindref="member">android_create_thread_fn</ref><sp/><ref refid="toolbox_8c_1a2d2651fadcdcb0559899a0f856606186" kindref="member">func</ref>);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight><highlight class="comment">//<sp/>------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Extra<sp/>functions<sp/>working<sp/>with<sp/>raw<sp/>pids.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>defined(__ANDROID__)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Change<sp/>the<sp/>priority<sp/>AND<sp/>scheduling<sp/>group<sp/>of<sp/>a<sp/>particular<sp/>thread.<sp/><sp/>The<sp/>priority</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">//<sp/>should<sp/>be<sp/>one<sp/>of<sp/>the<sp/>ANDROID_PRIORITY<sp/>constants.<sp/><sp/>Returns<sp/>INVALID_OPERATION</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight><highlight class="comment">//<sp/>if<sp/>the<sp/>priority<sp/>set<sp/>failed,<sp/>else<sp/>another<sp/>value<sp/>if<sp/>just<sp/>the<sp/>group<sp/>set<sp/>failed;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="comment">//<sp/>in<sp/>either<sp/>case<sp/>errno<sp/>is<sp/>set.<sp/><sp/>Thread<sp/>ID<sp/>zero<sp/>means<sp/>current<sp/>thread.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>androidSetThreadPriority(pid_t<sp/>tid,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>prio);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Get<sp/>the<sp/>current<sp/>priority<sp/>of<sp/>a<sp/>particular<sp/>thread.<sp/>Returns<sp/>one<sp/>of<sp/>the</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="comment">//<sp/>ANDROID_PRIORITY<sp/>constants<sp/>or<sp/>a<sp/>negative<sp/>result<sp/>in<sp/>case<sp/>of<sp/>error.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>androidGetThreadPriority(pid_t<sp/>tid);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>extern<sp/>&quot;C&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight><highlight class="comment">//<sp/>----------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight><highlight class="comment">//<sp/>C++<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">android<sp/>{</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="comment">//<sp/>----------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Create<sp/>and<sp/>run<sp/>a<sp/>new<sp/>thread.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>createThread(thread_func_t<sp/>f,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*a)<sp/>{</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="AndroidThreads_8h_1a3a7fe5f93faba09d53d5fefcc2034601" kindref="member">androidCreateThread</ref>(f,<sp/>a)<sp/>?<sp/>true<sp/>:<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Create<sp/>thread<sp/>with<sp/>lots<sp/>of<sp/>parameters</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>createThreadEtc(thread_func_t<sp/>entryFunction,</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*userData,</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>threadName<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;android:unnamed_thread&quot;</highlight><highlight class="normal">,</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>int32_t<sp/>threadPriority<sp/>=<sp/>PRIORITY_DEFAULT,</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>threadStackSize<sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>thread_id_t<sp/>*threadId<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="110"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="AndroidThreads_8h_1a7191e54cd16e3dccd576702b847d2ca6" kindref="member">androidCreateThreadEtc</ref>(entryFunction,<sp/>userData,<sp/>threadName,</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>threadPriority,<sp/>threadStackSize,<sp/>threadId)<sp/>?<sp/>true<sp/>:<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Get<sp/>some<sp/>sort<sp/>of<sp/>unique<sp/>identifier<sp/>for<sp/>the<sp/>current<sp/>thread.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>thread_id_t<sp/>getThreadId()<sp/>{</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="AndroidThreads_8h_1a2f7a646dec5fc6eb6461bb5077e68f68" kindref="member">androidGetThreadId</ref>();</highlight></codeline>
+<codeline lineno="118"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight><highlight class="comment">//<sp/>----------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal">}<sp/><sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>android</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/><sp/></highlight><highlight class="comment">//<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="comment">//<sp/>----------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_LIBS_UTILS_ANDROID_THREADS_H</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/system_core/libutils/include/utils/AndroidThreads.h"/>
+  </compounddef>
+</doxygen>

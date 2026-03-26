@@ -1,0 +1,2144 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="AndroidRuntime_8h" kind="file" language="C++">
+    <compoundname>AndroidRuntime.h</compoundname>
+    <includes local="no">jni.h</includes>
+    <includes local="no">pthread.h</includes>
+    <includes refid="Errors_8h" local="no">utils/Errors.h</includes>
+    <includes refid="String16_8h" local="no">utils/String16.h</includes>
+    <includes refid="String8_8h" local="no">utils/String8.h</includes>
+    <includes refid="Vector_8h" local="no">utils/Vector.h</includes>
+    <includes local="no">utils/threads.h</includes>
+    <includedby refid="android__app__backup__FullBackup_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_app_backup_FullBackup.cpp</includedby>
+    <includedby refid="android__app__NativeActivity_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_app_NativeActivity.cpp</includedby>
+    <includedby refid="android__backup__BackupDataInput_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_backup_BackupDataInput.cpp</includedby>
+    <includedby refid="android__backup__BackupHelperDispatcher_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_backup_BackupHelperDispatcher.cpp</includedby>
+    <includedby refid="android__content__res__Configuration_8cpp" local="yes">analysis/source/android13/frameworks_core/jni/android_content_res_Configuration.cpp</includedby>
+    <includedby refid="android__content__res__ObbScanner_8cpp" local="yes">analysis/source/android13/frameworks_core/jni/android_content_res_ObbScanner.cpp</includedby>
+    <includedby refid="android__database__CursorWindow_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_database_CursorWindow.cpp</includedby>
+    <includedby refid="android__database__SQLiteConnection_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_database_SQLiteConnection.cpp</includedby>
+    <includedby refid="android__database__SQLiteDebug_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_database_SQLiteDebug.cpp</includedby>
+    <includedby refid="android__graphics__BLASTBufferQueue_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_graphics_BLASTBufferQueue.cpp</includedby>
+    <includedby refid="android__hardware__camera2__DngCreator_8cpp" local="yes">analysis/source/android13/frameworks_core/jni/android_hardware_camera2_DngCreator.cpp</includedby>
+    <includedby refid="android__hardware__display__DisplayViewport_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_hardware_display_DisplayViewport.cpp</includedby>
+    <includedby refid="android__hardware__HardwareBuffer_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_hardware_HardwareBuffer.cpp</includedby>
+    <includedby refid="android__hardware__input__InputApplicationHandle_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_hardware_input_InputApplicationHandle.cpp</includedby>
+    <includedby refid="android__hardware__input__InputWindowHandle_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_hardware_input_InputWindowHandle.cpp</includedby>
+    <includedby refid="android__hardware__location__ActivityRecognitionHardware_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_hardware_location_ActivityRecognitionHardware.cpp</includedby>
+    <includedby refid="android__hardware__SensorManager_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_hardware_SensorManager.cpp</includedby>
+    <includedby refid="android__media__JNIUtils_8h" local="no">analysis/source/android13/frameworks_core/jni/android_media_JNIUtils.h</includedby>
+    <includedby refid="android__opengl__EGL14_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_EGL14.cpp</includedby>
+    <includedby refid="android__opengl__EGL15_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_EGL15.cpp</includedby>
+    <includedby refid="android__opengl__EGLExt_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_EGLExt.cpp</includedby>
+    <includedby refid="android__opengl__GLES10_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES10.cpp</includedby>
+    <includedby refid="android__opengl__GLES10Ext_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES10Ext.cpp</includedby>
+    <includedby refid="android__opengl__GLES11_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES11.cpp</includedby>
+    <includedby refid="android__opengl__GLES11Ext_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES11Ext.cpp</includedby>
+    <includedby refid="android__opengl__GLES20_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES20.cpp</includedby>
+    <includedby refid="android__opengl__GLES30_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES30.cpp</includedby>
+    <includedby refid="android__opengl__GLES31_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES31.cpp</includedby>
+    <includedby refid="android__opengl__GLES31Ext_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES31Ext.cpp</includedby>
+    <includedby refid="android__opengl__GLES32_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_opengl_GLES32.cpp</includedby>
+    <includedby refid="android__os__HwBinder_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_os_HwBinder.cpp</includedby>
+    <includedby refid="android__os__HwBlob_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_os_HwBlob.cpp</includedby>
+    <includedby refid="android__os__HwParcel_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_os_HwParcel.cpp</includedby>
+    <includedby refid="android__os__HwRemoteBinder_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_os_HwRemoteBinder.cpp</includedby>
+    <includedby refid="android__os__MessageQueue_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_os_MessageQueue.cpp</includedby>
+    <includedby refid="android__os__Parcel_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_os_Parcel.cpp</includedby>
+    <includedby refid="android__util__AssetManager_8cpp" local="yes">analysis/source/android13/frameworks_core/jni/android_util_AssetManager.cpp</includedby>
+    <includedby refid="android__view__CompositionSamplingListener_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_CompositionSamplingListener.cpp</includedby>
+    <includedby refid="android__view__DisplayEventReceiver_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_DisplayEventReceiver.cpp</includedby>
+    <includedby refid="android__view__InputChannel_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_InputChannel.cpp</includedby>
+    <includedby refid="android__view__InputDevice_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_InputDevice.cpp</includedby>
+    <includedby refid="android__view__InputEventReceiver_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_InputEventReceiver.cpp</includedby>
+    <includedby refid="android__view__InputEventSender_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_InputEventSender.cpp</includedby>
+    <includedby refid="android__view__InputQueue_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_InputQueue.cpp</includedby>
+    <includedby refid="android__view__KeyCharacterMap_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_KeyCharacterMap.cpp</includedby>
+    <includedby refid="android__view__KeyEvent_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_KeyEvent.cpp</includedby>
+    <includedby refid="android__view__MotionEvent_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_MotionEvent.cpp</includedby>
+    <includedby refid="android__view__PointerIcon_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_PointerIcon.cpp</includedby>
+    <includedby refid="android__view__SurfaceControl_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_SurfaceControl.cpp</includedby>
+    <includedby refid="android__view__SurfaceSession_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_SurfaceSession.cpp</includedby>
+    <includedby refid="android__view__TextureView_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_TextureView.cpp</includedby>
+    <includedby refid="android__view__TunnelModeEnabledListener_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_TunnelModeEnabledListener.cpp</includedby>
+    <includedby refid="android__view__VelocityTracker_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_view_VelocityTracker.cpp</includedby>
+    <includedby refid="android__window__WindowInfosListener_8cpp" local="no">analysis/source/android13/frameworks_core/jni/android_window_WindowInfosListener.cpp</includedby>
+    <includedby refid="AndroidRuntime_8cpp" local="no">analysis/source/android13/frameworks_core/jni/AndroidRuntime.cpp</includedby>
+    <includedby refid="com__google__android__gles__jni__EGLImpl_8cpp" local="no">analysis/source/android13/frameworks_core/jni/com_google_android_gles_jni_EGLImpl.cpp</includedby>
+    <includedby refid="com__google__android__gles__jni__GLImpl_8cpp" local="no">analysis/source/android13/frameworks_core/jni/com_google_android_gles_jni_GLImpl.cpp</includedby>
+    <includedby refid="core__jni__helpers_8h" local="no">analysis/source/android13/frameworks_core/jni/core_jni_helpers.h</includedby>
+    <includedby refid="com__android__server__am__BatteryStatsService_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_am_BatteryStatsService.cpp</includedby>
+    <includedby refid="com__android__server__am__CachedAppOptimizer_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_am_CachedAppOptimizer.cpp</includedby>
+    <includedby refid="com__android__server__biometrics__SurfaceToNativeHandleConverter_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_biometrics_SurfaceToNativeHandleConverter.cpp</includedby>
+    <includedby refid="com__android__server__ConsumerIrService_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_ConsumerIrService.cpp</includedby>
+    <includedby refid="com__android__server__fingerprint__FingerprintService_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_fingerprint_FingerprintService.cpp</includedby>
+    <includedby refid="com__android__server__hint__HintManagerService_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_hint_HintManagerService.cpp</includedby>
+    <includedby refid="com__android__server__input__InputManagerService_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_input_InputManagerService.cpp</includedby>
+    <includedby refid="com__android__server__lights__LightsService_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_lights_LightsService.cpp</includedby>
+    <includedby refid="com__android__server__location__GnssLocationProvider_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_location_GnssLocationProvider.cpp</includedby>
+    <includedby refid="com__android__server__PersistentDataBlockService_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_PersistentDataBlockService.cpp</includedby>
+    <includedby refid="com__android__server__power__PowerManagerService_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_power_PowerManagerService.cpp</includedby>
+    <includedby refid="com__android__server__sensor__SensorService_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_sensor_SensorService.cpp</includedby>
+    <includedby refid="com__android__server__SerialService_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_SerialService.cpp</includedby>
+    <includedby refid="com__android__server__tv__TvInputHal_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_tv_TvInputHal.cpp</includedby>
+    <includedby refid="com__android__server__tv__TvUinputBridge_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_tv_TvUinputBridge.cpp</includedby>
+    <includedby refid="com__android__server__UsbAlsaJackDetector_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_UsbAlsaJackDetector.cpp</includedby>
+    <includedby refid="com__android__server__UsbDeviceManager_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_UsbDeviceManager.cpp</includedby>
+    <includedby refid="com__android__server__UsbHostManager_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_UsbHostManager.cpp</includedby>
+    <includedby refid="com__android__server__UsbMidiDevice_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_UsbMidiDevice.cpp</includedby>
+    <includedby refid="com__android__server__vibrator__VibratorController_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_vibrator_VibratorController.cpp</includedby>
+    <includedby refid="com__android__server__vibrator__VibratorManagerService_8cpp" local="yes">analysis/source/android13/frameworks_services/core/jni/com_android_server_vibrator_VibratorManagerService.cpp</includedby>
+    <includedby refid="com__android__server__vr__VrManagerService_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_vr_VrManagerService.cpp</includedby>
+    <includedby refid="com__android__server__wm__TaskFpsCallbackController_8cpp" local="no">analysis/source/android13/frameworks_services/core/jni/com_android_server_wm_TaskFpsCallbackController.cpp</includedby>
+    <includedby refid="Utils_8h" local="yes">analysis/source/android13/frameworks_services/core/jni/gnss/Utils.h</includedby>
+    <incdepgraph>
+      <node id="29">
+        <label>base/enums.h</label>
+      </node>
+      <node id="47">
+        <label>stdarg.h</label>
+      </node>
+      <node id="34">
+        <label>runtime_globals.h</label>
+        <link refid="runtime__globals_8h"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>assert.h</label>
+      </node>
+      <node id="44">
+        <label>iterator</label>
+      </node>
+      <node id="21">
+        <label>class_flags.h</label>
+        <link refid="class__flags_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>base/casts.h</label>
+      </node>
+      <node id="6">
+        <label>stdint.h</label>
+      </node>
+      <node id="28">
+        <label>base/atomic.h</label>
+      </node>
+      <node id="38">
+        <label>heap_poisoning.h</label>
+        <link refid="heap__poisoning_8h"/>
+      </node>
+      <node id="4">
+        <label>utils/Errors.h</label>
+        <link refid="Errors_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>errno.h</label>
+      </node>
+      <node id="26">
+        <label>dex/primitive.h</label>
+      </node>
+      <node id="8">
+        <label>string</label>
+      </node>
+      <node id="27">
+        <label>object.h</label>
+        <link refid="object_8h"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>dex/dex_file_types.h</label>
+      </node>
+      <node id="1">
+        <label>analysis/source/android13/frameworks_core/jni/include/android_runtime/AndroidRuntime.h</label>
+        <link refid="AndroidRuntime_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>string.h</label>
+        <link refid="string_8h"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>read_barrier_config.h</label>
+        <link refid="read__barrier__config_8h"/>
+      </node>
+      <node id="36">
+        <label>object_reference.h</label>
+        <link refid="object__reference_8h"/>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>base/bit_utils.h</label>
+      </node>
+      <node id="50">
+        <label>utils/VectorImpl.h</label>
+        <link refid="VectorImpl_8h"/>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>verify_object.h</label>
+        <link refid="verify__object_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>base/locks.h</label>
+        <link refid="locks_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>string_view</label>
+      </node>
+      <node id="3">
+        <label>pthread.h</label>
+      </node>
+      <node id="18">
+        <label>class.h</label>
+        <link refid="class_8h"/>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>sys/types.h</label>
+      </node>
+      <node id="22">
+        <label>class_status.h</label>
+        <link refid="class__status_8h"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>vector</label>
+      </node>
+      <node id="14">
+        <label>new</label>
+      </node>
+      <node id="37">
+        <label>array</label>
+      </node>
+      <node id="45">
+        <label>array.h</label>
+        <link refid="array_8h"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>utils/TypeHelpers.h</label>
+        <link refid="TypeHelpers_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>utils/Unicode.h</label>
+        <link refid="Unicode_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>read_barrier_option.h</label>
+        <link refid="read__barrier__option_8h"/>
+      </node>
+      <node id="48">
+        <label>utils/Vector.h</label>
+        <link refid="Vector_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>object_array.h</label>
+        <link refid="object__array_8h"/>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>iosfwd</label>
+      </node>
+      <node id="33">
+        <label>base/macros.h</label>
+      </node>
+      <node id="10">
+        <label>iostream</label>
+      </node>
+      <node id="49">
+        <label>log/log.h</label>
+      </node>
+      <node id="30">
+        <label>obj_ptr.h</label>
+        <link refid="obj__ptr_8h"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>dex/modifiers.h</label>
+      </node>
+      <node id="9">
+        <label>utils/String16.h</label>
+        <link refid="String16_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>jni.h</label>
+      </node>
+      <node id="11">
+        <label>utils/String8.h</label>
+        <link refid="String8_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>type_traits</label>
+      </node>
+      <node id="52">
+        <label>utils/threads.h</label>
+      </node>
+      <node id="46">
+        <label>base/iteration_range.h</label>
+      </node>
+      <node id="35">
+        <label>base/globals.h</label>
+      </node>
+      <node id="39">
+        <label>offsets.h</label>
+        <link refid="offsets_8h"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="194">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRilCallback.cpp</label>
+        <link refid="AGnssRilCallback_8cpp"/>
+      </node>
+      <node id="173">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_location_GnssLocationProvider.cpp</label>
+        <link refid="com__android__server__location__GnssLocationProvider_8cpp"/>
+      </node>
+      <node id="81">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_UsbDevice.cpp</label>
+        <link refid="android__hardware__UsbDevice_8cpp"/>
+      </node>
+      <node id="209">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssGeofence.h</label>
+        <link refid="GnssGeofence_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="207" relation="include">
+        </childnode>
+      </node>
+      <node id="102">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_MemoryFile.cpp</label>
+        <link refid="android__os__MemoryFile_8cpp"/>
+      </node>
+      <node id="68">
+        <label>analysis/source/android13/frameworks_core/jni/android_backup_FileBackupHelperBase.cpp</label>
+        <link refid="android__backup__FileBackupHelperBase_8cpp"/>
+      </node>
+      <node id="23">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_EGL15.cpp</label>
+        <link refid="android__opengl__EGL15_8cpp"/>
+      </node>
+      <node id="107">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_SharedMemory.cpp</label>
+        <link refid="android__os__SharedMemory_8cpp"/>
+      </node>
+      <node id="117">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_Binder.cpp</label>
+        <link refid="android__util__Binder_8cpp"/>
+      </node>
+      <node id="151">
+        <label>analysis/source/android13/frameworks_services/core/jni/BroadcastRadio/BroadcastRadioService.cpp</label>
+        <link refid="BroadcastRadioService_8cpp"/>
+      </node>
+      <node id="192">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRilCallback.h</label>
+        <link refid="AGnssRilCallback_8h"/>
+        <childnode refid="193" relation="include">
+        </childnode>
+        <childnode refid="194" relation="include">
+        </childnode>
+      </node>
+      <node id="161">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_soundtrigger_middleware_ExternalCaptureStateTracker.cpp</label>
+        <link refid="com__android__server__soundtrigger__middleware__ExternalCaptureStateTracker_8cpp"/>
+      </node>
+      <node id="97">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_ToneGenerator.cpp</label>
+        <link refid="android__media__ToneGenerator_8cpp"/>
+      </node>
+      <node id="193">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRil.h</label>
+        <link refid="AGnssRil_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="191" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+      </node>
+      <node id="213">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssMeasurement.h</label>
+        <link refid="GnssMeasurement_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="211" relation="include">
+        </childnode>
+      </node>
+      <node id="114">
+        <label>analysis/source/android13/frameworks_core/jni/android_service_DataLoaderService.cpp</label>
+        <link refid="android__service__DataLoaderService_8cpp"/>
+      </node>
+      <node id="58">
+        <label>analysis/source/android13/frameworks_core/jni/AndroidRuntime.cpp</label>
+        <link refid="AndroidRuntime_8cpp"/>
+      </node>
+      <node id="215">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssNavigationMessage.cpp</label>
+        <link refid="GnssNavigationMessage_8cpp"/>
+      </node>
+      <node id="202">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssBatchingCallback.cpp</label>
+        <link refid="GnssBatchingCallback_8cpp"/>
+      </node>
+      <node id="129">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_VerifiedKeyEvent.cpp</label>
+        <link refid="android__view__VerifiedKeyEvent_8cpp"/>
+      </node>
+      <node id="229">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/Utils.cpp</label>
+        <link refid="Utils_8cpp"/>
+      </node>
+      <node id="84">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_audio_common_AidlConversion.cpp</label>
+        <link refid="android__media__audio__common__AidlConversion_8cpp"/>
+      </node>
+      <node id="217">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssNavigationMessage.h</label>
+        <link refid="GnssNavigationMessage_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="215" relation="include">
+        </childnode>
+      </node>
+      <node id="159">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_sensor_SensorService.cpp</label>
+        <link refid="com__android__server__sensor__SensorService_8cpp"/>
+      </node>
+      <node id="220">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssPsdsCallback.cpp</label>
+        <link refid="GnssPsdsCallback_8cpp"/>
+      </node>
+      <node id="177">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_tv_TvInputHal.cpp</label>
+        <link refid="com__android__server__tv__TvInputHal_8cpp"/>
+      </node>
+      <node id="118">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_CharsetUtils.cpp</label>
+        <link refid="android__util__CharsetUtils_8cpp"/>
+      </node>
+      <node id="6">
+        <label>analysis/source/android13/frameworks_core/jni/android_content_res_Configuration.cpp</label>
+        <link refid="android__content__res__Configuration_8cpp"/>
+      </node>
+      <node id="43">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_InputChannel.cpp</label>
+        <link refid="android__view__InputChannel_8cpp"/>
+      </node>
+      <node id="228">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/MeasurementCorrectionsCallback.cpp</label>
+        <link refid="MeasurementCorrectionsCallback_8cpp"/>
+      </node>
+      <node id="153">
+        <label>analysis/source/android13/frameworks_services/core/jni/BroadcastRadio/Tuner.cpp</label>
+        <link refid="Tuner_8cpp"/>
+      </node>
+      <node id="226">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/MeasurementCorrectionsCallback.h</label>
+        <link refid="MeasurementCorrectionsCallback_8h"/>
+        <childnode refid="227" relation="include">
+        </childnode>
+        <childnode refid="228" relation="include">
+        </childnode>
+      </node>
+      <node id="157">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_HardwarePropertiesManagerService.cpp</label>
+        <link refid="com__android__server__HardwarePropertiesManagerService_8cpp"/>
+      </node>
+      <node id="76">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_camera2_impl_CameraExtensionJpegProcessor.cpp</label>
+        <link refid="android__hardware__camera2__impl__CameraExtensionJpegProcessor_8cpp"/>
+      </node>
+      <node id="124">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_Process.cpp</label>
+        <link refid="android__util__Process_8cpp"/>
+      </node>
+      <node id="5">
+        <label>analysis/source/android13/frameworks_core/jni/android_backup_BackupHelperDispatcher.cpp</label>
+        <link refid="android__backup__BackupHelperDispatcher_8cpp"/>
+      </node>
+      <node id="187">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnss.h</label>
+        <link refid="AGnss_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="185" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+      </node>
+      <node id="108">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_storage_StorageManager.cpp</label>
+        <link refid="android__os__storage__StorageManager_8cpp"/>
+      </node>
+      <node id="88">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioProductStrategies.cpp</label>
+        <link refid="android__media__AudioProductStrategies_8cpp"/>
+      </node>
+      <node id="47">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_InputQueue.cpp</label>
+        <link refid="android__view__InputQueue_8cpp"/>
+      </node>
+      <node id="32">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES31Ext.cpp</label>
+        <link refid="android__opengl__GLES31Ext_8cpp"/>
+      </node>
+      <node id="71">
+        <label>analysis/source/android13/frameworks_core/jni/android_ddm_DdmHandleNativeHeap.cpp</label>
+        <link refid="android__ddm__DdmHandleNativeHeap_8cpp"/>
+      </node>
+      <node id="83">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_UsbRequest.cpp</label>
+        <link refid="android__hardware__UsbRequest_8cpp"/>
+      </node>
+      <node id="30">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES30.cpp</label>
+        <link refid="android__opengl__GLES30_8cpp"/>
+      </node>
+      <node id="54">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_TextureView.cpp</label>
+        <link refid="android__view__TextureView_8cpp"/>
+      </node>
+      <node id="162">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_storage_AppFuseBridge.cpp</label>
+        <link refid="com__android__server__storage__AppFuseBridge_8cpp"/>
+      </node>
+      <node id="4">
+        <label>analysis/source/android13/frameworks_core/jni/android_backup_BackupDataInput.cpp</label>
+        <link refid="android__backup__BackupDataInput_8cpp"/>
+      </node>
+      <node id="103">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_NativeHandle.cpp</label>
+        <link refid="android__os__NativeHandle_8cpp"/>
+      </node>
+      <node id="37">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_HwRemoteBinder.cpp</label>
+        <link refid="android__os__HwRemoteBinder_8cpp"/>
+      </node>
+      <node id="212">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssMeasurementCallback.h</label>
+        <link refid="GnssMeasurementCallback_8h"/>
+        <childnode refid="213" relation="include">
+        </childnode>
+        <childnode refid="214" relation="include">
+        </childnode>
+      </node>
+      <node id="199">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssBatching.cpp</label>
+        <link refid="GnssBatching_8cpp"/>
+      </node>
+      <node id="211">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssMeasurement.cpp</label>
+        <link refid="GnssMeasurement_8cpp"/>
+      </node>
+      <node id="31">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES31.cpp</label>
+        <link refid="android__opengl__GLES31_8cpp"/>
+      </node>
+      <node id="219">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssPsds.cpp</label>
+        <link refid="GnssPsds_8cpp"/>
+      </node>
+      <node id="100">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_HidlSupport.cpp</label>
+        <link refid="android__os__HidlSupport_8cpp"/>
+      </node>
+      <node id="16">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_input_InputWindowHandle.cpp</label>
+        <link refid="android__hardware__input__InputWindowHandle_8cpp"/>
+      </node>
+      <node id="176">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_SerialService.cpp</label>
+        <link refid="com__android__server__SerialService_8cpp"/>
+      </node>
+      <node id="165">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_wm_TaskFpsCallbackController.cpp</label>
+        <link refid="com__android__server__wm__TaskFpsCallbackController_8cpp"/>
+      </node>
+      <node id="96">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_RemoteDisplay.cpp</label>
+        <link refid="android__media__RemoteDisplay_8cpp"/>
+      </node>
+      <node id="125">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_StringBlock.cpp</label>
+        <link refid="android__util__StringBlock_8cpp"/>
+      </node>
+      <node id="101">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_incremental_IncrementalManager.cpp</label>
+        <link refid="android__os__incremental__IncrementalManager_8cpp"/>
+      </node>
+      <node id="175">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_power_PowerManagerService.cpp</label>
+        <link refid="com__android__server__power__PowerManagerService_8cpp"/>
+      </node>
+      <node id="144">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_LongMultiStateCounter.cpp</label>
+        <link refid="com__android__internal__os__LongMultiStateCounter_8cpp"/>
+      </node>
+      <node id="80">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_SyncFence.cpp</label>
+        <link refid="android__hardware__SyncFence_8cpp"/>
+      </node>
+      <node id="33">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES32.cpp</label>
+        <link refid="android__opengl__GLES32_8cpp"/>
+      </node>
+      <node id="223">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssVisibilityControl.h</label>
+        <link refid="GnssVisibilityControl_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="221" relation="include">
+        </childnode>
+      </node>
+      <node id="160">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_soundtrigger_middleware_AudioSessionProviderImpl.cpp</label>
+        <link refid="com__android__server__soundtrigger__middleware__AudioSessionProviderImpl_8cpp"/>
+      </node>
+      <node id="109">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_SystemClock.cpp</label>
+        <link refid="android__os__SystemClock_8cpp"/>
+      </node>
+      <node id="1">
+        <label>analysis/source/android13/frameworks_core/jni/include/android_runtime/AndroidRuntime.h</label>
+        <link refid="AndroidRuntime_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="166" relation="include">
+        </childnode>
+        <childnode refid="167" relation="include">
+        </childnode>
+        <childnode refid="168" relation="include">
+        </childnode>
+        <childnode refid="169" relation="include">
+        </childnode>
+        <childnode refid="156" relation="include">
+        </childnode>
+        <childnode refid="170" relation="include">
+        </childnode>
+        <childnode refid="171" relation="include">
+        </childnode>
+        <childnode refid="172" relation="include">
+        </childnode>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="174" relation="include">
+        </childnode>
+        <childnode refid="175" relation="include">
+        </childnode>
+        <childnode refid="159" relation="include">
+        </childnode>
+        <childnode refid="176" relation="include">
+        </childnode>
+        <childnode refid="177" relation="include">
+        </childnode>
+        <childnode refid="178" relation="include">
+        </childnode>
+        <childnode refid="179" relation="include">
+        </childnode>
+        <childnode refid="180" relation="include">
+        </childnode>
+        <childnode refid="181" relation="include">
+        </childnode>
+        <childnode refid="182" relation="include">
+        </childnode>
+        <childnode refid="163" relation="include">
+        </childnode>
+        <childnode refid="164" relation="include">
+        </childnode>
+        <childnode refid="183" relation="include">
+        </childnode>
+        <childnode refid="165" relation="include">
+        </childnode>
+        <childnode refid="184" relation="include">
+        </childnode>
+      </node>
+      <node id="148">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_util_VirtualRefBasePtr.cpp</label>
+        <link refid="com__android__internal__util__VirtualRefBasePtr_8cpp"/>
+      </node>
+      <node id="156">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_fingerprint_FingerprintService.cpp</label>
+        <link refid="com__android__server__fingerprint__FingerprintService_8cpp"/>
+      </node>
+      <node id="116">
+        <label>analysis/source/android13/frameworks_core/jni/android_text_Hyphenator.cpp</label>
+        <link refid="android__text__Hyphenator_8cpp"/>
+      </node>
+      <node id="141">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_KernelSingleProcessCpuThreadReader.cpp</label>
+        <link refid="com__android__internal__os__KernelSingleProcessCpuThreadReader_8cpp"/>
+      </node>
+      <node id="86">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioDeviceAttributes.cpp</label>
+        <link refid="android__media__AudioDeviceAttributes_8cpp"/>
+      </node>
+      <node id="188">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/Gnss.h</label>
+        <link refid="Gnss_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="189" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_HwParcel.cpp</label>
+        <link refid="android__os__HwParcel_8cpp"/>
+      </node>
+      <node id="45">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_InputEventReceiver.cpp</label>
+        <link refid="android__view__InputEventReceiver_8cpp"/>
+      </node>
+      <node id="14">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_HardwareBuffer.cpp</label>
+        <link refid="android__hardware__HardwareBuffer_8cpp"/>
+      </node>
+      <node id="104">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_PerformanceHintManager.cpp</label>
+        <link refid="android__os__PerformanceHintManager_8cpp"/>
+      </node>
+      <node id="195">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssAntennaInfo.cpp</label>
+        <link refid="GnssAntennaInfo_8cpp"/>
+      </node>
+      <node id="189">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/Gnss.cpp</label>
+        <link refid="Gnss_8cpp"/>
+      </node>
+      <node id="205">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssConfiguration.cpp</label>
+        <link refid="GnssConfiguration_8cpp"/>
+      </node>
+      <node id="183">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_vr_VrManagerService.cpp</label>
+        <link refid="com__android__server__vr__VrManagerService_8cpp"/>
+      </node>
+      <node id="10">
+        <label>analysis/source/android13/frameworks_core/jni/android_database_SQLiteDebug.cpp</label>
+        <link refid="android__database__SQLiteDebug_8cpp"/>
+      </node>
+      <node id="170">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_hint_HintManagerService.cpp</label>
+        <link refid="com__android__server__hint__HintManagerService_8cpp"/>
+      </node>
+      <node id="158">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_pm_PackageManagerShellCommandDataLoader.cpp</label>
+        <link refid="com__android__server__pm__PackageManagerShellCommandDataLoader_8cpp"/>
+      </node>
+      <node id="49">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_KeyEvent.cpp</label>
+        <link refid="android__view__KeyEvent_8cpp"/>
+      </node>
+      <node id="166">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_am_BatteryStatsService.cpp</label>
+        <link refid="com__android__server__am__BatteryStatsService_8cpp"/>
+      </node>
+      <node id="29">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES20.cpp</label>
+        <link refid="android__opengl__GLES20_8cpp"/>
+      </node>
+      <node id="13">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_display_DisplayViewport.cpp</label>
+        <link refid="android__hardware__display__DisplayViewport_8cpp"/>
+      </node>
+      <node id="62">
+        <label>analysis/source/android13/frameworks_core/jni/android/opengl/util.cpp</label>
+        <link refid="frameworks__core_2jni_2android_2opengl_2util_8cpp"/>
+      </node>
+      <node id="78">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_display_DisplayManagerGlobal.cpp</label>
+        <link refid="android__hardware__display__DisplayManagerGlobal_8cpp"/>
+      </node>
+      <node id="167">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_am_CachedAppOptimizer.cpp</label>
+        <link refid="com__android__server__am__CachedAppOptimizer_8cpp"/>
+      </node>
+      <node id="57">
+        <label>analysis/source/android13/frameworks_core/jni/android_window_WindowInfosListener.cpp</label>
+        <link refid="android__window__WindowInfosListener_8cpp"/>
+      </node>
+      <node id="168">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_biometrics_SurfaceToNativeHandleConverter.cpp</label>
+        <link refid="com__android__server__biometrics__SurfaceToNativeHandleConverter_8cpp"/>
+      </node>
+      <node id="111">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_UEventObserver.cpp</label>
+        <link refid="android__os__UEventObserver_8cpp"/>
+      </node>
+      <node id="99">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_HidlMemory.cpp</label>
+        <link refid="android__os__HidlMemory_8cpp"/>
+      </node>
+      <node id="174">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_PersistentDataBlockService.cpp</label>
+        <link refid="com__android__server__PersistentDataBlockService_8cpp"/>
+      </node>
+      <node id="119">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_EventLog.cpp</label>
+        <link refid="android__util__EventLog_8cpp"/>
+      </node>
+      <node id="94">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_MicrophoneInfo.cpp</label>
+        <link refid="android__media__MicrophoneInfo_8cpp"/>
+      </node>
+      <node id="198">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssAntennaInfo.h</label>
+        <link refid="GnssAntennaInfo_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="195" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioTrack.cpp</label>
+        <link refid="android__media__AudioTrack_8cpp"/>
+      </node>
+      <node id="130">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_VerifiedMotionEvent.cpp</label>
+        <link refid="android__view__VerifiedMotionEvent_8cpp"/>
+      </node>
+      <node id="182">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_UsbMidiDevice.cpp</label>
+        <link refid="com__android__server__UsbMidiDevice_8cpp"/>
+      </node>
+      <node id="18">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_SensorManager.cpp</label>
+        <link refid="android__hardware__SensorManager_8cpp"/>
+      </node>
+      <node id="113">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_VintfRuntimeInfo.cpp</label>
+        <link refid="android__os__VintfRuntimeInfo_8cpp"/>
+      </node>
+      <node id="67">
+        <label>analysis/source/android13/frameworks_core/jni/android_backup_BackupDataOutput.cpp</label>
+        <link refid="android__backup__BackupDataOutput_8cpp"/>
+      </node>
+      <node id="17">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_location_ActivityRecognitionHardware.cpp</label>
+        <link refid="android__hardware__location__ActivityRecognitionHardware_8cpp"/>
+      </node>
+      <node id="44">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_InputDevice.cpp</label>
+        <link refid="android__view__InputDevice_8cpp"/>
+      </node>
+      <node id="52">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_SurfaceControl.cpp</label>
+        <link refid="android__view__SurfaceControl_8cpp"/>
+      </node>
+      <node id="55">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_TunnelModeEnabledListener.cpp</label>
+        <link refid="android__view__TunnelModeEnabledListener_8cpp"/>
+      </node>
+      <node id="186">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssCallback.h</label>
+        <link refid="AGnssCallback_8h"/>
+        <childnode refid="187" relation="include">
+        </childnode>
+        <childnode refid="190" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>analysis/source/android13/frameworks_core/jni/android_content_res_ObbScanner.cpp</label>
+        <link refid="android__content__res__ObbScanner_8cpp"/>
+      </node>
+      <node id="134">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_net_NetworkUtilsInternal.cpp</label>
+        <link refid="com__android__internal__net__NetworkUtilsInternal_8cpp"/>
+      </node>
+      <node id="184">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/Utils.h</label>
+        <link refid="Utils_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="185" relation="include">
+        </childnode>
+        <childnode refid="186" relation="include">
+        </childnode>
+        <childnode refid="191" relation="include">
+        </childnode>
+        <childnode refid="192" relation="include">
+        </childnode>
+        <childnode refid="189" relation="include">
+        </childnode>
+        <childnode refid="195" relation="include">
+        </childnode>
+        <childnode refid="196" relation="include">
+        </childnode>
+        <childnode refid="197" relation="include">
+        </childnode>
+        <childnode refid="199" relation="include">
+        </childnode>
+        <childnode refid="200" relation="include">
+        </childnode>
+        <childnode refid="203" relation="include">
+        </childnode>
+        <childnode refid="205" relation="include">
+        </childnode>
+        <childnode refid="206" relation="include">
+        </childnode>
+        <childnode refid="207" relation="include">
+        </childnode>
+        <childnode refid="208" relation="include">
+        </childnode>
+        <childnode refid="211" relation="include">
+        </childnode>
+        <childnode refid="212" relation="include">
+        </childnode>
+        <childnode refid="215" relation="include">
+        </childnode>
+        <childnode refid="216" relation="include">
+        </childnode>
+        <childnode refid="219" relation="include">
+        </childnode>
+        <childnode refid="220" relation="include">
+        </childnode>
+        <childnode refid="221" relation="include">
+        </childnode>
+        <childnode refid="222" relation="include">
+        </childnode>
+        <childnode refid="225" relation="include">
+        </childnode>
+        <childnode refid="226" relation="include">
+        </childnode>
+        <childnode refid="229" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_MessageQueue.cpp</label>
+        <link refid="android__os__MessageQueue_8cpp"/>
+      </node>
+      <node id="34">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_HwBinder.cpp</label>
+        <link refid="android__os__HwBinder_8cpp"/>
+      </node>
+      <node id="73">
+        <label>analysis/source/android13/frameworks_core/jni/android_graphics_SurfaceTexture.cpp</label>
+        <link refid="android__graphics__SurfaceTexture_8cpp"/>
+      </node>
+      <node id="2">
+        <label>analysis/source/android13/frameworks_core/jni/android_app_backup_FullBackup.cpp</label>
+        <link refid="android__app__backup__FullBackup_8cpp"/>
+      </node>
+      <node id="61">
+        <label>analysis/source/android13/frameworks_core/jni/core_jni_helpers.h</label>
+        <link refid="core__jni__helpers_8h"/>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="67" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="68" relation="include">
+        </childnode>
+        <childnode refid="69" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+        <childnode refid="73" relation="include">
+        </childnode>
+        <childnode refid="74" relation="include">
+        </childnode>
+        <childnode refid="75" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="76" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+        <childnode refid="78" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="79" relation="include">
+        </childnode>
+        <childnode refid="80" relation="include">
+        </childnode>
+        <childnode refid="81" relation="include">
+        </childnode>
+        <childnode refid="82" relation="include">
+        </childnode>
+        <childnode refid="83" relation="include">
+        </childnode>
+        <childnode refid="84" relation="include">
+        </childnode>
+        <childnode refid="85" relation="include">
+        </childnode>
+        <childnode refid="86" relation="include">
+        </childnode>
+        <childnode refid="87" relation="include">
+        </childnode>
+        <childnode refid="88" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="89" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="90" relation="include">
+        </childnode>
+        <childnode refid="91" relation="include">
+        </childnode>
+        <childnode refid="92" relation="include">
+        </childnode>
+        <childnode refid="93" relation="include">
+        </childnode>
+        <childnode refid="94" relation="include">
+        </childnode>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="96" relation="include">
+        </childnode>
+        <childnode refid="97" relation="include">
+        </childnode>
+        <childnode refid="98" relation="include">
+        </childnode>
+        <childnode refid="99" relation="include">
+        </childnode>
+        <childnode refid="100" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="101" relation="include">
+        </childnode>
+        <childnode refid="102" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="103" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="104" relation="include">
+        </childnode>
+        <childnode refid="105" relation="include">
+        </childnode>
+        <childnode refid="106" relation="include">
+        </childnode>
+        <childnode refid="107" relation="include">
+        </childnode>
+        <childnode refid="108" relation="include">
+        </childnode>
+        <childnode refid="109" relation="include">
+        </childnode>
+        <childnode refid="110" relation="include">
+        </childnode>
+        <childnode refid="111" relation="include">
+        </childnode>
+        <childnode refid="112" relation="include">
+        </childnode>
+        <childnode refid="113" relation="include">
+        </childnode>
+        <childnode refid="114" relation="include">
+        </childnode>
+        <childnode refid="115" relation="include">
+        </childnode>
+        <childnode refid="116" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="117" relation="include">
+        </childnode>
+        <childnode refid="118" relation="include">
+        </childnode>
+        <childnode refid="119" relation="include">
+        </childnode>
+        <childnode refid="120" relation="include">
+        </childnode>
+        <childnode refid="121" relation="include">
+        </childnode>
+        <childnode refid="122" relation="include">
+        </childnode>
+        <childnode refid="123" relation="include">
+        </childnode>
+        <childnode refid="124" relation="include">
+        </childnode>
+        <childnode refid="125" relation="include">
+        </childnode>
+        <childnode refid="126" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="127" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="128" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="129" relation="include">
+        </childnode>
+        <childnode refid="130" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="131" relation="include">
+        </childnode>
+        <childnode refid="132" relation="include">
+        </childnode>
+        <childnode refid="133" relation="include">
+        </childnode>
+        <childnode refid="134" relation="include">
+        </childnode>
+        <childnode refid="135" relation="include">
+        </childnode>
+        <childnode refid="136" relation="include">
+        </childnode>
+        <childnode refid="137" relation="include">
+        </childnode>
+        <childnode refid="138" relation="include">
+        </childnode>
+        <childnode refid="139" relation="include">
+        </childnode>
+        <childnode refid="140" relation="include">
+        </childnode>
+        <childnode refid="141" relation="include">
+        </childnode>
+        <childnode refid="142" relation="include">
+        </childnode>
+        <childnode refid="143" relation="include">
+        </childnode>
+        <childnode refid="144" relation="include">
+        </childnode>
+        <childnode refid="145" relation="include">
+        </childnode>
+        <childnode refid="146" relation="include">
+        </childnode>
+        <childnode refid="147" relation="include">
+        </childnode>
+        <childnode refid="148" relation="include">
+        </childnode>
+        <childnode refid="149" relation="include">
+        </childnode>
+        <childnode refid="150" relation="include">
+        </childnode>
+        <childnode refid="151" relation="include">
+        </childnode>
+        <childnode refid="152" relation="include">
+        </childnode>
+        <childnode refid="153" relation="include">
+        </childnode>
+        <childnode refid="154" relation="include">
+        </childnode>
+        <childnode refid="155" relation="include">
+        </childnode>
+        <childnode refid="156" relation="include">
+        </childnode>
+        <childnode refid="157" relation="include">
+        </childnode>
+        <childnode refid="158" relation="include">
+        </childnode>
+        <childnode refid="159" relation="include">
+        </childnode>
+        <childnode refid="160" relation="include">
+        </childnode>
+        <childnode refid="161" relation="include">
+        </childnode>
+        <childnode refid="162" relation="include">
+        </childnode>
+        <childnode refid="163" relation="include">
+        </childnode>
+        <childnode refid="164" relation="include">
+        </childnode>
+        <childnode refid="165" relation="include">
+        </childnode>
+      </node>
+      <node id="204">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssCallback.cpp</label>
+        <link refid="GnssCallback_8cpp"/>
+      </node>
+      <node id="154">
+        <label>analysis/source/android13/frameworks_services/core/jni/BroadcastRadio/TunerCallback.cpp</label>
+        <link refid="TunerCallback_8cpp"/>
+      </node>
+      <node id="218">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssNavigationMessageCallback.cpp</label>
+        <link refid="GnssNavigationMessageCallback_8cpp"/>
+      </node>
+      <node id="181">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_UsbHostManager.cpp</label>
+        <link refid="com__android__server__UsbHostManager_8cpp"/>
+      </node>
+      <node id="133">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_content_om_OverlayConfig.cpp</label>
+        <link refid="com__android__internal__content__om__OverlayConfig_8cpp"/>
+      </node>
+      <node id="135">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_ClassLoaderFactory.cpp</label>
+        <link refid="com__android__internal__os__ClassLoaderFactory_8cpp"/>
+      </node>
+      <node id="92">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioVolumeGroups.cpp</label>
+        <link refid="android__media__AudioVolumeGroups_8cpp"/>
+      </node>
+      <node id="90">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioTrackCallback.cpp</label>
+        <link refid="android__media__AudioTrackCallback_8cpp"/>
+      </node>
+      <node id="35">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_HwBlob.cpp</label>
+        <link refid="android__os__HwBlob_8cpp"/>
+      </node>
+      <node id="20">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioRecord.cpp</label>
+        <link refid="android__media__AudioRecord_8cpp"/>
+      </node>
+      <node id="207">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssGeofence.cpp</label>
+        <link refid="GnssGeofence_8cpp"/>
+      </node>
+      <node id="138">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_KernelCpuBpfTracking.cpp</label>
+        <link refid="com__android__internal__os__KernelCpuBpfTracking_8cpp"/>
+      </node>
+      <node id="60">
+        <label>analysis/source/android13/frameworks_core/jni/com_google_android_gles_jni_GLImpl.cpp</label>
+        <link refid="com__google__android__gles__jni__GLImpl_8cpp"/>
+      </node>
+      <node id="203">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssCallback.h</label>
+        <link refid="GnssCallback_8h"/>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="204" relation="include">
+        </childnode>
+      </node>
+      <node id="152">
+        <label>analysis/source/android13/frameworks_services/core/jni/BroadcastRadio/convert.cpp</label>
+        <link refid="convert_8cpp"/>
+      </node>
+      <node id="191">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssRil.cpp</label>
+        <link refid="AGnssRil_8cpp"/>
+      </node>
+      <node id="139">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_KernelCpuTotalBpfMapReader.cpp</label>
+        <link refid="com__android__internal__os__KernelCpuTotalBpfMapReader_8cpp"/>
+      </node>
+      <node id="79">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_SerialPort.cpp</label>
+        <link refid="android__hardware__SerialPort_8cpp"/>
+      </node>
+      <node id="51">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_PointerIcon.cpp</label>
+        <link refid="android__view__PointerIcon_8cpp"/>
+      </node>
+      <node id="142">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_KernelSingleUidTimeReader.cpp</label>
+        <link refid="com__android__internal__os__KernelSingleUidTimeReader_8cpp"/>
+      </node>
+      <node id="224">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssVisibilityControlCallback.cpp</label>
+        <link refid="GnssVisibilityControlCallback_8cpp"/>
+      </node>
+      <node id="63">
+        <label>analysis/source/android13/frameworks_core/jni/android_animation_PropertyValuesHolder.cpp</label>
+        <link refid="android__animation__PropertyValuesHolder_8cpp"/>
+      </node>
+      <node id="25">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES10.cpp</label>
+        <link refid="android__opengl__GLES10_8cpp"/>
+      </node>
+      <node id="56">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_VelocityTracker.cpp</label>
+        <link refid="android__view__VelocityTracker_8cpp"/>
+      </node>
+      <node id="132">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_content_NativeLibraryHelper.cpp</label>
+        <link refid="com__android__internal__content__NativeLibraryHelper_8cpp"/>
+      </node>
+      <node id="26">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES10Ext.cpp</label>
+        <link refid="android__opengl__GLES10Ext_8cpp"/>
+      </node>
+      <node id="11">
+        <label>analysis/source/android13/frameworks_core/jni/android_graphics_BLASTBufferQueue.cpp</label>
+        <link refid="android__graphics__BLASTBufferQueue_8cpp"/>
+      </node>
+      <node id="39">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_Parcel.cpp</label>
+        <link refid="android__os__Parcel_8cpp"/>
+      </node>
+      <node id="9">
+        <label>analysis/source/android13/frameworks_core/jni/android_database_SQLiteConnection.cpp</label>
+        <link refid="android__database__SQLiteConnection_8cpp"/>
+      </node>
+      <node id="28">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES11Ext.cpp</label>
+        <link refid="android__opengl__GLES11Ext_8cpp"/>
+      </node>
+      <node id="197">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssAntennaInfoCallback.h</label>
+        <link refid="GnssAntennaInfoCallback_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="198" relation="include">
+        </childnode>
+        <childnode refid="196" relation="include">
+        </childnode>
+      </node>
+      <node id="95">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_midi.cpp</label>
+        <link refid="android__media__midi_8cpp"/>
+      </node>
+      <node id="137">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_KernelAllocationStats.cpp</label>
+        <link refid="com__android__internal__os__KernelAllocationStats_8cpp"/>
+      </node>
+      <node id="40">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_AssetManager.cpp</label>
+        <link refid="android__util__AssetManager_8cpp"/>
+      </node>
+      <node id="214">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssMeasurementCallback.cpp</label>
+        <link refid="GnssMeasurementCallback_8cpp"/>
+      </node>
+      <node id="64">
+        <label>analysis/source/android13/frameworks_core/jni/android_app_Activity.cpp</label>
+        <link refid="android__app__Activity_8cpp"/>
+      </node>
+      <node id="48">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_KeyCharacterMap.cpp</label>
+        <link refid="android__view__KeyCharacterMap_8cpp"/>
+      </node>
+      <node id="180">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_UsbDeviceManager.cpp</label>
+        <link refid="com__android__server__UsbDeviceManager_8cpp"/>
+      </node>
+      <node id="216">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssNavigationMessageCallback.h</label>
+        <link refid="GnssNavigationMessageCallback_8h"/>
+        <childnode refid="217" relation="include">
+        </childnode>
+        <childnode refid="218" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_GLES11.cpp</label>
+        <link refid="android__opengl__GLES11_8cpp"/>
+      </node>
+      <node id="15">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_input_InputApplicationHandle.cpp</label>
+        <link refid="android__hardware__input__InputApplicationHandle_8cpp"/>
+      </node>
+      <node id="172">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_lights_LightsService.cpp</label>
+        <link refid="com__android__server__lights__LightsService_8cpp"/>
+      </node>
+      <node id="149">
+        <label>analysis/source/android13/frameworks_core/jni/eventlog_helper.h</label>
+        <link refid="eventlog__helper_8h"/>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="119" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_EGLExt.cpp</label>
+        <link refid="android__opengl__EGLExt_8cpp"/>
+      </node>
+      <node id="127">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_Surface.cpp</label>
+        <link refid="android__view__Surface_8cpp"/>
+      </node>
+      <node id="115">
+        <label>analysis/source/android13/frameworks_core/jni/android_text_AndroidCharacter.cpp</label>
+        <link refid="android__text__AndroidCharacter_8cpp"/>
+      </node>
+      <node id="77">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_camera2_utils_SurfaceUtils.cpp</label>
+        <link refid="android__hardware__camera2__utils__SurfaceUtils_8cpp"/>
+      </node>
+      <node id="122">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_Log.cpp</label>
+        <link refid="android__util__Log_8cpp"/>
+      </node>
+      <node id="82">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_UsbDeviceConnection.cpp</label>
+        <link refid="android__hardware__UsbDeviceConnection_8cpp"/>
+      </node>
+      <node id="136">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_FuseAppLoop.cpp</label>
+        <link refid="com__android__internal__os__FuseAppLoop_8cpp"/>
+      </node>
+      <node id="190">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnssCallback.cpp</label>
+        <link refid="AGnssCallback_8cpp"/>
+      </node>
+      <node id="53">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_SurfaceSession.cpp</label>
+        <link refid="android__view__SurfaceSession_8cpp"/>
+      </node>
+      <node id="3">
+        <label>analysis/source/android13/frameworks_core/jni/android_app_NativeActivity.cpp</label>
+        <link refid="android__app__NativeActivity_8cpp"/>
+      </node>
+      <node id="196">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssAntennaInfoCallback.cpp</label>
+        <link refid="GnssAntennaInfoCallback_8cpp"/>
+      </node>
+      <node id="110">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_SystemProperties.cpp</label>
+        <link refid="android__os__SystemProperties_8cpp"/>
+      </node>
+      <node id="105">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_SELinux.cpp</label>
+        <link refid="android__os__SELinux_8cpp"/>
+      </node>
+      <node id="222">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssVisibilityControlCallback.h</label>
+        <link refid="GnssVisibilityControlCallback_8h"/>
+        <childnode refid="223" relation="include">
+        </childnode>
+        <childnode refid="224" relation="include">
+        </childnode>
+      </node>
+      <node id="210">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssGeofenceCallback.cpp</label>
+        <link refid="GnssGeofenceCallback_8cpp"/>
+      </node>
+      <node id="8">
+        <label>analysis/source/android13/frameworks_core/jni/android_database_CursorWindow.cpp</label>
+        <link refid="android__database__CursorWindow_8cpp"/>
+      </node>
+      <node id="164">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_vibrator_VibratorManagerService.cpp</label>
+        <link refid="com__android__server__vibrator__VibratorManagerService_8cpp"/>
+      </node>
+      <node id="98">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_GraphicsEnvironment.cpp</label>
+        <link refid="android__os__GraphicsEnvironment_8cpp"/>
+      </node>
+      <node id="208">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssGeofenceCallback.h</label>
+        <link refid="GnssGeofenceCallback_8h"/>
+        <childnode refid="209" relation="include">
+        </childnode>
+        <childnode refid="210" relation="include">
+        </childnode>
+      </node>
+      <node id="185">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/AGnss.cpp</label>
+        <link refid="AGnss_8cpp"/>
+      </node>
+      <node id="147">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_ZygoteInit.cpp</label>
+        <link refid="com__android__internal__os__ZygoteInit_8cpp"/>
+      </node>
+      <node id="12">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_camera2_DngCreator.cpp</label>
+        <link refid="android__hardware__camera2__DngCreator_8cpp"/>
+      </node>
+      <node id="50">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_MotionEvent.cpp</label>
+        <link refid="android__view__MotionEvent_8cpp"/>
+      </node>
+      <node id="225">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/MeasurementCorrections.cpp</label>
+        <link refid="MeasurementCorrections_8cpp"/>
+      </node>
+      <node id="126">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_XmlBlock.cpp</label>
+        <link refid="android__util__XmlBlock_8cpp"/>
+      </node>
+      <node id="221">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssVisibilityControl.cpp</label>
+        <link refid="GnssVisibilityControl_8cpp"/>
+      </node>
+      <node id="131">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_content_F2fsUtils.cpp</label>
+        <link refid="com__android__internal__content__F2fsUtils_8cpp"/>
+      </node>
+      <node id="171">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_input_InputManagerService.cpp</label>
+        <link refid="com__android__server__input__InputManagerService_8cpp"/>
+      </node>
+      <node id="85">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioAttributes.cpp</label>
+        <link refid="android__media__AudioAttributes_8cpp"/>
+      </node>
+      <node id="121">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_jar_StrictJarFile.cpp</label>
+        <link refid="android__util__jar__StrictJarFile_8cpp"/>
+      </node>
+      <node id="179">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_UsbAlsaJackDetector.cpp</label>
+        <link refid="com__android__server__UsbAlsaJackDetector_8cpp"/>
+      </node>
+      <node id="200">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssBatchingCallback.h</label>
+        <link refid="GnssBatchingCallback_8h"/>
+        <childnode refid="201" relation="include">
+        </childnode>
+        <childnode refid="202" relation="include">
+        </childnode>
+      </node>
+      <node id="143">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_LongArrayMultiStateCounter.cpp</label>
+        <link refid="com__android__internal__os__LongArrayMultiStateCounter_8cpp"/>
+      </node>
+      <node id="41">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_CompositionSamplingListener.cpp</label>
+        <link refid="android__view__CompositionSamplingListener_8cpp"/>
+      </node>
+      <node id="120">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_FileObserver.cpp</label>
+        <link refid="android__util__FileObserver_8cpp"/>
+      </node>
+      <node id="69">
+        <label>analysis/source/android13/frameworks_core/jni/android_content_res_ApkAssets.cpp</label>
+        <link refid="android__content__res__ApkAssets_8cpp"/>
+      </node>
+      <node id="169">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_ConsumerIrService.cpp</label>
+        <link refid="com__android__server__ConsumerIrService_8cpp"/>
+      </node>
+      <node id="145">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_Zygote.cpp</label>
+        <link refid="com__android__internal__os__Zygote_8cpp"/>
+      </node>
+      <node id="72">
+        <label>analysis/source/android13/frameworks_core/jni/android_graphics_GraphicBuffer.cpp</label>
+        <link refid="android__graphics__GraphicBuffer_8cpp"/>
+      </node>
+      <node id="42">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_DisplayEventReceiver.cpp</label>
+        <link refid="android__view__DisplayEventReceiver_8cpp"/>
+      </node>
+      <node id="227">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/MeasurementCorrections.h</label>
+        <link refid="MeasurementCorrections_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="225" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_JNIUtils.h</label>
+        <link refid="android__media__JNIUtils_8h"/>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="146">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_ZygoteCommandBuffer.cpp</label>
+        <link refid="com__android__internal__os__ZygoteCommandBuffer_8cpp"/>
+      </node>
+      <node id="123">
+        <label>analysis/source/android13/frameworks_core/jni/android_util_MemoryIntArray.cpp</label>
+        <link refid="android__util__MemoryIntArray_8cpp"/>
+      </node>
+      <node id="206">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssDebug.cpp</label>
+        <link refid="GnssDebug_8cpp"/>
+      </node>
+      <node id="163">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_vibrator_VibratorController.cpp</label>
+        <link refid="com__android__server__vibrator__VibratorController_8cpp"/>
+      </node>
+      <node id="87">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioEffectDescriptor.cpp</label>
+        <link refid="android__media__AudioEffectDescriptor_8cpp"/>
+      </node>
+      <node id="112">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_VintfObject.cpp</label>
+        <link refid="android__os__VintfObject_8cpp"/>
+      </node>
+      <node id="128">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_SurfaceControlHdrLayerInfoListener.cpp</label>
+        <link refid="android__view__SurfaceControlHdrLayerInfoListener_8cpp"/>
+      </node>
+      <node id="150">
+        <label>analysis/source/android13/frameworks_core/jni/LayoutlibLoader.cpp</label>
+        <link refid="LayoutlibLoader_8cpp"/>
+      </node>
+      <node id="46">
+        <label>analysis/source/android13/frameworks_core/jni/android_view_InputEventSender.cpp</label>
+        <link refid="android__view__InputEventSender_8cpp"/>
+      </node>
+      <node id="106">
+        <label>analysis/source/android13/frameworks_core/jni/android_os_ServiceManager.cpp</label>
+        <link refid="android__os__ServiceManager_8cpp"/>
+      </node>
+      <node id="74">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_Camera.cpp</label>
+        <link refid="android__hardware__Camera_8cpp"/>
+      </node>
+      <node id="155">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_devicepolicy_CryptoTestHelper.cpp</label>
+        <link refid="com__android__server__devicepolicy__CryptoTestHelper_8cpp"/>
+      </node>
+      <node id="140">
+        <label>analysis/source/android13/frameworks_core/jni/com_android_internal_os_KernelCpuUidBpfMapReader.cpp</label>
+        <link refid="com__android__internal__os__KernelCpuUidBpfMapReader_8cpp"/>
+      </node>
+      <node id="66">
+        <label>analysis/source/android13/frameworks_core/jni/android_app_admin_SecurityLog.cpp</label>
+        <link refid="android__app__admin__SecurityLog_8cpp"/>
+      </node>
+      <node id="93">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_DeviceCallback.cpp</label>
+        <link refid="android__media__DeviceCallback_8cpp"/>
+      </node>
+      <node id="201">
+        <label>analysis/source/android13/frameworks_services/core/jni/gnss/GnssBatching.h</label>
+        <link refid="GnssBatching_8h"/>
+        <childnode refid="173" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="199" relation="include">
+        </childnode>
+      </node>
+      <node id="89">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioSystem.cpp</label>
+        <link refid="android__media__AudioSystem_8cpp"/>
+      </node>
+      <node id="75">
+        <label>analysis/source/android13/frameworks_core/jni/android_hardware_camera2_CameraMetadata.cpp</label>
+        <link refid="android__hardware__camera2__CameraMetadata_8cpp"/>
+      </node>
+      <node id="65">
+        <label>analysis/source/android13/frameworks_core/jni/android_app_ActivityThread.cpp</label>
+        <link refid="android__app__ActivityThread_8cpp"/>
+      </node>
+      <node id="178">
+        <label>analysis/source/android13/frameworks_services/core/jni/com_android_server_tv_TvUinputBridge.cpp</label>
+        <link refid="com__android__server__tv__TvUinputBridge_8cpp"/>
+      </node>
+      <node id="70">
+        <label>analysis/source/android13/frameworks_core/jni/android_database_SQLiteGlobal.cpp</label>
+        <link refid="android__database__SQLiteGlobal_8cpp"/>
+      </node>
+      <node id="59">
+        <label>analysis/source/android13/frameworks_core/jni/com_google_android_gles_jni_EGLImpl.cpp</label>
+        <link refid="com__google__android__gles__jni__EGLImpl_8cpp"/>
+      </node>
+      <node id="22">
+        <label>analysis/source/android13/frameworks_core/jni/android_opengl_EGL14.cpp</label>
+        <link refid="android__opengl__EGL14_8cpp"/>
+      </node>
+      <node id="91">
+        <label>analysis/source/android13/frameworks_core/jni/android_media_AudioVolumeGroupCallback.cpp</label>
+        <link refid="android__media__AudioVolumeGroupCallback_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="classandroid_1_1AndroidRuntime" prot="public">android::AndroidRuntime</innerclass>
+    <innernamespace refid="namespaceandroid">android</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2005<sp/>The<sp/>Android<sp/>Open<sp/>Source<sp/>Project</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_RUNTIME_ANDROID_RUNTIME_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_RUNTIME_ANDROID_RUNTIME_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;jni.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;pthread.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;<ref refid="Errors_8h" kindref="compound">utils/Errors.h</ref>&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;<ref refid="String16_8h" kindref="compound">utils/String16.h</ref>&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;<ref refid="String8_8h" kindref="compound">utils/String8.h</ref>&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;<ref refid="Vector_8h" kindref="compound">utils/Vector.h</ref>&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;utils/threads.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">android<sp/>{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="classandroid_1_1AndroidRuntime" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classandroid_1_1AndroidRuntime" kindref="compound">AndroidRuntime</ref></highlight></codeline>
+<codeline lineno="33"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1AndroidRuntime_1aee6ace48cdf1bb77f65111e0986af442" kindref="member">AndroidRuntime</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>argBlockStart,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>argBlockSize);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1a4b2aa10606712edc68993e87c8d3be3a" kindref="member">~AndroidRuntime</ref>();</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091d" kindref="member">StartMode</ref><sp/>{</highlight></codeline>
+<codeline lineno="39" refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091da2dce0048eb056b2c8eb9b1ffddee267a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091da2dce0048eb056b2c8eb9b1ffddee267a" kindref="member">Zygote</ref>,</highlight></codeline>
+<codeline lineno="40" refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091daf708609253b15e1832b75d113ea10edd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091daf708609253b15e1832b75d113ea10edd" kindref="member">SystemServer</ref>,</highlight></codeline>
+<codeline lineno="41" refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091da53313c4546c764a51e0c9277e84e2ee7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091da53313c4546c764a51e0c9277e84e2ee7" kindref="member">Application</ref>,</highlight></codeline>
+<codeline lineno="42" refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091da27e1546fcf079453dc32f9282fd10cc5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1AndroidRuntime_1a42fe8906592cd685ce16f59036c0091da27e1546fcf079453dc32f9282fd10cc5" kindref="member">Tool</ref>,</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1ad91bcc36a714e164b036924f05ba3abe" kindref="member">setArgv0</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>argv0,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>setProcName<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1ac499753b256383c08cd5c8f3e66ce03f" kindref="member">addOption</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>optionString,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>extra_info<sp/>=<sp/>NULL);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1a816a8939eaae0a87c3394288039f3eb2" kindref="member">registerNativeMethods</ref>(JNIEnv*<sp/>env,</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>className,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>JNINativeMethod*<sp/>gMethods,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>numMethods);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Errors_8h_1a66227f67050378f71e2d231e40cf74c3" kindref="member">status_t</ref><sp/><ref refid="classandroid_1_1AndroidRuntime_1ae5b166460822d887e1f3a7cf1c3f292a" kindref="member">callMain</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1String8" kindref="compound">String8</ref>&amp;<sp/>className,<sp/>jclass<sp/>clazz,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1Vector" kindref="compound">Vector&lt;String8&gt;</ref>&amp;<sp/><ref refid="debuggerd__handler_8cpp_1a512b6180b4ac5eb41f5acb2f273ddb57" kindref="member">args</ref>);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="classandroid_1_1AndroidRuntime_1ae5f1c87dfbf1ec6f9324b7b9c9a39b10" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>jclass<sp/><ref refid="classandroid_1_1AndroidRuntime_1ae5f1c87dfbf1ec6f9324b7b9c9a39b10" kindref="member">findClass</ref>(JNIEnv*<sp/>env,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>className);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1ab79c6fe3e318f042e19317c16779b3dc" kindref="member">start</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*classname,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1Vector" kindref="compound">Vector&lt;String8&gt;</ref>&amp;<sp/>options,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>zygote);</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1a0ad76d08a76460d506c137b04fbbef3d" kindref="member">exit</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="usb__client_8cpp_1adb57fb8052988e48bd7d162226d499db" kindref="member">code</ref>);</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="classandroid_1_1AndroidRuntime_1ae3b983be27c79d64b1b7c4ad6e8f014a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1ae3b983be27c79d64b1b7c4ad6e8f014a" kindref="member">setExitWithoutCleanup</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>exitWithoutCleanup)<sp/>{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mExitWithoutCleanup<sp/>=<sp/>exitWithoutCleanup;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime" kindref="compound">AndroidRuntime</ref>*<sp/><ref refid="classandroid_1_1AndroidRuntime_1a181d780b0f387bbd54c8eb3a205f0a44" kindref="member">getRuntime</ref>();</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1a8a1c2010104c3f68d0ac13740defb460" kindref="member">onVmCreated</ref>(JNIEnv*<sp/>env);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="classandroid_1_1AndroidRuntime_1aed96fe78672914ddd9ebb47836fd8805" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1aed96fe78672914ddd9ebb47836fd8805" kindref="member">onStarted</ref>()<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="classandroid_1_1AndroidRuntime_1a177c038fd3aa9d0306ef2b29f5808207" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1a177c038fd3aa9d0306ef2b29f5808207" kindref="member">onZygoteInit</ref>()<sp/>{<sp/>}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="classandroid_1_1AndroidRuntime_1a607ab3240a4fa2a18cc1538bf92f3cdc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classandroid_1_1AndroidRuntime_1a607ab3240a4fa2a18cc1538bf92f3cdc" kindref="member">onExit</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/></highlight><highlight class="comment">/*code*/</highlight><highlight class="normal">)<sp/>{<sp/>}</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref><sp/><ref refid="classandroid_1_1AndroidRuntime_1a4c08bcf513bdeaa9ed7a30a4b445fd9c" kindref="member">createJavaThread</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>name,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>(*<ref refid="classandroid_1_1AndroidRuntime_1ab79c6fe3e318f042e19317c16779b3dc" kindref="member">start</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*),</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>arg);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>JavaVM*<sp/><ref refid="classandroid_1_1AndroidRuntime_1a58654f34993e3870d9e45a02c04bbdee" kindref="member">getJavaVM</ref>();</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>JNIEnv*<sp/><ref refid="classandroid_1_1AndroidRuntime_1a94af5d1640450a902e77717fc440e02d" kindref="member">getJNIEnv</ref>();</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/><ref refid="classandroid_1_1AndroidRuntime_1a860e209da13cbd75cf514f0cdb1c4101" kindref="member">toSlashClassName</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>className);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>jstring<sp/><ref refid="classandroid_1_1AndroidRuntime_1ac3a2a9278d74972da6f60c9b5420dead" kindref="member">NewStringLatin1</ref>(JNIEnv*<sp/>env,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>bytes);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>startReg(JNIEnv*<sp/>env);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>parseRuntimeOption(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>property,</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>buffer,</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>runtimeArg,</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>defaultArg<sp/>=<sp/></highlight><highlight class="stringliteral">&quot;&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>parseCompilerOption(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>property,</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>buffer,</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>compilerArg,</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>quotingArg);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>parseCompilerRuntimeOption(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>property,</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>buffer,</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>runtimeArg,</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>quotingArg);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>parseExtraOpts(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>extraOptsBuf,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>quotingArg);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>startVm(JavaVM**<sp/>pJavaVM,<sp/>JNIEnv**<sp/>pEnv,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>zygote,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>primary_zygote);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classandroid_1_1Vector" kindref="compound">Vector&lt;JavaVMOption&gt;</ref><sp/>mOptions;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>mExitWithoutCleanup;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>mArgBlockStart;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>mArgBlockLength;</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>JNI<sp/>JavaVM<sp/>pointer<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>JavaVM*<sp/>mJavaVM;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="143"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/>*<sp/>Thread<sp/>creation<sp/>helpers.</highlight></codeline>
+<codeline lineno="144"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>javaCreateThreadEtc(</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ThreadDefs_8h_1a5660a8b870878807cb4ae2dd2c0e2b47" kindref="member">android_thread_func_t</ref><sp/>entryFunction,</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>userData,</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>threadName,</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>int32_t<sp/>threadPriority,</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>threadStackSize,</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ThreadDefs_8h_1aac77e8524c83d210b6a7d91cc804faf1" kindref="member">android_thread_id_t</ref>*<sp/>threadId);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>javaThreadShell(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="debuggerd__handler_8cpp_1a512b6180b4ac5eb41f5acb2f273ddb57" kindref="member">args</ref>);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>android</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="analysis/source/android13/frameworks_core/jni/include/android_runtime/AndroidRuntime.h"/>
+  </compounddef>
+</doxygen>
